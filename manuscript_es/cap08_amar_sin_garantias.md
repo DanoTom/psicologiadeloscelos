@@ -43,7 +43,7 @@ Sostener el deseo en el tiempo exige otra habilidad mucho menos cómoda que el c
 
 ### Aprender a sobrevivir a la exclusión
 
-En *Monogamy*, Adam Phillips formula una idea breve que al principio incomoda y después libera. Dice que crecer en el amor tiene mucho que ver con qué somos capaces de hacer con la experiencia de quedar afuera.
+En un ensayo sobre la experiencia de quedar afuera, Adam Phillips retoma una idea de Freud y trata la exclusión como una pequeña tragedia que forma parte del crecimiento. Llevada al amor, la idea incomoda al principio y después libera. Crecer en el amor tiene mucho que ver con qué somos capaces de hacer con la experiencia de quedar afuera.
 
 Desde la infancia aprendemos el dolor de la exclusión. La puerta cerrada del cuarto de los padres, la conversación entre adultos que baja el volumen cuando entramos, el hermano nuevo que recibe la atención que antes era solo nuestra. Buena parte de los celos adultos reeditan ese instante exacto en que descubrimos que la persona a la que amamos tiene escenas donde nosotros no estamos invitados.
 

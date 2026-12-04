@@ -13,6 +13,8 @@
 5. **Cargar el eBook Kindle** con el mismo título, subtítulo y autor (para que Amazon vincule ambas fichas) y la portada `build/portada_psicologia_de_las_personas_celosas_kindle.jpg`.
 6. **Precios:** tapa blanda €13,99 PVP en Amazon.es (regalía ≈ €5,38) y eBook €4,99. KDP Select durante los primeros 90 días.
 
+**Corrección posterior al envío (diciembre de 2026):** en el capítulo 8, la idea de Phillips sobre «quedar afuera» se atribuía a *Monogamy*, pero no pudo verificarse en ese libro. Su fuente segura es el ensayo «On Being Left Out» (*London Review of Books*, 43(10), 2021). Ya está corregida en el manuscrito y en la bibliografía. El PDF interior regenerado tiene las mismas 162 páginas, así que la portada no cambia. Cuando el libro esté publicado, subir el interior nuevo desde «Editar contenido» en KDP. No hace falta un ISBN nuevo.
+
 ## 2. Primeras dos semanas
 
 - **Author Central** (`author.amazon.es` y `author.amazon.com`): reclamar el libro, foto, biografía breve y enlace a *El Reflejo*.
@@ -30,6 +32,8 @@
 - Al crear la tapa blanda en KDP, Amazon asigna un ISBN. Hay que **incrustarlo y regenerar** antes de subir el interior:
   `python3 design/build_books.py --isbn-en <ISBN>`
 - Metadatos listos en `kdp_metadata/kdp_en_amazon_com.md` (USD 14,99, 162 páginas).
+- Revisión final hecha (diciembre de 2026): erratas y frases ambiguas corregidas en los capítulos 1, 3, 5, 6, 7 y 8, la misma corrección de Phillips y la credencial. «Licenciado en Psicología» no se traduce «licensed psychologist», que en EE. UU. implica una licencia estatal: ahora dice «psychologist, psychotherapist, and writer» en la contratapa, el colofón y la descripción de KDP.
+- Si es posible, que un lector nativo de inglés lea el PDF antes de pedir la copia de prueba.
 
 ## 5. Qué no hacer
 

@@ -17,7 +17,10 @@ Drawing on philosophical and literary readings of Proust, Kierkegaard, and Sartr
 A classic of relational psychoanalysis. Mitchell explains with rare clarity why long-term passion fades when couples trade risk for false security and control, forming a central thread of Chapter 8.
 
 **Phillips, Adam.** *Monogamy.* London: Faber & Faber, 1996; New York: Pantheon Books, 1997.  
-A brief, paradoxical, aphoristic meditation on exclusivity, suspicion, and what it means to survive the everyday reality that the people we love have desires and worlds that exclude us. Central to Chapters 2 and 8.
+A brief, paradoxical, aphoristic meditation on exclusivity, suspicion, and what it means to survive the everyday reality that the people we love have desires and worlds that exclude us. Central to Chapter 2.
+
+**Phillips, Adam.** “On Being Left Out.” *London Review of Books*, 43(10), 20 May 2021.  
+An essay on exclusion as part of development, from childhood onward. Source of the idea discussed in Chapter 8.
 
 ### Foundations of Classical and Structural Psychoanalysis
 

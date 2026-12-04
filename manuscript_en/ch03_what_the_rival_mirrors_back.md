@@ -89,7 +89,7 @@ Learning to separate these layers pays off right away, both when you feel the st
 
 Let us go back to Jason and Valerie’s table. The evening after the dinner, Jason still feels a slight twinge when Valerie mentions the hospital, yet instead of tossing off a cynical jab about institutional grants, he pauses for one second and asks himself an awkward question. If Valerie worked somewhere else and this Marcus guy were simply another therapist in my field I crossed paths with at a regional workshop, would he get under my skin just the same?
 
-The answer brings a wry, slightly bitter smile. Yes. He would irritate him just as much.
+The answer brings a wry, slightly bitter smile. Yes. Marcus would grate on him just the same.
 
 That tiny thought experiment does not erase the irritation overnight, and Jason still feels a sharp twinge over the next several days whenever he thinks about his own sluggish year at the clinic. Yet it strips away the disguise. He sees that the nerve hit during dinner had little to do with Valerie’s loyalty or any real danger to their relationship, and far more to do with his own professional rut watching someone his age operate at a level he wants back.
 

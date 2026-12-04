@@ -34,11 +34,11 @@
 
 <p>For generations, jealousy was romanticized as proof of passion. Today it is dismissed just as quickly as a character flaw or a sign of toxicity. Neither shortcut explains what actually goes on inside a person’s mind when the fear of losing someone begins to run their days.</p>
 
-<p>In <i>Inside the Psychology of Jealous People</i>, clinical psychologist and writer Daniel Tommasi examines the hidden architecture of one of our most universal and least understood emotions. Moving from vivid everyday scenes to classical and contemporary psychoanalysis, attachment research, empirical psychology, and literature, he offers a clear, honest, and deeply readable portrait of how jealousy really works.</p>
+<p>In <i>Inside the Psychology of Jealous People</i>, psychologist, psychotherapist, and writer Daniel Tommasi examines the hidden architecture of one of our most universal and least understood emotions. Moving from vivid everyday scenes to classical and contemporary psychoanalysis, attachment research, empirical psychology, and literature, he offers a clear, honest, and deeply readable portrait of how jealousy really works.</p>
 
 <p><b>Inside this book, you will explore:</b></p>
 <ul>
-<li><b>The quiet contradiction at the heart of jealousy:</b> why fear of loss, quiet anger toward the person you love, and shame arrive in the very same moment.</li>
+<li><b>The contradiction at the heart of jealousy:</b> why fear of loss, quiet anger toward the person you love, and shame arrive in the very same moment.</li>
 <li><b>Why a couple is never just two:</b> the structural role of the third party, mimetic desire, and why the imagined rival often captivates the jealous mind.</li>
 <li><b>Jealousy, envy, and the narcissistic wound:</b> how comparison and wounded pride operate not only in romance, but also in friendships, families, and close social circles.</li>
 <li><b>The two faces of insecure attachment:</b> the loud pursuit of anxious jealousy and the cold, silent withdrawal of avoidant jealousy.</li>

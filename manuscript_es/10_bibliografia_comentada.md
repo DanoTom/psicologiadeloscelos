@@ -17,7 +17,10 @@ A partir de lecturas filosóficas y literarias (de Proust a Kierkegaard y Sartre
 Un clásico del psicoanálisis relacional. Mitchell muestra con precisión por qué el deseo se apaga cuando las parejas intentan blindar la seguridad contra el riesgo de la dependencia, eje clave del capítulo 8.
 
 **Phillips, Adam.** *Monogamy.* Londres, Faber & Faber, 1996. *(En español: Monogamia.)*  
-Un libro breve, paradójico y aforístico sobre la exclusividad, la sospecha y lo que significa aceptar que la persona amada tiene deseos y mundos que nos excluyen. Aporta ideas decisivas a los capítulos 2 y 8.
+Un libro breve, paradójico y aforístico sobre la exclusividad, la sospecha y lo que significa aceptar que la persona amada tiene deseos y mundos que nos excluyen. Aporta ideas decisivas al capítulo 2.
+
+**Phillips, Adam.** «On Being Left Out», *London Review of Books*, 43(10), 20 de mayo de 2021.  
+Ensayo sobre la exclusión como parte del desarrollo, desde la infancia. Es la fuente de la idea que se comenta en el capítulo 8.
 
 ### Fundamentos del psicoanálisis clásico y estructural
 

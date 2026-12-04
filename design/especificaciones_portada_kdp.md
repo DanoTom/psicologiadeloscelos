@@ -97,4 +97,4 @@ Compartir **una misma familia visual minimalista** entre la edición española y
 > From the quiet withdrawal of avoidant insecurity to the ghosts of retroactive jealousy, from the feedback loops of social media surveillance to the fragile border between doubt and destructive certainty, *Inside the Psychology of Jealous People* offers an honest map for anyone trying to understand jealousy (in themselves or in someone they love) without turning intimacy into a cage.
 >
 > ---
-> **Daniel Tommasi** is a licensed psychologist, psychotherapist, and writer. In his clinical practice and essays, he explores contemporary relationships, memory, desire, and the quieter fractures of everyday emotional life. He writes regularly in his newsletter, *El Reflejo*.
+> **Daniel Tommasi** is a psychologist, psychotherapist, and writer. In his clinical practice and essays, he explores contemporary relationships, memory, desire, and the quieter fractures of everyday emotional life. He writes regularly in his newsletter, *El Reflejo*.

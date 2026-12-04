@@ -99,7 +99,7 @@ EDITIONS = {
         "colophon_epub_tail": "Digital Edition. Editorial design and typesetting: Independent Edition.",
         "about_title": "About the Author",
         "about_paras": [
-            "Daniel Tommasi is a licensed psychologist, psychotherapist, and writer. In his clinical practice and essays, he explores contemporary relationships, memory, desire, and the quieter fractures of everyday emotional life, bringing psychoanalysis, empirical psychology, and literature into conversation.",
+            "Daniel Tommasi is a psychologist, psychotherapist, and writer. In his clinical practice and essays, he explores contemporary relationships, memory, desire, and the quieter fractures of everyday emotional life, bringing psychoanalysis, empirical psychology, and literature into conversation.",
             "He writes regularly in his newsletter, <em>El Reflejo</em>, and designs professional practice tools for psychologists and therapists.",
         ],
         "pdf_name": "inside_the_psychology_of_jealous_people_kdp_print.pdf",
@@ -521,7 +521,14 @@ def main():
 
     for ed in ("es", "en"):
         epub_path = BUILD / EDITIONS[ed]["epub_name"]
-        res = subprocess.run(["epubcheck", str(epub_path)], capture_output=True, text=True)
+        try:
+            res = subprocess.run(["epubcheck", str(epub_path)], capture_output=True, text=True)
+        except OSError:
+            # Some installs ship epubcheck only as a jar (the wrapper is not executable).
+            res = subprocess.run(
+                ["java", "-jar", "/usr/share/java/epubcheck.jar", str(epub_path)],
+                capture_output=True, text=True,
+            )
         print(f"[EPUBCHECK {ed.upper()}] exit={res.returncode}")
         if res.stderr:
             print(res.stderr.strip()[:600])

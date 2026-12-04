@@ -72,7 +72,7 @@ EDITIONS = {
             "Writing with clinical rigor, literary clarity, and zero moralizing, psychologist Daniel Tommasi examines the hidden logic behind one of our most universal and least understood emotions. Moving from recognizable everyday scenes to classical and contemporary psychoanalysis, attachment research, empirical psychology, and literature, he shows why jealousy is rarely only about infidelity, and why it speaks just as loudly about desire, comparison, wounded pride, and the hunger for control.",
             "From the quiet withdrawal of avoidant insecurity to the ghosts of retroactive jealousy, from the feedback loops of social media surveillance to the fragile border between doubt and destructive certainty, <em>Inside the Psychology of Jealous People</em> offers an honest map for understanding jealousy without turning intimacy into a cage.",
         ],
-        "back_bio": "<strong>Daniel Tommasi</strong> is a licensed psychologist, psychotherapist, and writer. In his clinical practice and essays, he explores contemporary relationships, memory, desire, and the quieter fractures of everyday emotional life. He writes regularly in his newsletter, <em>El Reflejo</em>.",
+        "back_bio": "<strong>Daniel Tommasi</strong> is a psychologist, psychotherapist, and writer. In his clinical practice and essays, he explores contemporary relationships, memory, desire, and the quieter fractures of everyday emotional life. He writes regularly in his newsletter, <em>El Reflejo</em>.",
         "pdf_out": "cover_inside_the_psychology_of_jealous_people_kdp_print.pdf",
         "kindle_out": "cover_inside_the_psychology_of_jealous_people_kindle.jpg",
     },
