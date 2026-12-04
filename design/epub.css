@@ -1,0 +1,201 @@
+/* ==========================================================================
+   Reflowable EPUB 3 / Kindle Stylesheet
+   Respects reader font/theme preferences (Light, Sepia, Dark Mode)
+   ========================================================================== */
+
+body {
+  font-family: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  line-height: 1.5;
+  margin: 0;
+  padding: 0;
+}
+
+p {
+  margin: 0;
+  text-indent: 1.35em;
+  text-align: justify;
+  widows: 2;
+  orphans: 2;
+}
+
+h1 + p,
+h2 + p,
+h3 + p,
+.chapter-header + p,
+.section-divider + p,
+.no-indent {
+  text-indent: 0;
+}
+
+/* Title Page */
+.title-page {
+  text-align: center;
+  margin-top: 15%;
+}
+
+.title-page .book-author-top {
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.85em;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 2.2em;
+  text-indent: 0;
+  text-align: center;
+}
+
+.title-page .book-main-title {
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.75em;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0 auto 0.8em auto;
+  text-align: center;
+}
+
+.title-page .title-rule {
+  width: 3em;
+  border: 0;
+  border-top: 1px solid currentColor;
+  margin: 1.2em auto;
+  opacity: 0.6;
+}
+
+.title-page .book-subtitle {
+  font-size: 1.05em;
+  font-style: italic;
+  line-height: 1.45;
+  margin: 0 auto;
+  text-align: center;
+  text-indent: 0;
+}
+
+/* Copyright Page */
+.copyright-page {
+  margin-top: 12%;
+  font-size: 0.85em;
+  line-height: 1.5;
+}
+
+.copyright-page p {
+  text-indent: 0;
+  text-align: left;
+  margin-bottom: 0.9em;
+}
+
+/* Navigation / Table of Contents */
+nav#toc {
+  margin-top: 10%;
+}
+
+nav#toc h1 {
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.25em;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin: 0 0 1.5em 0;
+  text-align: left;
+}
+
+nav#toc ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav#toc li {
+  margin-bottom: 0.65em;
+  line-height: 1.4;
+}
+
+nav#toc a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Chapter Openers */
+.chapter-header {
+  margin-top: 12%;
+  margin-bottom: 2.2em;
+  text-align: left;
+  page-break-after: avoid;
+}
+
+.chapter-rule {
+  width: 2.5em;
+  border: 0;
+  border-top: 1px solid currentColor;
+  margin: 0 0 0.8em 0;
+  opacity: 0.55;
+}
+
+.chapter-kicker {
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.78em;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin: 0 0 0.5em 0;
+  text-indent: 0;
+  text-align: left;
+}
+
+.chapter-title {
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.45em;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0;
+  text-align: left;
+}
+
+h3 {
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.98em;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  line-height: 1.35;
+  margin: 1.8em 0 0.65em 0;
+  text-align: left;
+  page-break-after: avoid;
+}
+
+.section-divider {
+  text-align: center;
+  text-indent: 0;
+  margin: 1.5em 0 1.2em 0;
+  letter-spacing: 0.5em;
+  page-break-after: avoid;
+}
+
+/* Bibliography */
+.bib-item {
+  margin-bottom: 1em;
+}
+
+.bib-citation {
+  text-indent: -1.1em;
+  padding-left: 1.1em;
+  margin: 0 0 0.25em 0;
+  text-align: left;
+  font-size: 0.94em;
+  page-break-after: avoid;
+}
+
+.bib-note {
+  text-indent: 0;
+  padding-left: 1.1em;
+  margin: 0;
+  text-align: left;
+  font-size: 0.9em;
+}
+
+.bib-intro {
+  text-indent: 0;
+  margin-bottom: 1.2em;
+}
+
+.about-author p {
+  text-indent: 0;
+  margin-bottom: 0.9em;
+}
