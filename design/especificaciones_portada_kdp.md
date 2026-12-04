@@ -19,11 +19,11 @@ Las fórmulas oficiales vigentes de Amazon KDP para papel crema en blanco y negr
 | Parámetro técnico | Edición Español (`Amazon.es` / global) | Edición Inglés (`Amazon.com` / global) |
 |---|---|---|
 | **Archivo interior final** | `build/psicologia_de_las_personas_celosas_kdp_print.pdf` | `build/inside_the_psychology_of_jealous_people_kdp_print.pdf` |
-| **Conteo exacto de páginas** | **164 páginas** (par) | **166 páginas** (par) |
-| **Ancho de lomo (*Spine*)** | **0,4100"** (`10,41 mm`) | **0,4150"** (`10,54 mm`) |
-| **Ancho útil de texto en lomo** *(lomo − 0,125")* | **0,2850"** (`7,24 mm`) | **0,2900"** (`7,37 mm`) |
-| **Medida total PDF cubierta (con sangrado)** | **11,6600" × 8,7500"** (`296,16 × 222,25 mm`) | **11,6650" × 8,7500"** (`296,29 × 222,25 mm`) |
-| **Lienzo a 300 DPI (píxeles)** | **3498 × 2625 px** | **3500 × 2625 px** |
+| **Conteo exacto de páginas** | **164 páginas** (par) | **164 páginas** (par) |
+| **Ancho de lomo (*Spine*)** | **0,4100"** (`10,41 mm`) | **0,4100"** (`10,41 mm`) |
+| **Ancho útil de texto en lomo** *(lomo − 0,125")* | **0,2850"** (`7,24 mm`) | **0,2850"** (`7,24 mm`) |
+| **Medida total PDF cubierta (con sangrado)** | **11,6600" × 8,7500"** (`296,16 × 222,25 mm`) | **11,6600" × 8,7500"** (`296,16 × 222,25 mm`) |
+| **Lienzo a 300 DPI (píxeles)** | **3498 × 2625 px** | **3498 × 2625 px** |
 | **Resolución y espacio de color (Print)** | **300 DPI**, CMYK (o sRGB convertido a PDF/X-1a), fuentes incrustadas/trazadas | **300 DPI**, CMYK (o sRGB convertido a PDF/X-1a), fuentes incrustadas/trazadas |
 | **Portada Kindle eBook (solo tapa frontal)** | **1600 × 2560 px** (ratio `1 : 1,6`, RGB, JPG/TIFF 300 DPI) | **1600 × 2560 px** (ratio `1 : 1,6`, RGB, JPG/TIFF 300 DPI) |
 
@@ -33,8 +33,8 @@ Las fórmulas oficiales vigentes de Amazon KDP para papel crema en blanco y negr
 3. **Orientación del texto en el lomo:**
    - **Edición en inglés:** Lectura vertical de **arriba hacia abajo** (estándar obligatorio en librerías de EE. UU. y Reino Unido).
    - **Edición en español:** Se recomienda también **de arriba hacia abajo** para uniformidad en la plataforma KDP y visualización de pila horizontal con la portada hacia arriba (alternativamente, el estándar tradicional español europeo de abajo hacia arriba también es aceptado por KDP).
-   - **Contenido del lomo:** `DANIEL TOMMASI` (arriba, tracking amplio, `Lato Regular` `7,5 pt`) · Título principal en el centro (`Lato Bold` `9,5–10 pt`, sin subtítulo para no saturar los `~7,3 mm` útiles).
-4. **Descarga opcional de plantilla oficial:** Antes de exportar el arte final en InDesign, Illustrator o Affinity Publisher, se recomienda validar el encuadre contra la plantilla exacta descargable desde la Calculadora de Portadas de KDP (`kdp.amazon.com/cover-calculator`) ingresando `Paperback · Black & White · Cream paper · 5.5 × 8.5 in` y `164` páginas (ES) / `166` páginas (EN).
+   - **Contenido del lomo:** `DANIEL TOMMASI` (arriba, tracking amplio, `Lato Regular` `7,5 pt`) · Título principal en el centro (`Lato Bold` `9,5–10 pt`, sin subtítulo para no saturar los `~7,2 mm` útiles).
+4. **Descarga opcional de plantilla oficial:** Antes de exportar el arte final en InDesign, Illustrator o Affinity Publisher, se recomienda validar el encuadre contra la plantilla exacta descargable desde la Calculadora de Portadas de KDP (`kdp.amazon.com/cover-calculator`) ingresando `Paperback · Black & White · Cream paper · 5.5 × 8.5 in` y `164` páginas (ambas ediciones).
 
 ---
 

@@ -54,8 +54,8 @@ EDITIONS = {
     },
     "en": {
         "lang": "en-US",
-        "pages": 166,
-        "spine_in": 166 * 0.0025,  # 0.4150"
+        "pages": 164,
+        "spine_in": 164 * 0.0025,  # 0.4100"
         "author": "DANIEL TOMMASI",
         "title_plain": "Inside the Psychology of Jealous People",
         "title_lines_centered": ["Psychology of", "Jealous People"],
@@ -1116,7 +1116,7 @@ def make_final_showcase(style: str, out_dir: Path) -> Path:
   </header>
   <div class="grid">
     <div class="card">
-      <div class="card-head">EDICIÓN EN ESPAÑOL · Amazon.es (170 págs.)</div>
+      <div class="card-head">EDICIÓN EN ESPAÑOL · Amazon.es ({EDITIONS['es']['pages']} págs.)</div>
       <div class="book-shadow"><img class="book-big" src="file://{fronts['es'].resolve()}" /></div>
       <div class="thumb-row">
         <span class="thumb-label">Amazon 110px</span>
@@ -1124,7 +1124,7 @@ def make_final_showcase(style: str, out_dir: Path) -> Path:
       </div>
     </div>
     <div class="card">
-      <div class="card-head">ENGLISH EDITION · Amazon.com (166 pages)</div>
+      <div class="card-head">ENGLISH EDITION · Amazon.com ({EDITIONS['en']['pages']} pages)</div>
       <div class="book-shadow"><img class="book-big" src="file://{fronts['en'].resolve()}" /></div>
       <div class="thumb-row">
         <span class="thumb-label">Amazon 110px</span>

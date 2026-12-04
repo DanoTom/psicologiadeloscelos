@@ -21,11 +21,11 @@ With a smartphone in every pocket, an unexpected domestic version of that bluepr
 
 Common sense might guess that having all that data makes couples calmer. If I can verify where you are and what you’re doing, I should have fewer reasons to worry. Empirical research found the exact opposite.
 
-In 2009, just as Facebook was becoming the central square of everyday social life, three researchers at the University of Guelph in Canada, Amy Muise, Emily Christofides, and Serge Desmarais, published a landmark paper in *CyberPsychology & Behavior* under a title that captured the whole dilemma: “More Information than You Ever Wanted.” They surveyed 308 college students in romantic relationships to measure how much time they spent on the platform and how much jealousy and suspicion clustered around it.
+In 2009, just as Facebook was becoming the central square of everyday social life, a research team at the University of Guelph in Canada, led by Amy Muise, published a landmark study under a title that captured the whole dilemma: “More Information than You Ever Wanted.” They surveyed more than three hundred young adults in romantic relationships to measure how much time they spent on the platform and how much jealousy and suspicion clustered around it.
 
 The key result was not merely that already-jealous people spent more hours online. Even after controlling for baseline jealous traits and overall relationship satisfaction, spending more time on Facebook independently predicted higher Facebook-related jealousy. To explain why, the authors described a feedback loop that now runs across virtually every platform. Scrolling exposes you to tiny, context-free scraps about your partner, a warm comment, a group photo at a bar, an unfamiliar name showing up twice. That ambiguous scrap triggers a spike of jealousy. Jealousy drives you to inspect your partner’s profile more closely looking for certainty. The more closely you inspect, the more ambiguous scraps you uncover, feeding the next lap of the cycle. Later daily-diary studies tracked the same pattern day by day. On days when people felt more jealous over something they spotted online, they spent more time monitoring their partner’s profile and ended the night more unsettled than when they began.
 
-Two years after Muise and her colleagues, in 2011, researcher Robert S. Tokunaga gave this habit its formal name in *Computers in Human Behavior*: interpersonal electronic surveillance. His main point holds up fifteen years later, even though the apps on our home screens have rotated twice. Platforms built as social networking sites quietly morphed into social surveillance tools. You don’t need to hire a private investigator or wait across the street from an office building anymore. You just flick your thumb from the sofa without the other person ever knowing (a convenience with the awkward drawback of removing nearly every moral speed bump before snooping).
+Two years later, in 2011, researcher Robert S. Tokunaga gave this habit its formal name: interpersonal electronic surveillance. His main point holds up fifteen years later, even though the apps on our home screens have rotated twice. Platforms built as social networking sites quietly morphed into social surveillance tools. You don’t need to hire a private investigator or wait across the street from an office building anymore. You just flick your thumb from the sofa without the other person ever knowing (a convenience with the awkward drawback of removing nearly every moral speed bump before snooping).
 
 ***
 
@@ -65,7 +65,7 @@ That illusion carries two steep bills that come due quickly.
 
 First, surveillance never reaches the finish line. The week after a couple swaps passwords or turns on GPS tracking, anxiety settles for a short stretch, then quickly spots new blind spots. Someone can delete messages before walking inside, open a second account, claim the GPS lost signal, or talk to someone face-to-face at the office where the blue dot only shows the workplace building. No level of digital transparency ever hits 100 percent, because one room stays locked against every app on earth, your partner’s mind and desire.
 
-The second bill is the one Han lays out in *The Agony of Eros*. For desire to stay alive, the other person has to remain genuinely other, carrying private corners, silences, and a touch of mystery. Once we flatten all separateness under the demand to expose everything, we turn our partner into a predictable reflection of ourselves, what Han calls the hell of the same. You can monitor someone until they look completely transparent, and discover along the way that you drained out half of what made you want them.
+The second bill is the one Han lays out in *The Agony of Eros*. For desire to stay alive, the other person has to remain genuinely distinct from you, carrying private corners, silences, and a touch of mystery. Once we flatten all separateness under the demand to expose everything, we turn our partner into a predictable reflection of ourselves, what Han calls the hell of the same, a world with nobody genuinely different left across the table. You can monitor someone until they look completely transparent, and discover along the way that you drained out half of what made you want them.
 
 ***
 
@@ -83,7 +83,7 @@ On top of that sits the public stage. Many couples no longer live their relation
 
 ### Reclaiming a Room of One’s Own
 
-Sitting over coffee the morning after Rachel’s weekend away, Ryan still feels the hangover of two hours spent policing a screen. This time he manages to see an awkward truth clearly. At 2:14 in the morning, far from protecting his relationship, he had been feeding his own anxiety with digital crumbs that proved nothing.
+Sitting over coffee the morning after Rachel’s weekend away, Ryan still feels the hangover of two hours spent policing a screen. This time he manages to see an awkward truth clearly. At 2:14 in the morning, he hadn’t been protecting his relationship. He had been feeding his own anxiety with digital crumbs that proved nothing.
 
 Stepping out of the daily panopticon means recovering a distinction the culture of total transparency nearly erased. The line between disloyal secrecy and healthy privacy.
 

@@ -69,7 +69,7 @@ Para lectores exigentes de EE. UU. y el mundo angloparlante, la voz equivalente 
 - **Viñetas compuestas (registro completo de nombres — cero repeticiones):**
   - Cap. 1: *Martín y Lucía* (compañero: *Tomás*), *Elena y Pablo*.
   - Cap. 2: *Diego y Sofía*, *Clara y Andrés*.
-  - Cap. 3: *Camila y Paula* (amistad), *Javier y Valeria* (colega especialista en rehabilitación: *Marcos*).
+  - Cap. 3: *Florencia y Paula* (amistad), *Javier y Valeria* (colega especialista en rehabilitación: *Marcos*).
   - Cap. 4: *Laura*, *Sebastián*, *Nadia y Federico*.
   - Cap. 5: *Nicolás y Julieta*.
   - Cap. 6: *Rodrigo y Rocío*.

@@ -1,9 +1,9 @@
 # Amazon KDP Metadata Package — English Edition (`Amazon.com` + Global English Markets)
 
 **Upload-ready build deliverables:**
-- **Paperback Interior PDF:** `build/inside_the_psychology_of_jealous_people_kdp_print.pdf` (166 pages, `5.5" × 8.5"`, cream paper, black ink, no bleed)
+- **Paperback Interior PDF:** `build/inside_the_psychology_of_jealous_people_kdp_print.pdf` (164 pages, `5.5" × 8.5"`, cream paper, black ink, no bleed)
 - **Kindle eBook (validated EPUB 3):** `build/inside_the_psychology_of_jealous_people.epub` (`epubcheck`: 0 errors, 0 warnings)
-- **Cover & Spine Specs:** `design/especificaciones_portada_kdp.md` (exact cream-paper spine `0.4150"` / `10.54 mm`)
+- **Cover & Spine Specs:** `design/especificaciones_portada_kdp.md` (exact cream-paper spine `0.4100"` / `10.41 mm`)
 
 ---
 
@@ -92,21 +92,21 @@ Based directly on our live `Amazon.com` competitor audit (`research/kdplook-psyc
 
 ## 5. Pricing & Royalty Strategy (Verified 2026 KDP Rates)
 
-### A. Paperback (`166 pages`, `5.5" × 8.5"`, black ink, cream paper)
+### A. Paperback (`164 pages`, `5.5" × 8.5"`, black ink, cream paper)
 
 Official 2026 KDP printing formula for regular trim (`110–828` pages):
-- **`Amazon.com` printing cost:** `$1.00 + (166 × $0.012) = $1.00 + $1.992 = $2.99`
-- **`Amazon.co.uk` printing cost:** `£0.85 + (166 × £0.010) = £2.51`
-- **`Amazon.ca` printing cost:** `C$1.26 + (166 × C$0.016) = C$3.92`
+- **`Amazon.com` printing cost:** `$1.00 + (164 × $0.012) = $1.00 + $1.968 = $2.97`
+- **`Amazon.co.uk` printing cost:** `£0.85 + (164 × £0.010) = £2.49`
+- **`Amazon.ca` printing cost:** `C$1.26 + (164 × C$0.016) = C$3.88`
 - **KDP Royalty Tier:** List prices at or above `$9.99` (`£7.99`, `C$13.99`) earn **60%** minus printing cost (`40%` on Expanded Distribution).
 
 | Marketplace & Strategy | List Price | Print Cost | 60% Net Royalty | Competitive Positioning vs. Top 16 CSV |
 |---|---:|---:|---:|---|
-| **`Amazon.com` — Recommended Primary** | **$14.99** | $2.99 | **$6.00** | Matches psychologist-authored #14 (`$14.95`); signals real trade book vs. `$8.99–$11.02` amateur books (`$0.00` royalty for #1!) |
-| **`Amazon.com` — Launch Penetration Option** | **$13.99** | $2.99 | **$5.40** | Slightly undercuts `$14.95–$14.99` rivals while preserving `$5.40` margin for Amazon Ads |
-| **Expanded Distribution (at `$14.99`, 40%)** | **$14.99** | $2.99 | **$3.00** | Healthy margin if libraries/bookstores order via Ingram/Expanded |
-| **`Amazon.co.uk` — Recommended** | **£11.99** | £2.51 | **£4.68** | Standard UK trade nonfiction paperback price point |
-| **`Amazon.ca` — Recommended** | **C$19.99** | C$3.92 | **C$8.07** | Standard Canadian trade paperback price point |
+| **`Amazon.com` — Recommended Primary** | **$14.99** | $2.97 | **$6.02** | Matches psychologist-authored #14 (`$14.95`); signals real trade book vs. `$8.99–$11.02` amateur books (`$0.00` royalty for #1!) |
+| **`Amazon.com` — Launch Penetration Option** | **$13.99** | $2.97 | **$5.42** | Slightly undercuts `$14.95–$14.99` rivals while preserving `$5.42` margin for Amazon Ads |
+| **Expanded Distribution (at `$14.99`, 40%)** | **$14.99** | $2.97 | **$3.03** | Healthy margin if libraries/bookstores order via Ingram/Expanded |
+| **`Amazon.co.uk` — Recommended** | **£11.99** | £2.49 | **£4.70** | Standard UK trade nonfiction paperback price point |
+| **`Amazon.ca` — Recommended** | **C$19.99** | C$3.88 | **C$8.11** | Standard Canadian trade paperback price point |
 
 ### B. Kindle eBook (`Amazon.com` + Global)
 

@@ -51,7 +51,7 @@ This is hardly limited to seventeenth-century Florence. It plays out in miniatur
 
 Girard draws an even stranger consequence from triangular desire. When the mediator stands close enough to compete for the same object, they become both model and obstacle at once. The jealous person hates the rival for standing in the way, yet secretly admires and copies them because the rival supplies the yardstick of what is desirable. That explains something bizarre that shows up regularly in therapy. In the middle of a jealous crisis, people often become far more obsessed with the rival than with their own partner.
 
-Someone suspects an ex or a colleague of their partner’s and spends hours scrolling through that person’s photos, studying how they dress, what books they read, where they travel, and what quality they possess that feels missing at home. The actual partner fades into a blurry prize in the background while the rival takes over the whole screen. It is not an accident. Inside the geometry of triangular desire, the rival seems to hold the secret the jealous person fears they have lost.
+Someone suspects an ex or a colleague of their partner’s and spends hours scrolling through that person’s photos, studying how they dress, what books they read, where they travel, and what quality they possess that feels missing at home. The actual partner fades into a blurry prize in the background while the rival takes over the whole screen. Put simply, when desire runs through a triangle, we often care far more about what the third person has than about really looking at the partner standing beside us.
 
 ***
 
@@ -91,7 +91,7 @@ Used once in the playful early months of dating, a touch of teasing may look har
 
 The British psychoanalyst Adam Phillips adds an equally incisive twist in *Monogamy* about why suspicion can be strangely hard to give up. Despite all the pain it brings, Phillips observes, jealousy secretly works as a philosophy of hope. As long as you suspect your partner has a secret, that someone else wants them, or that drama is humming behind the curtain, you keep believing love is charged with mystery, intensity, and hidden meaning waiting to be uncovered. Suspicion shields us from a colder, harder fear to name: the fear of indifference, dullness, and discovering there is no secret behind the door at all, just affection that quietly ran low.
 
-Seen that way, provoking jealousy or hunting for rivals where none exist sometimes serves a hidden purpose. It keeps the pulse racing in a relationship that struggles to bear quietness, or postpones facing a real emotional drift that would require a far braver conversation than a fight over a text message.
+Put plainly, provoking jealousy or hunting for rivals where none exist often keeps the pulse racing when quietness feels hard to bear, or dodges a far braver conversation about real emotional drift.
 
 ***
 
