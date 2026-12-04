@@ -30,8 +30,8 @@ TRIM_H_IN = 8.5
 EDITIONS = {
     "es": {
         "lang": "es",
-        "pages": 170,
-        "spine_in": 170 * 0.0025,  # 0.4250"
+        "pages": 164,
+        "spine_in": 164 * 0.0025,  # 0.4100"
         "author": "DANIEL TOMMASI",
         "title_plain": "Psicología de las personas celosas",
         "title_lines_centered": ["Psicología", "de las personas", "celosas"],

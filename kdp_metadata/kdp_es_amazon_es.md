@@ -1,9 +1,9 @@
 # Paquete de Metadatos Amazon KDP — Edición en Español (`Amazon.es` + Mercado Hispano Global)
 
 **Archivos listos para subir a KDP:**
-- **Tapa blanda (interior PDF):** `build/psicologia_de_las_personas_celosas_kdp_print.pdf` (170 páginas, `5.5" × 8.5"`, papel crema, tinta negra, sin sangrado)
+- **Tapa blanda (interior PDF):** `build/psicologia_de_las_personas_celosas_kdp_print.pdf` (164 páginas, `5.5" × 8.5"`, papel crema, tinta negra, sin sangrado · ISBN KDP: `9798148776543`)
 - **Kindle eBook (EPUB 3 validado):** `build/psicologia_de_las_personas_celosas.epub` (`epubcheck`: 0 errores, 0 advertencias)
-- **Especificaciones de cubierta:** `design/especificaciones_portada_kdp.md` (lomo exacto `0,4250"` / `10,80 mm`)
+- **Especificaciones de cubierta:** `design/especificaciones_portada_kdp.md` (lomo exacto `0,4100"` / `10,41 mm` · `build/portada_psicologia_de_las_personas_celosas_kdp_print.pdf`)
 
 ---
 
@@ -90,25 +90,25 @@ Desde la actualización del selector directo de KDP, puedes elegir **3 ubicacion
 
 ## 5. Estrategia de precios y cálculo real de regalías (tarifas KDP 2026)
 
-### A. Tapa blanda (`170 páginas`, `5.5" × 8.5"`, tinta negra, papel crema)
+### A. Tapa blanda (`164 páginas`, `5.5" × 8.5"`, tinta negra, papel crema)
 
 Fórmula oficial verificada de KDP para formato regular (`110–828` páginas):
-- **Costo de impresión en `Amazon.es`:** `€0,75 + (170 × €0,012) = €0,75 + €2,04 = €2,79`
-- **Costo de impresión en `Amazon.com` (mercado hispano EE. UU.):** `$1,00 + (170 × $0,012) = $1,00 + $2,04 = $3,04`
+- **Costo de impresión en `Amazon.es`:** `€0,75 + (164 × €0,012) = €0,75 + €1,968 = €2,72`
+- **Costo de impresión en `Amazon.com` (mercado hispano EE. UU.):** `$1,00 + (164 × $0,012) = $1,00 + $1,968 = $2,97`
 - **Tramo de regalía KDP:** A partir de `€9,99` / `$9,99` aplica **60 %** sobre el precio de lista (sin IVA) menos costo de impresión. En España los libros impresos tributan el **4 % de IVA superreducido**, que Amazon suma al precio de lista sin IVA introducido en KDP.
 
 | Escenario (`Amazon.es` / `Amazon.com`) | Precio lista (sin IVA) | Precio final al lector (con 4 % IVA en ES) | Costo impresión | Regalía neta por copia (60 %) |
 |---|---:|---:|---:|---:|
-| **Recomendado lanzamiento / equilibrio (`Amazon.es`)** | **€13,45** | **€13,99** | €2,79 | **€5,28** |
-| **Alternativa margen superior (`Amazon.es`)** | **€14,41** | **€14,99** | €2,79 | **€5,86** |
-| **Mercado hispano EE. UU. (`Amazon.com`)** | **$13,99** | **$13,99** | $3,04 | **$5,35** |
-| **Alternativa EE. UU. (`Amazon.com`)** | **$14,99** | **$14,99** | $3,04 | **$5,95** |
+| **Recomendado lanzamiento / equilibrio (`Amazon.es`)** | **€13,45** | **€13,99** | €2,72 | **€5,35** |
+| **Alternativa margen superior (`Amazon.es`)** | **€14,41** | **€14,99** | €2,72 | **€5,93** |
+| **Mercado hispano EE. UU. (`Amazon.com`)** | **$13,99** | **$13,99** | $2,97 | **$5,42** |
+| **Alternativa EE. UU. (`Amazon.com`)** | **$14,99** | **$14,99** | $2,97 | **$6,02** |
 
-*Lectura comercial:* En `Amazon.es`, un ensayo psicológico contemporáneo de 170 páginas en edición cuidada a **€13,99 PVP** compite con ventaja enorme frente a libros de editorial tradicional en España (habitualmente €18,90–€21,90) mientras proyecta una seriedad muy superior a folletos de €7–€9.
+*Lectura comercial:* En `Amazon.es`, un ensayo psicológico contemporáneo de 164 páginas en edición cuidada a **€13,99 PVP** compite con ventaja enorme frente a libros de editorial tradicional en España (habitualmente €18,90–€21,90) mientras proyecta una seriedad muy superior a folletos de €7–€9.
 
 ### B. eBook Kindle (`Amazon.es` + global)
 
-- **Archivo EPUB:** ~89 KB (costo de entrega KDP en tramo del 70 % prácticamente nulo: `~€0,02` / `~$0,02`).
+- **Archivo EPUB:** ~87 KB (costo de entrega KDP en tramo del 70 % prácticamente nulo: `~€0,02` / `~$0,02`).
 - **Precio recomendado:** **`€4,99`** en `Amazon.es` (`$4,99` en `Amazon.com` / mercados LATAM).
   - En `Amazon.es`, el IVA digital reducido para libros electrónicos es del **4 %** (`€4,99 / 1,04 = €4,80` netos) → regalía del 70 % ≈ **`€3,34`** por venta.
   - En `Amazon.com` a `$4,99` → regalía del 70 % ≈ **`$3,48`** por venta.

@@ -500,7 +500,7 @@ def build_epub3(ed_key: str) -> Path:
 def main():
     import argparse
     parser = argparse.ArgumentParser(description="Build KDP print PDFs and EPUB 3 files.")
-    parser.add_argument("--isbn-es", default="", help="Assigned KDP Paperback ISBN for Spanish edition")
+    parser.add_argument("--isbn-es", default="9798148776543", help="Assigned KDP Paperback ISBN for Spanish edition")
     parser.add_argument("--isbn-en", default="", help="Assigned KDP Paperback ISBN for English edition")
     args = parser.parse_args()
 

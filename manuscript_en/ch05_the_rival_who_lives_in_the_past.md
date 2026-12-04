@@ -81,7 +81,7 @@ Wishing you could erase your partner’s past in order to feel special hides a q
 
 ### Putting Down the Shovel
 
-Two weeks after that rainy Sunday afternoon folding laundry, Nicholas feels the familiar tug when a social-media memory pops up and he spots the name of that coastal town. This time he doesn’t pull up the ex’s profile, and he doesn’t ask Julia to reconstruct a timeline from five years ago. He sits with the discomfort for a minute and notices something that used to move too fast to catch. Beneath his questions about that summer lay very little historical curiosity, and a plain fear that his spot in Julia’s life was interchangeable, just one more ticket in a line.
+Change rarely happens once and for all. Months after that rainy Sunday afternoon folding laundry, Nicholas still has tired evenings when he feels the pull to dig through old photos or drop a sideways question about that summer. What changed is not that the impulse vanished from his life, but that he usually catches it before turning dinner into a hearing. Pausing mid-pull lets him notice what used to move too fast to see, that beneath his questions about the coast lay very little historical curiosity, and a plain fear that his spot in Julia’s life was interchangeable, just one more ticket in a line.
 
 That small shift in focus changes the whole scene. The moment you stop cross-examining the past and look at what you are actually asking of the present, the ghost starts losing weight.
 
@@ -90,5 +90,3 @@ In everyday life, stepping out of the loop of retroactive jealousy means droppin
 The specialness of a bond, the exact nerve Frampton found threatened at the center of retroactive jealousy, was never guaranteed by being the first person to walk down a beach or kiss someone’s neck. What makes a relationship singular grows out of the unrepeatable conversation built between these two specific people, right here, carrying everything each of them brings in the door.
 
 The past does not compete with you, unless you pull out a chair at the table and invite it to stay for dinner.
-
-Still, if social media already tangles our relationship with a past that ended years ago, its grip on the present is even tighter. Because the phone sitting in your pocket doesn’t just archive what happened back then. It promises to show you in real time what your partner is doing every minute of the day, and tucked inside that promise of total visibility sits one of the most efficient suspicion machines ever invented.

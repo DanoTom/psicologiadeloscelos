@@ -14,7 +14,7 @@ Analiza cómo la caída de las garantías institucionales tradicionales transfor
 A partir de lecturas filosóficas y literarias (de Proust a Kierkegaard y Sartre), explora el cruce entre los celos, la mirada, los juegos de seducción y la vulnerabilidad narcisista, retomado en el capítulo 2.
 
 **Mitchell, Stephen A.** *Can Love Last? The Fate of Romance Over Time.* Nueva York, W. W. Norton & Company, 2002. *(En español: ¿Puede durar el amor?)*  
-Un clásico del psicoanálisis relacional. Mitchell muestra con rara lucidez por qué el deseo se apaga cuando las parejas intentan blindar la seguridad contra el riesgo de la dependencia, eje clave del capítulo 8.
+Un clásico del psicoanálisis relacional. Mitchell muestra con precisión por qué el deseo se apaga cuando las parejas intentan blindar la seguridad contra el riesgo de la dependencia, eje clave del capítulo 8.
 
 **Phillips, Adam.** *Monogamy.* Londres, Faber & Faber, 1996. *(En español: Monogamia.)*  
 Un libro breve, paradójico y aforístico sobre la exclusividad, la sospecha y lo que significa aceptar que la persona amada tiene deseos y mundos que nos excluyen. Aporta ideas decisivas a los capítulos 2 y 8.
@@ -89,7 +89,7 @@ Dos ensayos breves y punzantes sobre cómo el imperativo contemporáneo de visib
 Dos investigaciones sociológicas fundamentales para entender por qué ser elegido o desplazado impacta tan hondo en nuestra autoestima moderna y cómo la abundancia aparente del mercado digital alimenta la sensación de reemplazabilidad (capítulos 3 y 6).
 
 **Proust, Marcel.** «Un amor de Swann», en *Por el camino de Swann* (*En busca del tiempo perdido*, vol. I, 1913).  
-La radiografía literaria insuperable sobre los celos retrospectivos y la trampa de exigir cada detalle del pasado del ser amado (capítulo 5).
+La radiografía literaria clásica sobre los celos retrospectivos y la trampa de exigir cada detalle del pasado del ser amado (capítulo 5).
 
 **Shakespeare, William.** *Otelo* (c. 1603–1604), Acto III, Escena 3.  
 La escena central en la que Yago siembra la sospecha y Otelo exige la «prueba ocular», analizada en el capítulo 1.
