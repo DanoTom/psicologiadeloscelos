@@ -30,8 +30,8 @@ TRIM_H_IN = 8.5
 EDITIONS = {
     "es": {
         "lang": "es",
-        "pages": 164,
-        "spine_in": 164 * 0.0025,  # 0.4100"
+        "pages": 162,
+        "spine_in": 162 * 0.0025,  # 0.4050"
         "author": "DANIEL TOMMASI",
         "title_plain": "Psicología de las personas celosas",
         "title_lines_centered": ["Psicología", "de las personas", "celosas"],
@@ -54,8 +54,8 @@ EDITIONS = {
     },
     "en": {
         "lang": "en-US",
-        "pages": 164,
-        "spine_in": 164 * 0.0025,  # 0.4100"
+        "pages": 162,
+        "spine_in": 162 * 0.0025,  # 0.4050"
         "author": "DANIEL TOMMASI",
         "title_plain": "Inside the Psychology of Jealous People",
         "title_lines_centered": ["Psychology of", "Jealous People"],
