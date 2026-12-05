@@ -3,3 +3,4 @@ __pycache__/
 .DS_Store
 design/previews/
 *.tmp
+aplus/build_html/

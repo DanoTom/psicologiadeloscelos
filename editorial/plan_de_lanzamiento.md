@@ -18,7 +18,7 @@
 ## 2. Primeras dos semanas
 
 - **Author Central** (`author.amazon.es` y `author.amazon.com`): reclamar el libro, foto, biografía breve y enlace a *El Reflejo*.
-- **Contenido A+:** los tres módulos sobrios que propone `kdp_metadata/kdp_es_amazon_es.md`.
+- **Contenido A+:** cinco módulos listos en `aplus/contenido_aplus_es.md` (textos, imágenes y vista previa). Faltan las cuatro ilustraciones del módulo 2 y una foto real del autor.
 - **Primeras reseñas:** ofrecer el eBook a lectores reales (suscriptores de *El Reflejo*, colegas) pidiendo una reseña honesta, sin condicionarla. Nunca pagar ni intercambiar reseñas: Amazon las elimina y puede sancionar la cuenta. Las de familiares directos suelen ser borradas.
 
 ## 3. Promoción orgánica (en orden de prioridad)
