@@ -35,7 +35,7 @@ Los celos tienen mala prensa y poca explicación. Este libro los toma en serio, 
 ## Módulo 2 · Cuatro recorridos
 **Tipo:** Standard Four Images & Text (220 × 220 cada imagen)
 **Titular del módulo:** Cuatro recorridos
-**Imágenes:** ilustraciones pendientes (ver más abajo)
+**Imágenes:** `02_recorrido_1_220x220.jpg` a `02_recorrido_4_220x220.jpg`, en este orden
 
 1. **Nunca somos dos**
    Por qué la sombra de un tercero aparece incluso en parejas donde nadie traicionó a nadie, y qué tiene que ver el deseo con eso. Capítulos 1 y 2.
@@ -72,7 +72,7 @@ Cuando los celos se convierten en control, el libro lo dice con claridad y seña
 
 ## Módulo 5 · Sobre el autor
 **Tipo:** Standard Single Right Image (300 × 300)
-**Imagen:** foto real de Daniel, cuadrada, de al menos 600 × 600 px. Luz natural y fondo sobrio, de ser posible en tonos que no choquen con el azul y el hueso.
+**Imagen:** `05_autor_300x300.jpg`. Es la foto real, en tamaño discreto dentro de un campo hueso y con un duotono azul noche suave para que entre en la paleta del libro.
 **Texto alternativo:** Retrato de Daniel Tommasi, psicólogo y escritor
 
 **Titular:**
@@ -83,7 +83,9 @@ Daniel Tommasi es licenciado en Psicología, psicoterapeuta y escritor. En su tr
 
 ---
 
-## Ilustraciones del módulo 2
+## Ilustraciones del módulo 2 (hechas)
+
+Las cuatro ilustraciones están en `aplus/src/ilustraciones/` a resolución completa, para reutilizarlas en Pinterest y *El Reflejo*. Estos fueron los prompts.
 
 Cuatro escenas del libro, sin rostros, en el mismo lenguaje pictórico de la tapa. Conviene generarlas con la ilustración de tapa (`design/assets/cover_art_mirror_seam.png`) como referencia de estilo, y si es posible con la misma herramienta con que se hizo. La serie sirve también para pines de Pinterest y cabeceras de *El Reflejo*.
 
@@ -95,7 +97,16 @@ Cuatro escenas del libro, sin rostros, en el mismo lenguaje pictórico de la tap
 3. **El pasado y la pantalla:** A dark bedroom at 2 a.m. A phone lies on the nightstand, its cold glow lighting the edge of an empty pillow. Next to it, an open shoebox of old printed photographs, one of them slipping out face down.
 4. **Amar sin garantías:** A worn armchair by a window in late afternoon light, a terracotta throw over its arm. On the low table in front of it, a phone lies face down beside a cup of tea.
 
-Cuando estén, se guardan como `aplus/es/02_recorrido_1.jpg` … `02_recorrido_4.jpg` (cuadradas, 440 × 440 px o más) y se suben al módulo 2.
+
+## Cómo cargarlo en KDP
+
+1. En KDP, pestaña **Marketing** → **Administrador de contenido A+** → elegir **Amazon.es** → **Comenzar a crear contenido A+**.
+2. Nombre interno: «Psicología de las personas celosas · ES». Idioma: español.
+3. Agregar los cinco módulos en el orden de arriba. En cada imagen, subir el archivo, aceptar el recorte que propone el editor (ya tienen la proporción exacta) y pegar el texto alternativo.
+4. En el módulo 3, dejar vacíos el titular y el texto. Si el editor no lo permite, avisar y se rehace la cita en 970 × 600.
+5. **Aplicar ASIN:** agregar los dos ASIN de la edición en español, tapa blanda y Kindle, para que el contenido aparezca en ambas fichas.
+6. Revisar la vista previa de escritorio y de móvil y **enviar para revisión**. Amazon suele tardar hasta 7 días.
+7. Si después se publica en Amazon.com o Amazon.com.mx, usar **Duplicar** sobre el contenido aprobado y cambiar la tienda.
 
 ## Cuándo reemplazar piezas
 

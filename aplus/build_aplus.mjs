@@ -96,10 +96,25 @@ function square() {
   </div>`;
 }
 
+// 5. Author tile, KDP "Standard Single Right Image": 300 x 300.
+// The portrait is kept small on purpose, centred in a quiet bone field.
+function author() {
+  return `<div class="canvas" style="width:300px;height:300px;background:${C.bone}">
+    <div class="noise" style="opacity:.08"></div>
+    <div style="position:absolute;left:96px;top:58px;width:108px;height:108px;background:url(${A("aplus/src/autor_duotono.jpg")}) center/cover;box-shadow:0 1px 0 rgba(0,0,0,.04)"></div>
+    <div style="position:absolute;left:0;right:0;top:186px;text-align:center">
+      <div style="margin:0 auto;width:28px;height:1.5px;background:${C.accent}"></div>
+      <p class="sans" style="margin-top:14px;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:${C.ink}">Daniel Tommasi</p>
+      <p class="serif" style="margin-top:6px;font-style:italic;font-size:13px;color:${C.warm}">Psicólogo y escritor</p>
+    </div>
+  </div>`;
+}
+
 const PIECES = [
   { file: "01_cabecera_970x600.jpg", w: 970, h: 600, body: banner },
   { file: "03_cita_970x300.jpg", w: 970, h: 300, body: quote },
   { file: "04_libro_300x300.jpg", w: 300, h: 300, body: square, scale: 4 },
+  { file: "05_autor_300x300.jpg", w: 300, h: 300, body: author, scale: 4 },
 ];
 
 // Preview of the whole A+ section as it would sit on the product page.
@@ -120,7 +135,7 @@ function preview() {
     ${p("Los celos tienen mala prensa y poca explicación. Este libro los toma en serio, sin celebrarlos como prueba de amor y sin despacharlos como un defecto. Recorre lo que pasa por dentro cuando aparece la duda, a partir de escenas de la consulta y de lo que la literatura y la investigación saben hoy. Está escrito para leerse como un ensayo, con la claridad de la divulgación y sin recetas.")}
     <div style="height:34px"></div>
     <h3 style="font:700 19px Arial,sans-serif;color:#0F1111;margin-bottom:14px">Cuatro recorridos</h3>
-    <div style="display:flex;gap:30px">${four.map(([img, t, d]) => `<div style="width:220px">${ph(220, 220, "Ilustración pendiente<br><br>" + img)}${h3(t)}${p(d)}</div>`).join("")}</div>
+    <div style="display:flex;gap:30px">${four.map(([img, t, d], i) => `<div style="width:220px"><img src="${A(`aplus/es/02_recorrido_${i + 1}_220x220.jpg`)}" style="width:220px;height:220px;display:block">${h3(t)}${p(d)}</div>`).join("")}</div>
     <div style="height:34px"></div>
     <img src="${A("aplus/es/03_cita_970x300.jpg")}" style="width:970px;display:block">
     <div style="height:34px"></div>
@@ -129,7 +144,7 @@ function preview() {
     <div style="height:34px"></div>
     <div style="display:flex;gap:30px;align-items:flex-start">
       <div style="width:640px">${h3("Sobre el autor")}${p("Daniel Tommasi es licenciado en Psicología, psicoterapeuta y escritor. En su trabajo clínico y en sus ensayos explora los vínculos contemporáneos, la memoria, el deseo y las emociones incómodas de la vida cotidiana.")}</div>
-      ${ph(300, 300, "Foto real del autor<br>(no generada con IA)")}</div>
+      <img src="${A("aplus/es/05_autor_300x300.jpg")}" style="width:300px;display:block"></div>
   </div>`;
 }
 
