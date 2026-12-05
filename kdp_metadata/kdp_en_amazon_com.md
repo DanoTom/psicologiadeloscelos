@@ -1,40 +1,142 @@
-# Amazon KDP Metadata Package — English Edition (`Amazon.com` + Global English Markets)
+# Ficha de subida KDP · *Inside the Psychology of Jealous People*
 
-**Upload-ready build deliverables:**
-- **Paperback Interior PDF:** `build/inside_the_psychology_of_jealous_people_kdp_print.pdf` (162 pages, `5.5" × 8.5"`, cream paper, black ink, no bleed)
-- **Kindle eBook (validated EPUB 3):** `build/inside_the_psychology_of_jealous_people.epub` (`epubcheck`: 0 errors, 0 warnings)
-- **Cover & Spine Specs:** `design/especificaciones_portada_kdp.md` (exact cream-paper spine `0.4050"` / `10.29 mm`)
+Edición en inglés · Amazon.com y tiendas en inglés · diciembre de 2026
 
----
-
-## 1. Core Bibliographic Fields (*Details* Tab)
-
-- **Language:** English
-- **Book Title:** `Inside the Psychology of Jealous People`
-  *(Places the mandatory exact search phrase `Psychology of Jealous People` in the primary Title field for maximum organic ranking weight on `Amazon.com`, while cleanly separating from competitor #1's title and amateur aesthetic).*
-- **Subtitle:** `Desire, Fear of Loss, and the Hidden Logic of Control`
-- **Series:** None (standalone nonfiction title)
-- **Edition Number:** `1` (or leave blank for first edition)
-- **Author:**
-  - First Name: `Daniel`
-  - Last Name: `Tommasi`
-- **Publishing Rights:** I own the copyright and I hold necessary publishing rights.
-- **Primary Marketplace:** `Amazon.com` (with worldwide distribution enabled across `Amazon.co.uk`, `Amazon.ca`, `Amazon.com.au`, and EU stores).
-- **Sexually Explicit Content / Adult Reading Age:** No (general adult nonfiction).
-- **Linking Editions:** Publish **Paperback** and **Kindle eBook** using the exact same Title, Subtitle, and Author Name so Amazon links them on a single detail page. Keep the English edition **separate** from the Spanish edition (independent ISBN/ASIN).
+Las indicaciones están en español. Lo que va dentro de los recuadros se pega **tal cual** en KDP.
+Si el libro ya está publicado, usá esta ficha para revisar campo por campo. Descripción, palabras clave, categorías y precios se pueden cambiar en cualquier momento. El libro sigue a la venta mientras Amazon revisa el cambio.
 
 ---
 
-## 2. Book Description (KDP-Compliant HTML — Paste in *Source* View)
+## 0. Datos clave
 
-> **KDP Policy Compliance (`G201189630`):** Uses strictly supported KDP HTML tags (`<h4>`, `<p>`, `<b>`, `<i>`, `<ul>`, `<li>`), zero emojis, zero URLs, zero price or review claims. Deliberately speaks to **both** major `Amazon.com` reader intents uncovered in `research/analisis_competencia_com.md` (romantic/partner jealousy AND the everyday overlap between jealousy and envy in friendships and close circles) while maintaining serious trade-press credibility. Verified length: **2,353 characters** (KDP cap: 4,000).
+| Campo | Valor |
+|---|---|
+| Título | `Inside the Psychology of Jealous People` |
+| Subtítulo | `Desire, Fear of Loss, and the Hidden Logic of Control` |
+| Autor | `Daniel Tommasi` (nombre `Daniel`, apellido `Tommasi`) |
+| Idioma | English |
+| Páginas | 162 |
+| Formato tapa blanda | 5.5" × 8.5", interior en blanco y negro, papel crema, sin sangrado, acabado mate |
+| Lomo | 0.4050" (10.29 mm) |
+| ISBN tapa blanda | el gratuito que asignó KDP: `__________` (anotarlo acá) |
+| Precio tapa blanda | **$14.99** |
+| Precio Kindle | **$4.99** |
+
+**Archivos**
+
+| Uso | Archivo |
+|---|---|
+| Interior tapa blanda | `build/inside_the_psychology_of_jealous_people_kdp_print.pdf` |
+| Tapa tapa blanda (PDF completo) | `build/cover_inside_the_psychology_of_jealous_people_kdp_print.pdf` |
+| Manuscrito Kindle | `build/inside_the_psychology_of_jealous_people.epub` (epubcheck: 0 errores) |
+| Tapa Kindle | `build/cover_inside_the_psychology_of_jealous_people_kindle.jpg` (1600 × 2560) |
+| Contenido A+ | `aplus/en/` y `aplus/contenido_aplus_en.md` |
+
+**Regla de oro para que Amazon una las dos fichas:** título, subtítulo y nombre de autor idénticos en tapa blanda y Kindle, letra por letra. La edición inglesa nunca se vincula con la española, porque son libros distintos, con sus propios ISBN y ASIN.
+
+---
+
+## 1. eBook Kindle
+
+### 1.1 Kindle eBook Details
+
+| Campo de KDP | Qué poner |
+|---|---|
+| Language | English |
+| Book Title | `Inside the Psychology of Jealous People` |
+| Subtitle | `Desire, Fear of Loss, and the Hidden Logic of Control` |
+| Series | vacío |
+| Edition Number | vacío |
+| Author | Daniel Tommasi |
+| Contributors | ninguno |
+| Description | ver **sección 3** |
+| Publishing Rights | *I own the copyright and I hold the necessary publishing rights* |
+| Primary Audience | Sexually explicit content: **No**. Reading age: vacío |
+| Primary Marketplace | Amazon.com |
+| Categories | ver **sección 4** |
+| Keywords | ver **sección 5** |
+| Release | *I am ready to release my book now* |
+
+### 1.2 Kindle eBook Content
+
+| Campo | Qué hacer |
+|---|---|
+| Manuscript | subir el EPUB |
+| DRM | **Sí**. No se puede cambiar después de publicar. Si ya está publicado, queda como lo elegiste |
+| Kindle eBook Cover | *Upload a cover you already have* → el JPG de 1600 × 2560 |
+| AI-generated content | ver **sección 6** |
+| Kindle eBook ISBN | vacío (Kindle no lo necesita) |
+| Kindle Previewer | abrirlo y revisar índice, cortes de capítulo y notas |
+
+### 1.3 Kindle eBook Pricing
+
+| Campo | Qué poner |
+|---|---|
+| KDP Select | **Inscribir**, 90 días. Exige exclusividad solo del eBook, no de la tapa blanda. Suma lecturas de Kindle Unlimited, que en no ficción en inglés es un canal fuerte de descubrimiento. Y en India, Japón, México y Brasil la regalía del 70 % solo se paga a libros inscritos en Select |
+| Territories | *All territories (worldwide rights)* |
+| Royalty Plan | **70 %** |
+| Precio base | **$4.99** en Amazon.com (regalía ≈ $3.45 por venta) |
+| Otras tiendas | dejar que KDP convierta y redondear: **£3.99** UK, **€4.99** DE/FR/ES/IT/NL, **C$6.99** CA, **A$7.99** AU. El resto, automático |
+| Book Lending | activado (viene con el 70 %) |
+
+---
+
+## 2. Tapa blanda
+
+### 2.1 Paperback Details
+
+Los mismos valores que en 1.1: idioma, título, subtítulo, autor, descripción, derechos, público, tienda principal, categorías y palabras clave. Copiarlos exactamente igual.
+
+### 2.2 Paperback Content
+
+| Campo | Qué poner |
+|---|---|
+| Print ISBN | *Get a free KDP ISBN* (ya asignado). Imprint: *Independently published* |
+| Publication Date | vacío |
+| Ink and Paper Type | *Black & white interior with cream paper* |
+| Trim Size | *5.5 x 8.5 in* |
+| Bleed Settings | *No Bleed* |
+| Paperback Cover Finish | **Matte** (acompaña la estética de la tapa) |
+| Reading Direction | *Left to right* |
+| Manuscript | subir el PDF interior |
+| Book Cover | *Upload a cover you already have (print-ready PDF only)* → el PDF de tapa |
+| AI-generated content | ver **sección 6** |
+| Print Previewer | revisar que KDP calcule 162 páginas y un lomo de 0.4050". Si muestra otra cosa, avisar antes de aprobar |
+| Proof copy | pedir una copia impresa antes de la promoción fuerte |
+
+La página de créditos del interior no muestra el ISBN porque no lo tenía cuando se generó el PDF. KDP no lo exige: el ISBN ya está en el código de barras y en la ficha. Si querés que figure, se regenera el interior en un minuto y se sube como actualización. Tiene las mismas 162 páginas, así que la tapa no cambia.
+
+### 2.3 Paperback Rights & Pricing
+
+| Tienda | Precio | Costo de impresión | Regalía (60 %) |
+|---|---:|---:|---:|
+| **Amazon.com** | **$14.99** | $2.94 | **$6.05** |
+| Amazon.co.uk | £11.99 | £2.47 | £4.72 |
+| Amazon.ca | C$19.99 | C$3.85 | C$8.14 |
+| Amazon.de / .fr / .es / .it / .nl | €13.99 | KDP lo calcula | KDP lo muestra |
+| Amazon.com.au y otras | lo que calcule KDP, redondeado a ,99 | KDP lo calcula | KDP lo muestra |
+
+- **Territories:** *All territories (worldwide rights)*.
+- **Expanded Distribution:** **activarla**. Pone el libro en catálogos de librerías y bibliotecas sin bajar la regalía de Amazon. Con esa distribución la regalía es de $3.06 por ejemplar. Si aparecen vendedores externos con precios raros en la ficha, se desactiva en cualquier momento.
+
+Por qué $14.99: es el precio del libro de psicólogo mejor posicionado en la competencia ($14.95) y señala libro de autor frente a las ediciones baratas de $8.99 a $11.02. El eBook a $4.99 queda en la franja del 70 % y funciona como ancla accesible al lado de la tapa blanda.
+
+---
+
+## 3. Descripción
+
+Pegar en el editor de descripción de KDP. Usa solo etiquetas que KDP admite, sin enlaces, precios ni reseñas. Ocupa unos 2.300 caracteres, cuando el máximo es 4.000.
+
+Cambios respecto de la versión anterior:
+- «a clear, honest, and deeply readable portrait» pasa a «a clear and honest portrait», sin autoelogio.
+- El cierre «an essential guide» pasa a la idea del libro: entender los celos para dejar de obedecerlos.
 
 ```html
 <h4>Nobody decides to become jealous. One ordinary evening, doubt walks into the room and changes the temperature of everything.</h4>
 
 <p>For generations, jealousy was romanticized as proof of passion. Today it is dismissed just as quickly as a character flaw or a sign of toxicity. Neither shortcut explains what actually goes on inside a person’s mind when the fear of losing someone begins to run their days.</p>
 
-<p>In <i>Inside the Psychology of Jealous People</i>, psychologist, psychotherapist, and writer Daniel Tommasi examines the hidden architecture of one of our most universal and least understood emotions. Moving from vivid everyday scenes to classical and contemporary psychoanalysis, attachment research, empirical psychology, and literature, he offers a clear, honest, and deeply readable portrait of how jealousy really works.</p>
+<p>In <i>Inside the Psychology of Jealous People</i>, psychologist, psychotherapist, and writer Daniel Tommasi examines the hidden architecture of one of our most universal and least understood emotions. Moving between everyday scenes, psychoanalysis, attachment research, empirical psychology, and literature, he offers a clear and honest portrait of how jealousy really works.</p>
 
 <p><b>Inside this book, you will explore:</b></p>
 <ul>
@@ -48,76 +150,82 @@
 <li><b>Loving without guarantees:</b> grounded clinical principles for letting go of surveillance without giving up intimacy or desire.</li>
 </ul>
 
-<p>Written without clichés, moralizing, or empty ten-step promises, this book is an essential guide for anyone trying to understand jealousy in themselves or in someone they love.</p>
+<p>This is not a ten-step program. It is a book for anyone who wants to understand jealousy, in themselves or in someone they love, well enough to stop obeying it.</p>
 ```
 
 ---
 
-## 3. Seven Backend Keyword Boxes (`Amazon.com` SEO Strategy)
+## 4. Categorías (hasta 3)
 
-**KDP Keyword Optimization Rules Applied:**
-- Strictly **≤50 characters** per box.
-- **Zero repetition** of words already indexed from Title & Subtitle (`inside`, `psychology`, `jealous`, `people`, `desire`, `fear`, `loss`, `hidden`, `logic`, `control`).
-- No wasted commas or filler words; targets the full cluster of high-intent US/UK queries across romantic jealousy, retroactive jealousy, envy, attachment theory, social media surveillance, and serious psychoanalytic nonfiction.
+Son nodos reales de Amazon.com donde hoy rankean los libros más cercanos al tuyo (`research/kdplook-psychology-of-jealous-people.csv`). En el selector de KDP, escribí el nombre en el buscador y elegí la ruta de libros (*Books*). Los nombres de la ruta pueden variar un poco según el formato.
 
-| Box | Exact String to Paste in KDP | Chars | Search Intent Captured |
-|---|---|---:|---|
-| **1** | `overcome jealousy relationship insecurity trust` | 47 | Core romantic jealousy, insecurity, trust issues |
-| **2** | `retroactive jealousy partner past obsessive` | 43 | High-volume niche: retroactive jealousy / partner's past |
-| **3** | `anxious avoidant attachment style abandonment` | 45 | Readers searching attachment-based relationship psychology |
-| **4** | `envy vs jealousy friendships toxic comparison` | 45 | Captures `.com` social/envy search intent cleanly |
-| **5** | `social media stalking phone snooping suspicion` | 46 | Digital jealousy, phone checking, online monitoring |
-| **6** | `morbid jealousy projection possessive partner` | 45 | Clinical/severe jealousy, projection, possessiveness |
-| **7** | `psychoanalysis love essays emotional boundaries` | 47 | Serious trade nonfiction & psychoanalytic essay readers |
+| # | Categoría | Por qué |
+|---|---|---|
+| 1 | **Interpersonal Relations** (Psychology / Self-Help) | Es la estantería natural del libro, y ahí rankean títulos de psicología de vínculos |
+| 2 | **Emotional Mental Health** | Es donde rankea el libro de psicólogo mejor posicionado del nicho |
+| 3 | **Love & Romance** (Relationships), o **Love, Dating & Attraction** si el selector no ofrece la primera | Captura al lector de celos en pareja, que es la búsqueda principal |
+
+**Alternativas** si alguna no aparece: *Emotions* (Self-Help) o *Psychoanalysis*.
+
+**Evitar:** *Dark Psychology*, *Personality Disorders*, *Codependency* y *Self-Help Humor*. Atraen lectores que esperan otro libro, y eso termina en reseñas bajas.
 
 ---
 
-## 4. Three Recommended KDP Browse Categories (`Amazon.com`)
+## 5. Palabras clave (7 casillas)
 
-Based directly on our live `Amazon.com` competitor audit (`research/kdplook-psychology-of-jealous-people.csv`) — where competitor #1 is badly miscategorized in *Self-Help & Psychology Humor* while the strongest legitimate psychologist-authored title (#14, BSR `143,182`) ranks in *Love, Dating & Attraction* and *Emotional Mental Health* — select these 3 high-relevance categories in KDP's 3-category picker:
+Ninguna palabra se repite entre casillas ni con el título o el subtítulo, que Amazon ya indexa. Cada casilla tiene 50 caracteres o menos.
 
-1. **Category 1 (Core Clinical / Relational Psychology):**  
-   `Health, Fitness & Dieting > Psychology & Counseling > Interpersonal Relations`  
-   *(Direct match with verified BSR node `Interpersonal Relations (Books)` seen in top-ranking titles).*
-2. **Category 2 (Relationships & Intimacy):**  
-   `Health, Fitness & Dieting > Relationships > Love & Romance`  
-   *(High buyer intent for couples and romantic-jealousy readers; maps closely to `Love, Dating & Attraction`).*
-3. **Category 3 (Emotions / Depth Psychology):**  
-   `Health, Fitness & Dieting > Psychology & Counseling > Emotions`  
-   *(Alternative more specialized shelf with lower competition if you want an easier Top 100 badge at launch: `Health, Fitness & Dieting > Psychology & Counseling > Psychoanalysis` or `Self-Help > Emotions`).*
+| # | Pegar | Intención de búsqueda |
+|---|---|---|
+| 1 | `overcome jealousy relationship insecurity trust` | celos en pareja, inseguridad, confianza |
+| 2 | `retroactive partners past obsessive thoughts` | celos retrospectivos, el pasado de la pareja |
+| 3 | `anxious avoidant attachment style abandonment` | lectores de teoría del apego |
+| 4 | `envy friendship narcissism psychoanalysis` | envidia, amistad, lector de ensayo |
+| 5 | `social media stalking phone snooping suspicion` | celos digitales, revisar el teléfono |
+| 6 | `morbid projection possessive coercive controlling` | celos graves, proyección, control |
+| 7 | `husband wife boyfriend girlfriend marriage couples` | búsquedas tipo «jealous husband / boyfriend» |
 
-> **Launch Tip:** Avoid `Dark Psychology` or `Personality Disorders` categories — they attract buyers expecting sensational manipulation tactics rather than serious literary psychology, which leads to mismatched expectations and lower review averages.
-
----
-
-## 5. Pricing & Royalty Strategy (Verified 2026 KDP Rates)
-
-### A. Paperback (`162 pages`, `5.5" × 8.5"`, black ink, cream paper)
-
-Official 2026 KDP printing formula for regular trim (`110–828` pages):
-- **`Amazon.com` printing cost:** `$1.00 + (162 × $0.012) = $1.00 + $1.944 = $2.94`
-- **`Amazon.co.uk` printing cost:** `£0.85 + (162 × £0.010) = £2.47`
-- **`Amazon.ca` printing cost:** `C$1.26 + (162 × C$0.016) = C$3.85`
-- **KDP Royalty Tier:** List prices at or above `$9.99` (`£7.99`, `C$13.99`) earn **60%** minus printing cost (`40%` on Expanded Distribution).
-
-| Marketplace & Strategy | List Price | Print Cost | 60% Net Royalty | Competitive Positioning vs. Top 16 CSV |
-|---|---:|---:|---:|---|
-| **`Amazon.com` — Recommended Primary** | **$14.99** | $2.94 | **$6.05** | Matches psychologist-authored #14 (`$14.95`); signals real trade book vs. `$8.99–$11.02` amateur books (`$0.00` royalty for #1!) |
-| **`Amazon.com` — Launch Penetration Option** | **$13.99** | $2.94 | **$5.45** | Slightly undercuts `$14.95–$14.99` rivals while preserving `$5.45` margin for Amazon Ads |
-| **Expanded Distribution (at `$14.99`, 40%)** | **$14.99** | $2.94 | **$3.06** | Healthy margin if libraries/bookstores order via Ingram/Expanded |
-| **`Amazon.co.uk` — Recommended** | **£11.99** | £2.47 | **£4.72** | Standard UK trade nonfiction paperback price point |
-| **`Amazon.ca` — Recommended** | **C$19.99** | C$3.85 | **C$8.14** | Standard Canadian trade paperback price point |
-
-### B. Kindle eBook (`Amazon.com` + Global)
-
-- **EPUB file size:** ~87 KB (KDP 70% delivery fee ≈ `$0.01–$0.02`).
-- **Recommended Price:** **`$4.99`** (`£3.99` UK / `C$6.99` CA) → **70% royalty ≈ `$3.48`** per sale.
-  - Why `$4.99` beats the `$11.99–$19.99` Kindle prices of competitors #4, #5, #9, #10 in the CSV: several KDP competitors overprice thin Kindle editions above `$9.99` (dropping them to the 35% royalty band and hurting conversion!). Pricing at `$4.99` captures the **70% royalty sweet spot**, maximizes impulse conversion, and creates an attractive price anchor next to the `$14.99` paperback.
-- **Optional KDP Select / Kindle Unlimited:** Worth testing for an initial 90-day cycle on `Amazon.com` to accumulate page reads (`KENP`) and verified ratings quickly, then re-evaluating wide eBook distribution.
+Respecto de la versión anterior, saqué las repeticiones («jealousy» aparecía en cuatro casillas y «partner» en dos) para usar ese espacio en términos nuevos.
 
 ---
 
-## 6. Post-Launch Visibility Checklist (`Amazon.com`)
-- **Amazon Author Central (`author.amazon.com`):** Link the English edition (and Daniel's existing *Therapist Planner & Session Notes* if published under the same author name) to build immediate professional credibility on the detail page.
-- **A+ Content (3 restrained editorial modules):** (1) Clean typographic banner echoing the matte cover aesthetic, (2) 4-column visual overview of the book's arc (*The Mechanics of Desire · Attachment & Envy · The Past & the Screen · Loving Without Guarantees*), and (3) Author bio emphasizing clinical practice and literary essays.
-- **Initial Amazon Ads seed keywords (Exact & Phrase match):** `psychology of jealous people`, `retroactive jealousy book`, `overcoming jealousy in relationships`, `jealousy psychology`, `attachment theory jealousy`, `understanding jealous partner`.
+## 6. Contenido generado con IA
+
+KDP pregunta por separado si hay contenido **generado** con IA en **texto**, **imágenes** y **traducciones**. Su regla:
+- Si una herramienta de IA creó el contenido, cuenta como **generado por IA**, aunque después se haya editado mucho.
+- Si la IA solo ayudó a corregir, pulir o pensar ideas sobre algo que hiciste vos, es **asistido por IA** y no hace falta declararlo.
+
+| Rubro | Cómo responder |
+|---|---|
+| Texto | escrito por vos → **No** |
+| Imágenes | si la ilustración de tapa se generó con una herramienta de IA → **Sí**, indicando la herramienta |
+| Traducciones | si la versión inglesa se produjo con una herramienta de IA, aunque después se revisara → **Sí** |
+
+Responder con exactitud protege la cuenta. Según lo que informó Amazon, esta declaración no se muestra a los lectores.
+
+---
+
+## 7. Después de publicar
+
+1. **Vinculación de formatos:** en hasta 72 horas Amazon une tapa blanda y Kindle en una sola ficha. Si no pasa, ir a KDP → *Contact Us* → *Link formats*.
+2. **Author Central** (`author.amazon.com`): reclamar el libro, subir la misma foto del A+ y pegar esta biografía:
+   ```
+   Daniel Tommasi is a psychologist, psychotherapist, and writer. In his clinical practice and essays, he explores contemporary relationships, memory, desire, and the quieter fractures of everyday emotional life. He writes El Reflejo, a Spanish-language newsletter of essays. His book is also available in Spanish as Psicología de las personas celosas.
+   ```
+3. **Contenido A+:** cargar los cinco módulos de `aplus/contenido_aplus_en.md` y aplicarlos a los dos ASIN en inglés.
+4. **Reseñas:** ofrecer el libro a lectores reales de habla inglesa, pidiendo una reseña honesta y sin condicionarla. Nunca pagar ni intercambiar reseñas.
+5. **Publicidad (Amazon Ads):** no antes de tener 10 reseñas. Para entonces, palabras semilla en concordancia exacta y de frase: `psychology of jealous people`, `retroactive jealousy book`, `jealousy psychology`, `overcoming jealousy in relationships`, `attachment theory jealousy`.
+6. **Promociones de precio:** con KDP Select se puede hacer una *Kindle Countdown Deal* (precio rebajado por unos días) una vez cada 90 días. Conviene guardarla para cuando haya reseñas.
+
+---
+
+## 8. Lista final antes de pulsar Publish
+
+- [ ] Título, subtítulo y autor idénticos en Kindle y tapa blanda
+- [ ] Descripción de la sección 3 pegada y revisada en la vista previa
+- [ ] 3 categorías y 7 palabras clave
+- [ ] Previewer de tapa blanda: 162 páginas y lomo 0.4050"
+- [ ] Kindle Previewer revisado
+- [ ] Declaración de IA respondida con exactitud
+- [ ] Precios: $14.99 tapa blanda, $4.99 Kindle, KDP Select activo
+- [ ] Copia de prueba pedida

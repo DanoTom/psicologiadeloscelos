@@ -31,7 +31,8 @@
 
 - Al crear la tapa blanda en KDP, Amazon asigna un ISBN. Hay que **incrustarlo y regenerar** antes de subir el interior:
   `python3 design/build_books.py --isbn-en <ISBN>`
-- Metadatos listos en `kdp_metadata/kdp_en_amazon_com.md` (USD 14,99, 162 páginas).
+- Ficha de subida completa y ordenada en `kdp_metadata/kdp_en_amazon_com.md`: campos de KDP, descripción, categorías, palabras clave, precios y declaración de IA.
+- Contenido A+ en inglés listo en `aplus/contenido_aplus_en.md` (imágenes en `aplus/en/`).
 - Revisión final hecha (diciembre de 2026): erratas y frases ambiguas corregidas en los capítulos 1, 3, 5, 6, 7 y 8, la misma corrección de Phillips y la credencial. «Licenciado en Psicología» no se traduce «licensed psychologist», que en EE. UU. implica una licencia estatal: ahora dice «psychologist, psychotherapist, and writer» en la contratapa, el colofón y la descripción de KDP.
 - Si es posible, que un lector nativo de inglés lea el PDF antes de pedir la copia de prueba.
 

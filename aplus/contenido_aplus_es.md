@@ -1,7 +1,7 @@
 # Contenido A+ · *Psicología de las personas celosas* (Amazon.es)
 
 Vista previa completa: `aplus/es/vista_previa_aplus_es.png`
-Imágenes: `aplus/es/` (regenerables con `node aplus/build_aplus.mjs`)
+Imágenes: `aplus/es/` (regenerables con `node aplus/build_aplus.mjs es`)
 
 ## Criterio
 
