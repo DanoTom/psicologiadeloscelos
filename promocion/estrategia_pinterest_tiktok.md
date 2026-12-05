@@ -1,0 +1,221 @@
+# Estrategia de promoción en Pinterest y TikTok
+
+*Psicología de las personas celosas* y, cuando esté publicada, *Inside the Psychology of Jealous People*. Diciembre de 2026.
+
+## La idea en dos líneas
+
+**Pinterest** sirve para que nos encuentren cuando buscan algo sobre celos. Es gratis, se publica todos los jueves y el efecto se acumula durante meses. **TikTok** sirve para llegar a quienes todavía no buscan nada: primero publicamos sin pagar, y solo ponemos unos pocos dólares detrás de lo que ya funciona solo. Las dos redes usan las mismas piezas, con la estética y la voz del libro.
+
+## De dónde partimos
+
+- **Pinterest tarda unas tres semanas** en empezar a mostrar un pin. Los títulos con palabras de búsqueda funcionan mejor. Lo aprendimos con los planners.
+- **Pinterest da impresiones, pero pocos clics a Amazon:** con los planners hubo uno en dos meses. Hay que medirlo como un canal lento, que suma vistas y guardados antes que ventas.
+- **El español rinde menos en Pinterest:** con los planners, un pin en español tuvo 96 impresiones de promedio y uno en inglés, 247. Igual empezamos por el español, porque es la edición que ya está a la venta. La inglesa se suma cuando tenga su ficha en Amazon.
+- **Sin rostros.** Encaja con tu pudor y con el criterio del A+: escenas pictóricas, texto, el libro real y nunca personas generadas por IA.
+- **Video o carrusel.** En TikTok, el video llega a más gente nueva y el carrusel de fotos genera más interacción y más guardados ([Buffer](https://buffer.com/resources/data-best-content-format-social-media/), [Metricool](https://metricool.com/tiktok-study/)). Por eso cada publicación sale en los dos formatos, hechos con las mismas imágenes.
+- **Diciembre es el mes más caro para la publicidad**, por las compras de fin de año, y enero suele ser de los más baratos. Diciembre es para probar sin pagar, y los impulsos pagos arrancan en enero.
+
+## A quién le hablamos
+
+1. **Quien siente celos y se avergüenza de sentirlos.** Es el lector central del libro: los cinco segundos, Barthes, los celos retrospectivos.
+2. **Quien convive con los celos de otra persona.** Las señales de control, sospecha o paranoia, celos o envidia.
+3. **Lectores de psicología y de ensayo.** Las frases, BookTok, los autores del libro (Barthes, Proust, Freud, Shakespeare).
+
+También están los colegas que ya te siguen en Pinterest por los planners: un psicólogo puede recomendarle el libro a un paciente.
+
+**Regla de tono:** el libro no da recetas, así que la promoción tampoco. Explicamos cómo funcionan los celos, sin «5 tips». Un título puede usar las palabras con que la gente busca («¿celos o intuición?») siempre que el contenido le dé algo real a quien hace clic.
+
+## Las piezas: un solo sistema para las dos redes
+
+| Pieza | Qué es | Quién la hace | Dónde va |
+|---|---|---|---|
+| **Infografía** | Un mecanismo del libro explicado en una imagen: tabla, lista o bucle | Yo, por código: el texto sale exacto y sin la etiqueta de IA | Pinterest |
+| **Frase** | Una frase textual del libro sobre azul noche, con el libro en 3D | Yo | Pinterest y diapositivas de TikTok |
+| **Escena** | Una ilustración sin rostros con una situación de celos y una línea de texto | Vos generás la imagen en ChatGPT y yo la compongo | Pinterest y la primera diapositiva de TikTok |
+| **Carrusel o video** | Seis o siete diapositivas verticales: escena, mecanismo, frase del libro y el libro | Yo | TikTok, y el video también como pin |
+| **Producto** | El libro en 3D con «Nadie decide volverse celoso» | Yo | Pinterest, una vez por mes |
+
+**Reglas fijas**
+
+- Lo que se presenta como frase del libro es textual. Lo demás es una paráfrasis fiel, y cada pieza indica el capítulo de donde sale.
+- El texto en español va con tuteo neutro, como el libro, porque el público está repartido entre España y Latinoamérica.
+- El libro que aparece es siempre el real: el mockup se arma con la tapa. Nunca va un libro dibujado por IA.
+- Las escenas no muestran rostros: solo figuras de espaldas o en sombra. Las imágenes hechas con IA se declaran como tales; Pinterest y TikTok suelen detectarlas solos por sus metadatos ([TikTok](https://newsroom.tiktok.com/helping-people-spot-and-understand-aigc-on-tiktok?lang=en-150)).
+- El contenido sobre control y maltrato siempre cierra indicando que se busque apoyo, y nunca se promociona pagando.
+
+**Todo sale de un solo archivo.** Los textos están en `promocion/piezas.mjs` y `node promocion/build_promo.mjs` genera las imágenes, los videos y las fichas con título, descripción y texto alternativo. Para sumar una pieza, se agrega al archivo y se vuelve a correr el generador.
+
+---
+
+## Pinterest
+
+### Cuenta y tableros
+
+Usamos **la misma cuenta y la misma rutina de los jueves** que los planners. Así no arrancamos de cero. Conviene que la biografía del perfil diga las dos cosas, algo como «Psicólogo y autor. Herramientas para el consultorio y ensayos sobre los vínculos». Los tableros siguen siendo de un solo idioma.
+
+| Tablero | Idioma | Qué va |
+|---|---|---|
+| Celos en la pareja | Español | Infografías, escenas y el libro |
+| Frases sobre el amor y los celos | Español | Frases |
+| Jealousy in Relationships | Inglés | Lo mismo, cuando salga la edición inglesa |
+| Quotes on Love and Jealousy | Inglés | Frases en inglés |
+
+Las descripciones de cada tablero están en `promocion/pinterest/fichas_es.md` y `fichas_en.md`.
+
+### Ritmo
+
+**Tres pines del libro por jueves**, aparte de los cuatro de los planners. Cada semana va una mezcla de formatos, para ver cuál rinde.
+
+**Primeras cinco semanas, en español (listas):**
+
+| Jueves | Pin 1 | Pin 2 | Pin 3 |
+|---|---|---|---|
+| 10 de diciembre | Celos y envidia (infografía) | Los cinco segundos (frase) | El teléfono boca abajo (escena) |
+| 17 de diciembre | Celos retrospectivos: el bucle (infografía) | El pasado no compite contigo (frase) | El rival que vive en el pasado (escena) |
+| 24 de diciembre | Sufrir cuatro veces (infografía) | El pañuelo (frase) | Nunca somos dos (escena) |
+| 31 de diciembre | Sospecha o paranoia (infografía) | El bucle del teléfono (infografía) | Lo que refleja el rival (escena) |
+| 7 de enero | Señales de control (infografía) | Apego seguro (infografía) | El libro (producto) |
+
+**Desde el 14 de enero:**
+
+- Entran las escenas nuevas de ChatGPT (ver abajo) e infografías nuevas.
+- Es temporada de San Valentín: en enero y febrero suben las búsquedas sobre pareja, así que conviene tener pines andando antes del 14 de febrero.
+- **El inglés** arranca el primer jueves después de que la edición inglesa tenga su ficha en Amazon.com, con tres pines por semana en el mismo orden. Las 15 piezas en inglés ya están hechas. El español baja entonces a dos pines por semana.
+- Cada dos semanas, uno de los videos de TikTok se sube también como pin de video.
+
+### Títulos, descripciones y links
+
+- **Título:** la frase que alguien escribiría en el buscador, de 100 caracteres como máximo. Por ejemplo: «¿Celos o intuición? Cuatro preguntas para distinguir sospecha de paranoia».
+- **Descripción:** una idea del capítulo, el libro y su autor, y tres etiquetas. Todas están escritas en las fichas.
+- **Texto alternativo:** siempre.
+- **Links:** cada canal lleva su propia etiqueta de **Amazon Attribution**, para saber qué vende. El pin del producto va a Amazon.es. Las infografías, frases y escenas van a la ficha de Amazon.com, que es la que usa Latinoamérica para el Kindle; es la misma prueba que hacemos con los planners. A las seis semanas se ajusta según los datos.
+
+### Qué miramos
+
+Una vez por mes, en la sesión del jueves: impresiones, guardados y clics salientes por pin, y clics y ventas por etiqueta de Attribution. A las ocho semanas comparamos los formatos y le damos más lugar al que junte más guardados y clics.
+
+---
+
+## TikTok
+
+### Cuenta
+
+- **Pasala a cuenta de empresa.** Es gratis y te da la biblioteca de música comercial, las estadísticas y el link en la biografía. Según varias fuentes, ese link no exige los 1.000 seguidores que piden las cuentas personales, aunque TikTok puede pedir datos del negocio ([Buffer](https://buffer.com/resources/how-to-put-a-link-in-tiktok-bio), [Linktree](https://linktr.ee/blog/how-to-add-a-linktree-to-your-tiktok-bio)).
+- **Música:** solo se pueden promocionar videos con sonido original o con música de la Commercial Music Library ([TikTok](https://ads.tiktok.com/help/article/about-promote-on-tiktok?lang=en), [biblioteca](https://ads.tiktok.com/resources/help/article/commercial-music-library)). Por eso los videos salen sin audio: el sonido se elige dentro de TikTok, de esa biblioteca. Un piano tranquilo o algo ambiental va con el tono.
+- **Nombre y biografía:** «Daniel Tommasi · psicólogo». En la biografía, algo como: «Psicólogo y escritor. Cómo funcionan los celos, el deseo y el miedo a perder. Mi libro, abajo». La foto puede ser el retrato en duotono del A+ o la ilustración de tapa. Eso lo decidís vos.
+- **Idioma:** **español primero.** Es tu idioma y la edición que ya se vende. Una cuenta en inglés tiene sentido solo si el español funciona y la edición inglesa ya está publicada, y llevaría las mismas diapositivas traducidas. No conviene mezclar idiomas en una misma cuenta.
+
+### Formatos, sin mostrar la cara
+
+1. **Carrusel de fotos:** seis o siete diapositivas. Escena con gancho → el mecanismo en tres o cuatro frases cortas → la frase textual del libro → el libro.
+2. **El mismo carrusel como video**, de 30 a 40 segundos, con una transición suave. Ya está generado.
+3. **Opcional, cuando quieras:** tu voz leyendo el video, sin mostrarte. Es el salto de calidad más grande que se puede hacer sin cámara, y un audio propio se puede promocionar.
+
+### Ritmo y texto
+
+- **Tres publicaciones por semana**, alternando carrusel y video. Una hora fija ayuda: arrancá a las 20 h de Argentina y a las dos semanas la ajustamos con lo que muestren las estadísticas sobre cuándo está activa tu audiencia.
+- **Texto de la publicación:** la primera línea dice el gancho con las palabras que la gente busca (TikTok funciona mucho como buscador). Después, el libro y su capítulo, y de tres a cinco etiquetas. El link no va en el texto, porque ahí no se puede tocar.
+- **Comentarios:** respondé breve. Como psicólogo, mejor no dar indicaciones clínicas a una persona concreta en público. Una respuesta base: «Gracias por contarlo. No puedo opinar sobre un caso sin conocerlo, pero el capítulo 7 trabaja justo esa diferencia».
+- **Si el libro está en Kindle Unlimited** (KDP Select), conviene decirlo en la última diapositiva y en el texto: «Incluido en Kindle Unlimited» convierte mucho mejor que un precio.
+
+**Lote 1, en español (listo):**
+
+| Publicación | Formato sugerido | Qué cuenta |
+|---|---|---|
+| Los cinco segundos | Carrusel | El teléfono boca abajo, lo que no se elige y lo que sí |
+| Celos retrospectivos | Video | Preguntar por el pasado como beber agua salada |
+| Celos o envidia | Carrusel | Javier y Valeria: los dos sentimientos mezclados en una misma cena |
+
+**Próximos temas** (salen del libro, tres por semana): sufrir cuatro veces; sospecha o paranoia; el bucle del teléfono; las personas seguras también sienten celos; el mito de «yo no soy celoso» (cap. 4); jugar con fuego para sentir calor (cap. 2); el juicio del martes (cap. 7); la trampa de la transparencia total (cap. 6); el pañuelo de Otelo; lo que no se dice cambia de lugar (cap. 1); el baile que multiplica la sospecha (cap. 4); amar sin garantías (cap. 8).
+
+### Pagar poco y solo detrás de lo que ya funciona
+
+- **Diciembre, sin pagar.** Tres semanas de publicaciones para ver qué gancho retiene.
+- **Desde enero, un impulso por semana:** la mejor publicación de la semana anterior, medida a las 72 horas por la retención (cuánto del video se mira) y los guardados. Promote funciona sobre videos: si no te deja promocionar un carrusel, promocioná su versión en video.
+- **Presupuesto:** de 3 a 5 dólares por impulso, durante uno o dos días. Son entre 20 y 30 dólares por mes, con un tope de 40.
+- **Objetivo:** alternamos dos. Primero «Visitas al sitio web», con el link de Amazon y su propia etiqueta de Attribution, para medir clics y ventas reales. Después «Visualizaciones» o «Visitas al perfil», para sumar seguidores. Con montos tan chicos, una sola prueba no dice mucho: decidimos después de cuatro a seis impulsos.
+- **Audiencia personalizada:**
+  - **Países:** España, México y Estados Unidos, donde el libro se compra fácil.
+  - **Argentina** queda para lo orgánico: el alcance es barato, pero comprar en Amazon desde ahí tiene mucha fricción.
+  - **Edad y género:** de 25 a 54 años, todos los géneros.
+  - **Intereses:** los más cercanos a libros y lectura, relaciones y educación.
+- **No se promociona** el contenido sobre control y maltrato. Se publica igual, sin pagar.
+
+### Qué miramos
+
+- **Cada semana, en TikTok:** visualizaciones, tiempo promedio de reproducción, porcentaje que mira el video completo, visitas al perfil y seguidores nuevos.
+- **De cada impulso:** costo, visualizaciones, visitas al perfil y clics.
+- **En Amazon:** clics y compras por etiqueta de Attribution, y ventas y páginas leídas de Kindle Unlimited por tienda en el panel de KDP (España, Estados Unidos y México).
+- **Decisión a las seis semanas** (mediados de febrero): si los impulsos traen clics a Amazon y seguidores a un costo que baja, seguimos y subimos de a poco. Si después de unos 60 dólares no aparece ninguna venta atribuida y los seguidores no crecen, dejamos de pagar y seguimos solo con lo orgánico.
+
+---
+
+## La rutina de cada semana
+
+**El jueves, en la sesión automática:**
+
+1. Genero las piezas de la semana desde `piezas.mjs`.
+2. Publico los tres pines del libro con la misma conexión de Pinterest de los planners.
+3. Te dejo armado el paquete de TikTok de la semana siguiente: tres publicaciones con imágenes, video y texto.
+4. Te paso los números.
+
+**Vos, una vez por semana:**
+
+1. Cuando haga falta, generás una o dos escenas en ChatGPT con los prompts de abajo y me las pasás.
+2. Subís las tres publicaciones de TikTok desde el teléfono y elegís el sonido. Son unos dos minutos cada una.
+3. Desde enero, lanzás el impulso que te indique.
+
+**Cómo se integra con lo de los planners:** propongo una **segunda tarea programada**, «Pinterest y TikTok del libro», los jueves a las 9:37 de Buenos Aires, después de la de los planners (8:44). Iría en esta sesión, que tiene este repositorio, el generador y el manuscrito. La tarea de los planners no se toca: trabaja en otro repositorio, y si una falla, la otra sigue. **No la creo sin tu OK.**
+
+---
+
+## Escenas nuevas para ChatGPT
+
+**Cómo pedirlas:**
+
+- Adjuntá como referencia de estilo la ilustración de tapa (`design/assets/cover_art_mirror_seam.png`) y una de las cuatro del A+.
+- Pedí formato **vertical 2:3**. Sirve entero para Pinterest y, recortando los costados, para TikTok.
+
+**Estilo (agregar a cada prompt):**
+> Quiet painterly editorial illustration matching the reference images: matte gouache texture, soft paper grain, muted palette of deep navy, warm bone and charcoal with a single terracotta accent. Still, intimate scene with soft light, in the spirit of Vilhelm Hammershøi. No faces visible: people only from behind or in shadow. No text, no logos, no readable screens. Vertical 2:3 composition, main subject in the center, calm empty space at both sides and in the lower third.
+
+| # | Escena (del capítulo) | Prompt | Texto que llevaría |
+|---|---|---|---|
+| 1 | La notificación en la cena (cap. 1) | A small kitchen at night after dinner: two plates, a bowl of fruit, and a phone lying face up on the table, its screen glowing softly with an unreadable notification. In the background, slightly out of focus, a man sits on a sofa seen from behind, shoulders tense. Warm lamp light against the cool glow of the phone. | Un nombre se ilumina en su pantalla. *El sobresalto no se elige.* |
+| 2 | Volver a casa en silencio (cap. 1) | A couple walking home along a quiet city street at night, seen from behind, a small but noticeable gap between them; she walks with her arms crossed. Streetlights reflect on the wet pavement and their shadows stretch ahead. | Él elogió a una colega. Ella sonrió toda la cena. *Camino a casa, el silencio.* |
+| 3 | Las tres de la mañana (cap. 1) | A dark bedroom at 3 a.m.: a person sits on the edge of the bed seen from behind, hunched, the cold glow of a phone in their hands lighting the wall. Their partner sleeps under the covers, only a shape. City lights at the window. | Lo que no se dice en voz alta no desaparece. *Se muda a la almohada de las tres de la mañana.* |
+| 4 | El juicio del martes (cap. 7) | A kitchen table late at night covered with papers like evidence: a crumpled receipt, a printed bus timetable, a call log printout with highlighted lines, two cold cups of coffee on opposite sides, two chairs pushed back. A single pendant lamp. No readable text. | Tres horas para probar que el martes no pasó nada. *La calma dura dos días.* |
+| 5 | El punto azul (cap. 6) | A dim hallway at dusk: on a small console table, a phone glows with an abstract map and a single blue dot, no readable text; keys and a folded coat beside it; an apartment door slightly open lets in warm light. | Sabes dónde está y a qué hora se conectó. *¿Y estás más tranquilo?* |
+| 6 | La buena noticia que se enfría (cap. 3) | A small celebration at home: a cake with one lit candle and two glasses of sparkling wine on a table, one of them full and untouched. In the background, a woman stands at the window seen from behind; a framed certificate leans against the wall, no readable text. | Cuando a tu pareja le va bien y algo en ti se apaga, *puede no ser celos. Puede ser envidia.* |
+
+**Revisión antes de publicar**, como con los planners:
+
+- que no haya rostros, letras inventadas ni pantallas legibles;
+- que las manos estén bien;
+- que el terracota sea el único color fuerte.
+
+Si una imagen no pasa la revisión, ese jueves va una infografía de reserva.
+
+---
+
+## Lo que falta para arrancar el 10 de diciembre
+
+1. **Links:** los ASIN de la edición en español (tapa blanda y Kindle), o directamente los links con etiqueta de Attribution: uno de Amazon.es y uno de Amazon.com para Pinterest, y dos de Amazon.com para TikTok (biografía e impulsos).
+2. **Tu OK para crear los dos tableros en español** y publicar los tres primeros pines el jueves 10.
+3. **Tu OK para la tarea programada** de los jueves.
+4. **TikTok:** pasar la cuenta a empresa, decirme cómo se llama y elegir la foto de perfil.
+5. **El ISBN de la edición inglesa**, cuando KDP te deje subirla. Con eso regenero el interior, y los pines en inglés quedan listos para salir.
+
+## Fuentes
+
+- Buffer, análisis de 45 millones de publicaciones (2026): <https://buffer.com/resources/data-best-content-format-social-media/>
+- Metricool, estudio de TikTok 2026: <https://metricool.com/tiktok-study/>
+- Fanpage Karma, carruseles frente a video: <https://www.fanpagekarma.com/insights/carousel-vs-video-performance-tiktok-instagram/>
+- TikTok, qué se puede promocionar con Promote: <https://ads.tiktok.com/help/article/about-promote-on-tiktok?lang=en>
+- TikTok, Commercial Music Library: <https://ads.tiktok.com/resources/help/article/commercial-music-library>
+- TikTok, buenas prácticas de presupuesto: <https://ads.tiktok.com/help/article/budget-best-practices>
+- TikTok, etiquetas de contenido generado con IA: <https://newsroom.tiktok.com/helping-people-spot-and-understand-aigc-on-tiktok?lang=en-150>
+- Link en la biografía de TikTok: <https://buffer.com/resources/how-to-put-a-link-in-tiktok-bio> y <https://linktr.ee/blog/how-to-add-a-linktree-to-your-tiktok-bio>
+- Pinterest, guía para creadores: <https://create.pinterest.com/blog/pinterest-formats-and-features-creator-business/>
+- Tailwind, diseño de pines y texto alternativo: <https://www.tailwindapp.com/blog/pinterest-pin-design-tips>
+- Datos propios del Pinterest de los planners (artefacto «Pinterest de los planners»).

@@ -4,3 +4,4 @@ __pycache__/
 design/previews/
 *.tmp
 aplus/build_html/
+promocion/build_html/

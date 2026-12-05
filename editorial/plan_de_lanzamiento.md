@@ -21,11 +21,11 @@
 - **Contenido A+:** cinco módulos listos en `aplus/contenido_aplus_es.md` (textos, imágenes y vista previa). Faltan las cuatro ilustraciones del módulo 2 y una foto real del autor.
 - **Primeras reseñas:** ofrecer el eBook a lectores reales (suscriptores de *El Reflejo*, colegas) pidiendo una reseña honesta, sin condicionarla. Nunca pagar ni intercambiar reseñas: Amazon las elimina y puede sancionar la cuenta. Las de familiares directos suelen ser borradas.
 
-## 3. Promoción orgánica (en orden de prioridad)
+## 3. Promoción orgánica
 
-1. ***El Reflejo* (Substack) es el activo principal**, porque ya tiene lectores que conocen la voz del autor. Publicar un ensayo propio adaptado de un capítulo, no un fragmento copiado. El mejor candidato es el capítulo 5 (celos retrospectivos): es el más original del libro y un tema con mucha búsqueda y poca oferta seria. Cerrar con un enlace al libro.
-2. **Pinterest:** pines tipográficos con frases del libro sobre el fondo y la paleta de la portada, enlazados a la ficha de Amazon. Candidatas: «No inventa el pañuelo. Inventa el crimen entero a partir del pañuelo», «El pasado no compite contigo, a menos que tú mismo le abras un asiento a la mesa», «La frontera decisiva pasa entre el sobresalto involuntario y lo que uno hace cinco segundos después».
-3. **TikTok / Reels:** un mecanismo por video, de 45 a 60 segundos, a cámara y sin consejos rápidos. Ideas: los cuatro sufrimientos de Barthes, los cinco segundos, por qué preguntar por el pasado empeora los celos retrospectivos, el teléfono boca abajo. Probarlo de 4 a 6 semanas y medir clics antes de comprometerse más.
+**Estrategia vigente (diciembre de 2026): `promocion/estrategia_pinterest_tiktok.md`.** El autor prefiere no empezar por *El Reflejo*. La promoción arranca en Pinterest, gratis, todos los jueves y junto con los pines de los planners, y en TikTok, sin mostrar la cara, con impulsos pagos de pocos dólares desde enero. Las piezas (infografías, frases, escenas y carruseles) salen de `promocion/piezas.mjs` con `node promocion/build_promo.mjs`.
+
+*El Reflejo* queda como opción para más adelante. El mejor candidato sigue siendo un ensayo propio adaptado del capítulo 5 (celos retrospectivos).
 
 ## 4. Edición en inglés (después de la española)
 
