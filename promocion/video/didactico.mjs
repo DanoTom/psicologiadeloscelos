@@ -11,6 +11,8 @@
 //   graph      main, sub y un esquema animado de la angustia que sube en serrucho
 //   countdown  head y cinco opciones con cuenta regresiva real; las primeras `bad` se tachan
 //
+// Idioma: con lang "en" cambian los textos fijos (rótulos del esquema, final) y la tapa del libro.
+//
 // Uso, en un archivo de composición:
 //   import { didactico } from "./didactico.mjs";
 //   export const { id, lang, duration, keys, sounds, music, body } = didactico({ ... });
@@ -144,8 +146,8 @@ export function didactico(spec) {
     const top = s.kind === "graph" ? 300 : st.top || 400;
     const g = s.kind === "graph" ? `
       <div class="graph" style="margin-top:56px;position:relative;width:${GRAPH.W}px;height:${GRAPH.H + 70}px">
-        <p class="kicker g-l" style="position:absolute;left:0;top:-6px;font-size:20px;letter-spacing:.24em;color:${C.muted}">${st.graph?.y || "Angustia"}</p>
-        <p class="kicker g-l" style="position:absolute;right:0;top:-6px;font-size:18px;letter-spacing:.24em;color:${C.seam}">Esquema</p>
+        <p class="kicker g-l" style="position:absolute;left:0;top:-6px;font-size:20px;letter-spacing:.24em;color:${C.muted}">${st.graph?.y || (lang === "en" ? "Anxiety" : "Angustia")}</p>
+        <p class="kicker g-l" style="position:absolute;right:0;top:-6px;font-size:18px;letter-spacing:.24em;color:${C.seam}">${st.graph?.tag || (lang === "en" ? "Schematic" : "Esquema")}</p>
         <svg class="abs" style="left:0;top:30px" width="${GRAPH.W}" height="${GRAPH.H + 10}" overflow="visible">
           <line class="g-ax" x1="0" y1="0" x2="0" y2="${GRAPH.H}" stroke="rgba(239,233,221,.35)" stroke-width="2"/>
           <line class="g-ax" x1="0" y1="${GRAPH.H}" x2="${GRAPH.W}" y2="${GRAPH.H}" stroke="rgba(239,233,221,.35)" stroke-width="2"/>
@@ -153,8 +155,8 @@ export function didactico(spec) {
             stroke-dasharray="${graph.total}" stroke-dashoffset="${graph.total}"/>
           ${graph.dips.map((dp, k) => `<circle class="gdot" cx="${dp.x.toFixed(1)}" cy="${dp.y.toFixed(1)}" r="11" fill="${C.boneText}" opacity="0"/>`).join("")}
         </svg>
-        <p class="gdl serif" style="position:absolute;left:${(graph.dips[0].x - 20).toFixed(0)}px;top:${(30 + graph.dips[0].y + 22).toFixed(0)}px;font-style:italic;font-size:36px;color:${C.boneText};opacity:0">${st.graph?.dip || "una respuesta"}</p>
-        <p class="kicker g-l" style="position:absolute;right:0;top:${GRAPH.H + 46}px;font-size:20px;letter-spacing:.24em;color:${C.muted}">${st.graph?.x || "Tiempo"}</p>
+        <p class="gdl serif" style="position:absolute;left:${(graph.dips[0].x - 20).toFixed(0)}px;top:${(30 + graph.dips[0].y + 22).toFixed(0)}px;font-style:italic;font-size:36px;color:${C.boneText};opacity:0">${st.graph?.dip || (lang === "en" ? "an answer" : "una respuesta")}</p>
+        <p class="kicker g-l" style="position:absolute;right:0;top:${GRAPH.H + 46}px;font-size:20px;letter-spacing:.24em;color:${C.muted}">${st.graph?.x || (lang === "en" ? "Time" : "Tiempo")}</p>
       </div>` : "";
     return `
   <div id="S${i}" class="layer dark-em step" style="opacity:0">
@@ -196,7 +198,7 @@ export function didactico(spec) {
     <div id="shade" class="layer" style="background:${C.navy};opacity:0"></div>
     <div class="layer" style="background:linear-gradient(180deg, rgba(22,33,44,.95) 0%, rgba(22,33,44,.88) 34%, rgba(22,33,44,0) 56%)"></div>
     <div id="hook" class="t" style="top:230px">
-      <p class="kicker" style="font-size:26px;letter-spacing:.26em;color:${C.emOnDark}">${spec.kicker || "Psicología de los celos"}</p>
+      <p class="kicker" style="font-size:26px;letter-spacing:.26em;color:${C.emOnDark}">${spec.kicker || (lang === "en" ? "The psychology of jealousy" : "Psicología de los celos")}</p>
       <p class="serif" style="margin-top:30px;font-size:${spec.hookSize || 88}px;line-height:1.08;color:${C.boneText}">${spec.hook}</p>
     </div>
     <div id="sit" class="t dark-em" style="top:300px">
@@ -220,8 +222,8 @@ export function didactico(spec) {
     <div class="t" style="top:${220 + bkg.h + 64}px;text-align:center">
       <p id="e1" class="serif" style="font-style:italic;font-size:46px;line-height:1.25;color:${C.soft};opacity:0">${B.ledeBr}</p>
       <p id="e2" class="kicker" style="margin-top:32px;font-size:23px;letter-spacing:.24em;color:${C.muted};opacity:0">Daniel Tommasi · ${B.role}</p>
-      <p id="e3" class="kicker" style="margin-top:14px;font-size:23px;letter-spacing:.24em;color:${C.muted};opacity:0">${spec.avail || "Tapa blanda · Kindle · Kindle Unlimited"}</p>
-      <p id="e4" class="serif" style="margin-top:56px;font-size:44px;line-height:1.2;color:${C.emOnDark};opacity:0">${spec.follow || "Sígueme para más psicología de los celos"}</p>
+      <p id="e3" class="kicker" style="margin-top:14px;font-size:23px;letter-spacing:.24em;color:${C.muted};opacity:0">${spec.avail || (lang === "en" ? "Paperback · Kindle · Kindle Unlimited" : "Tapa blanda · Kindle · Kindle Unlimited")}</p>
+      <p id="e4" class="serif" style="margin-top:56px;font-size:44px;line-height:1.2;color:${C.emOnDark};opacity:0">${spec.follow || (lang === "en" ? "Follow for more psychology of jealousy" : "Sígueme para más psicología de los celos")}</p>
     </div>
   </div>
 </div>
