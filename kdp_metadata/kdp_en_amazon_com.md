@@ -18,7 +18,7 @@ Si el libro ya está publicado, usá esta ficha para revisar campo por campo. De
 | Páginas | 162 |
 | Formato tapa blanda | 5.5" × 8.5", interior en blanco y negro, papel crema, sin sangrado, acabado mate |
 | Lomo | 0.4050" (10.29 mm) |
-| ISBN tapa blanda | el gratuito que asignó KDP: `__________` (anotarlo acá) |
+| ISBN tapa blanda | el gratuito que asignó KDP: `9798149120253` |
 | Precio tapa blanda | **$14.99** |
 | Precio Kindle | **$4.99** |
 
@@ -104,7 +104,7 @@ Los mismos valores que en 1.1: idioma, título, subtítulo, autor, descripción,
 | Print Previewer | revisar que KDP calcule 162 páginas y un lomo de 0.4050". Si muestra otra cosa, avisar antes de aprobar |
 | Proof copy | pedir una copia impresa antes de la promoción fuerte |
 
-La página de créditos del interior no muestra el ISBN porque no lo tenía cuando se generó el PDF. KDP no lo exige: el ISBN ya está en el código de barras y en la ficha. Si querés que figure, se regenera el interior en un minuto y se sube como actualización. Tiene las mismas 162 páginas, así que la tapa no cambia.
+El interior ya muestra el ISBN en la página de créditos (`Paperback ISBN: 9798149120253`). Se regeneró el 6 de diciembre con las mismas 162 páginas, así que la tapa no cambia.
 
 ### 2.3 Paperback Rights & Pricing
 
