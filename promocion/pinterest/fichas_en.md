@@ -11,7 +11,7 @@ Generado por `node promocion/build_promo.mjs pins en` desde `promocion/piezas.mj
 
 ## Links
 
-- `en` · Amazon.com · English edition (Pinterest): PENDIENTE: el ASIN de la edición inglesa todavía no existe
+- `en` · Amazon.com · English edition, paperback (Pinterest): https://www.amazon.com/dp/B0HV128YTQ
 
 ---
 
@@ -19,7 +19,7 @@ Generado por `node promocion/build_promo.mjs pins en` desde `promocion/piezas.mj
 
 - **Imagen:** `promocion/pinterest/en/jealousy-vs-envy-difference.jpg`
 - **Tablero:** Jealousy in Relationships
-- **Link:** `en` (Amazon.com · English edition (Pinterest))
+- **Link:** https://www.amazon.com/dp/B0HV128YTQ (Amazon.com · English edition, paperback (Pinterest))
 
 **Título** (57 caracteres)
 
@@ -41,7 +41,7 @@ Infographic on a bone background comparing jealousy and envy across four rows: h
 
 - **Imagen:** `promocion/pinterest/en/ashamed-of-feeling-jealous-barthes.jpg`
 - **Tablero:** Jealousy in Relationships
-- **Link:** `en` (Amazon.com · English edition (Pinterest))
+- **Link:** https://www.amazon.com/dp/B0HV128YTQ (Amazon.com · English edition, paperback (Pinterest))
 
 **Título** (75 caracteres)
 
@@ -63,7 +63,7 @@ Infographic listing the four sufferings of the jealous lover according to Roland
 
 - **Imagen:** `promocion/pinterest/en/jealousy-or-intuition-suspicion-or-paranoia.jpg`
 - **Tablero:** Jealousy in Relationships
-- **Link:** `en` (Amazon.com · English edition (Pinterest))
+- **Link:** https://www.amazon.com/dp/B0HV128YTQ (Amazon.com · English edition, paperback (Pinterest))
 
 **Título** (69 caracteres)
 
@@ -85,7 +85,7 @@ Infographic with four numbered questions to tell suspicion from paranoia in a re
 
 - **Imagen:** `promocion/pinterest/en/signs-jealousy-turned-into-control.jpg`
 - **Tablero:** Jealousy in Relationships
-- **Link:** `en` (Amazon.com · English edition (Pinterest))
+- **Link:** https://www.amazon.com/dp/B0HV128YTQ (Amazon.com · English edition, paperback (Pinterest))
 
 **Título** (56 caracteres)
 
@@ -107,7 +107,7 @@ Infographic with five signs that jealousy has turned into control: isolation, po
 
 - **Imagen:** `promocion/pinterest/en/retroactive-jealousy-asking-about-the-past.jpg`
 - **Tablero:** Jealousy in Relationships
-- **Link:** `en` (Amazon.com · English edition (Pinterest))
+- **Link:** https://www.amazon.com/dp/B0HV128YTQ (Amazon.com · English edition, paperback (Pinterest))
 
 **Título** (73 caracteres)
 
@@ -129,7 +129,7 @@ Circular diagram of the retroactive jealousy loop: asking about the past, a few 
 
 - **Imagen:** `promocion/pinterest/en/checking-partners-phone-jealousy-social-media.jpg`
 - **Tablero:** Jealousy in Relationships
-- **Link:** `en` (Amazon.com · English edition (Pinterest))
+- **Link:** https://www.amazon.com/dp/B0HV128YTQ (Amazon.com · English edition, paperback (Pinterest))
 
 **Título** (64 caracteres)
 
@@ -151,7 +151,7 @@ Circular diagram of the jealousy loop on social media: checking a profile, an am
 
 - **Imagen:** `promocion/pinterest/en/secure-attachment-and-jealousy.jpg`
 - **Tablero:** Jealousy in Relationships
-- **Link:** `en` (Amazon.com · English edition (Pinterest))
+- **Link:** https://www.amazon.com/dp/B0HV128YTQ (Amazon.com · English edition, paperback (Pinterest))
 
 **Título** (65 caracteres)
 
@@ -173,7 +173,7 @@ Infographic on secure attachment and jealousy: secure people feel jealousy just 
 
 - **Imagen:** `promocion/pinterest/en/jealousy-quote-five-seconds-later.jpg`
 - **Tablero:** Quotes on Love and Jealousy
-- **Link:** `en` (Amazon.com · English edition (Pinterest))
+- **Link:** https://www.amazon.com/dp/B0HV128YTQ (Amazon.com · English edition, paperback (Pinterest))
 
 **Título** (63 caracteres)
 
@@ -195,7 +195,7 @@ Quote in light lettering on deep navy: The real line runs between the involuntar
 
 - **Imagen:** `promocion/pinterest/en/othello-jealousy-handkerchief-quote.jpg`
 - **Tablero:** Quotes on Love and Jealousy
-- **Link:** `en` (Amazon.com · English edition (Pinterest))
+- **Link:** https://www.amazon.com/dp/B0HV128YTQ (Amazon.com · English edition, paperback (Pinterest))
 
 **Título** (74 caracteres)
 
@@ -217,7 +217,7 @@ Quote in light lettering on deep navy: They don’t invent the handkerchief. The
 
 - **Imagen:** `promocion/pinterest/en/retroactive-jealousy-quote-the-past.jpg`
 - **Tablero:** Quotes on Love and Jealousy
-- **Link:** `en` (Amazon.com · English edition (Pinterest))
+- **Link:** https://www.amazon.com/dp/B0HV128YTQ (Amazon.com · English edition, paperback (Pinterest))
 
 **Título** (62 caracteres)
 
@@ -239,7 +239,7 @@ Quote in light lettering on deep navy: The past does not compete with you, unles
 
 - **Imagen:** `promocion/pinterest/en/partner-puts-phone-face-down-jealousy.jpg`
 - **Tablero:** Jealousy in Relationships
-- **Link:** `en` (Amazon.com · English edition (Pinterest))
+- **Link:** https://www.amazon.com/dp/B0HV128YTQ (Amazon.com · English edition, paperback (Pinterest))
 - **Ilustración:** `aplus/src/ilustraciones/4_amar_sin_garantias.jpg` (hecha con IA: Pinterest puede mostrar la etiqueta «AI modified»)
 
 **Título** (73 caracteres)
@@ -262,7 +262,7 @@ Painterly illustration of an armchair by a window with a terracotta throw and, o
 
 - **Imagen:** `promocion/pinterest/en/retroactive-jealousy-rival-in-the-past.jpg`
 - **Tablero:** Jealousy in Relationships
-- **Link:** `en` (Amazon.com · English edition (Pinterest))
+- **Link:** https://www.amazon.com/dp/B0HV128YTQ (Amazon.com · English edition, paperback (Pinterest))
 - **Ilustración:** `aplus/src/ilustraciones/3_el_pasado_y_la_pantalla.jpg` (hecha con IA: Pinterest puede mostrar la etiqueta «AI modified»)
 
 **Título** (65 caracteres)
@@ -285,7 +285,7 @@ Painterly illustration of a dark bedroom with a phone glowing on the nightstand 
 
 - **Imagen:** `promocion/pinterest/en/jealousy-without-infidelity-never-just-two.jpg`
 - **Tablero:** Jealousy in Relationships
-- **Link:** `en` (Amazon.com · English edition (Pinterest))
+- **Link:** https://www.amazon.com/dp/B0HV128YTQ (Amazon.com · English edition, paperback (Pinterest))
 - **Ilustración:** `aplus/src/ilustraciones/1_nunca_somos_dos.jpg` (hecha con IA: Pinterest puede mostrar la etiqueta «AI modified»)
 
 **Título** (75 caracteres)
@@ -308,7 +308,7 @@ Painterly illustration of a table set for two in a dim room, with an empty third
 
 - **Imagen:** `promocion/pinterest/en/jealousy-and-self-esteem-what-the-rival-mirrors.jpg`
 - **Tablero:** Jealousy in Relationships
-- **Link:** `en` (Amazon.com · English edition (Pinterest))
+- **Link:** https://www.amazon.com/dp/B0HV128YTQ (Amazon.com · English edition, paperback (Pinterest))
 - **Ilustración:** `aplus/src/ilustraciones/2_lo_que_el_rival_refleja.jpg` (hecha con IA: Pinterest puede mostrar la etiqueta «AI modified»)
 
 **Título** (60 caracteres)
@@ -331,7 +331,7 @@ Painterly illustration of a man seen from behind at a window at dusk, looking at
 
 - **Imagen:** `promocion/pinterest/en/book-inside-the-psychology-of-jealous-people.jpg`
 - **Tablero:** Jealousy in Relationships
-- **Link:** `en` (Amazon.com · English edition (Pinterest))
+- **Link:** https://www.amazon.com/dp/B0HV128YTQ (Amazon.com · English edition, paperback (Pinterest))
 
 **Título** (76 caracteres)
 

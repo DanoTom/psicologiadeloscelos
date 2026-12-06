@@ -19,6 +19,8 @@ Si el libro ya está publicado, usá esta ficha para revisar campo por campo. De
 | Formato tapa blanda | 5.5" × 8.5", interior en blanco y negro, papel crema, sin sangrado, acabado mate |
 | Lomo | 0.4050" (10.29 mm) |
 | ISBN tapa blanda | el gratuito que asignó KDP: `9798149120253` |
+| ASIN tapa blanda | `B0HV128YTQ` (publicándose el 6 de diciembre) |
+| ASIN Kindle | pendiente: el eBook está en revisión |
 | Precio tapa blanda | **$14.99** |
 | Precio Kindle | **$4.99** |
 

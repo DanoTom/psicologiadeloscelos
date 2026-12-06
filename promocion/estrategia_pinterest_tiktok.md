@@ -105,12 +105,16 @@ Una vez por mes, en la sesión del martes: impresiones, guardados y clics salien
 
 ### Cuenta
 
-- **Pasala a cuenta de empresa.** Es gratis y te da la biblioteca de música comercial, las estadísticas y el link en la biografía. Según varias fuentes, ese link no exige los 1.000 seguidores que piden las cuentas personales, aunque TikTok puede pedir datos del negocio ([Buffer](https://buffer.com/resources/how-to-put-a-link-in-tiktok-bio), [Linktree](https://linktr.ee/blog/how-to-add-a-linktree-to-your-tiktok-bio)).
+- **La cuenta:** @cozypagefinds. El nombre visible quedó «bigsisterbookclub» por una confusión, y TikTok todavía no deja cambiarlo (el nombre visible se puede cambiar cada 7 días; el usuario, cada 30). Apenas se pueda: nombre **«Daniel Tommasi · Psicólogo»**. El usuario, si querés, algo como @psicologiadeloscelos. Los dos cambios se ven al instante en todos los videos ya publicados, así que no hace falta esperar para empezar.
+- **Por ahora, cuenta personal.** Pasarla a empresa da, sobre todo, el link en el perfil sin los 1.000 seguidores. Pero con pocos seguidores TikTok pide registrar el negocio: nombre legal, dirección y verificación por llamada o SMS ([Stan](https://stan.store/blog/tiktok-link-bio-requirements-2026-guide/), [Linktree](https://linktr.ee/blog/how-to-add-a-linktree-to-your-tiktok-bio), [Bitly](https://bitly.com/blog/tiktok-link-in-bio/)).
+  - **La dirección no decide quién ve los videos.** La cuenta ya es argentina porque la usás desde Argentina (lo mostró la prueba de los 2 dólares). Dar tu dirección real no la hace «más argentina». Inventar una de Estados Unidos va contra las reglas, pone en riesgo la cuenta y no ayudaría.
+  - **No nos falta nada sin ella.** Nuestra música es original, Promote funciona en cuentas personales y la audiencia «Personalizado» llega a España, México y Estados Unidos igual.
+  - **Mientras tanto, el texto dice «Búscalo en Amazon con ese título»** y un comentario fijado da el título completo. Si en enero, para los impulsos de «Visitas al sitio web», hace falta el link, la registrás con tus datos reales de consultorio (por ejemplo, tu monotributo). A los 1.000 seguidores, el link llega solo.
 - **Música:** solo se pueden promocionar videos con sonido original o con música de la Commercial Music Library ([TikTok](https://ads.tiktok.com/help/article/about-promote-on-tiktok?lang=en), [biblioteca](https://ads.tiktok.com/resources/help/article/commercial-music-library)). Por eso cada video sale en dos versiones:
   - **`<video>.mp4`, con música propia:** un fondo suave de piano y acordes compuesto por código para el video, más los efectos (vibración, tic, golpe). Es sonido original: se publica tal cual y se puede promocionar.
   - **`<video>_sin_musica.mp4`, solo con los efectos:** para poner en la app una pista de la biblioteca comercial. Al subirlo, tocá «Agregar sonido», elegí la pista y en «Volumen» dejá el sonido original cerca del 50 % y la música un poco más baja, para que se sigan oyendo el tic y la vibración.
   - **La música de Canva** sirve para publicar, pero si TikTok reconoce la pista puede silenciarla o no dejar promocionar el video. Para lo que se vaya a promocionar, mejor nuestra música o la biblioteca comercial.
-- **Nombre y biografía:** «Daniel Tommasi · psicólogo». En la biografía, algo como: «Psicólogo y escritor. Cómo funcionan los celos, el deseo y el miedo a perder. Mi libro, abajo». La foto puede ser el retrato en duotono del A+ o la ilustración de tapa. Eso lo decidís vos.
+- **Biografía** (hasta 80 caracteres): «Psicólogo y psicoanalista · Autor de «Psicología de las personas celosas»». La foto puede ser el retrato en duotono del A+ o la ilustración de tapa. Eso lo decidís vos.
 - **Idioma:** **español primero.** Es tu idioma, es la edición que ya se vende y es el público al que TikTok le muestra una cuenta manejada desde Argentina. No conviene mezclar idiomas en una misma cuenta. Una cuenta del libro en inglés manejada desde Argentina arranca en desventaja, como mostró la prueba de los 2 dólares, así que el inglés queda para Pinterest (ver «El libro en inglés», más abajo).
 
 ### Formatos, sin mostrar la cara
@@ -186,9 +190,34 @@ Hay que leerlo con cautela: cuenta solo publicaciones que ya despegaron (11 vece
 ### Ritmo y texto
 
 - **Tres publicaciones por semana**, alternando carrusel y video. Una hora fija ayuda: arrancá a las 20 h de Argentina y a las dos semanas la ajustamos con lo que muestren las estadísticas sobre cuándo está activa tu audiencia.
-- **Texto de la publicación:** la primera línea dice el gancho con las palabras que la gente busca (TikTok funciona mucho como buscador). Después, el libro y su capítulo, y de tres a cinco etiquetas. El link no va en el texto, porque ahí no se puede tocar.
+- **Texto de la publicación:** la primera línea dice el gancho con las palabras que la gente busca (TikTok funciona mucho como buscador). Después, el libro y su capítulo, «Búscalo en Amazon con ese título» y de tres a cinco etiquetas. El link no va en el texto, porque ahí no se puede tocar.
 - **Comentarios:** respondé breve. Como psicólogo, mejor no dar indicaciones clínicas a una persona concreta en público. Una respuesta base: «Gracias por contarlo. No puedo opinar sobre un caso sin conocerlo, pero el capítulo 7 trabaja justo esa diferencia».
 - **El libro está en Kindle Unlimited** (KDP Select). Hay que decirlo en el final del video o la última diapositiva, y en el texto de la publicación: «Incluido en Kindle Unlimited» convierte mucho mejor que un precio. Ya figura en las descripciones de los pines.
+
+### Cómo se sube cada video
+
+1. **El video con música** (`<video>.mp4`). No le agregues sonido.
+2. **Portada:** «Editar portada» y elegí el primer cuadro, el de la pregunta. Si te deja subir una imagen, usá `<video>_portada.jpg`.
+3. **Texto:** pegá el de `<video>_texto.md`, con sus etiquetas.
+4. **Más opciones:**
+   - «Quién puede ver»: todos. Comentarios, Dúo y Stitch activados.
+   - «Contenido generado por IA»: activado. Las ilustraciones de fondo son de IA, y en Pinterest lo declaramos igual.
+   - «Divulgación de contenido» → «Tu marca», porque el video presenta tu propio libro. Las reglas de TikTok lo piden, y el video se puede seguir promocionando.
+   - «Subir en alta calidad», si aparece, activado. Sin ubicación.
+5. **Apenas se publica:** escribí el comentario del `_texto.md` y fijalo. Respondé los comentarios de la primera hora.
+6. **No lo borres** aunque arranque lento: TikTok sigue mostrando videos durante días.
+
+Si preferís dejarlos programados, desde la computadora, en TikTok Studio, podés subirlos y programarlos con unos días de anticipación.
+
+**Semana del 7 de diciembre, a las 20 h de Argentina:**
+
+| Día | Video |
+|---|---|
+| Lunes 7 | ¿Por qué sientes celos aunque tu pareja no haya hecho nada? (`celos-sin-motivo`) |
+| Miércoles 9 | ¿Por qué te molesta que tu pareja admire a otra persona? (`celos-o-envidia`) |
+| Viernes 11 | ¿Por qué preguntar por el pasado de tu pareja no te calma? (`celos-retrospectivos`) |
+
+El lunes 14 me mandás capturas de las estadísticas de los tres (visualizaciones, tiempo promedio, porcentaje que lo mira completo, visitas al perfil). Con eso elegimos el primero que se promociona y el gancho de los videos siguientes.
 
 **Lote 1, en español (listo):**
 
@@ -229,7 +258,7 @@ Hay que leerlo con cautela: cuenta solo publicaciones que ya despegaron (11 vece
 
 ### El libro en inglés
 
-- **Pinterest primero.** Es la red donde el inglés funciona desde tu cuenta: los pines se muestran según lo que la gente busca, no según desde dónde publicás. Las 15 piezas en inglés ya están hechas y arrancan cuando la edición tenga su ficha en Amazon.com.
+- **Pinterest primero.** Es la red donde el inglés funciona desde tu cuenta: los pines se muestran según lo que la gente busca, no según desde dónde publicás. Las 15 piezas en inglés ya están hechas y arrancan cuando la edición tenga su ficha en Amazon.com. La tapa blanda ya tiene ASIN (`B0HV128YTQ`) y se está publicando; el Kindle sigue en revisión.
 - **TikTok en inglés, por ahora no.** Una cuenta manejada desde Argentina va a llegar sobre todo a hispanohablantes, como en tu otra cuenta. Solo tendría sentido pagando, con audiencia personalizada en Estados Unidos, Reino Unido, Canadá y Australia, y sabiendo que lo orgánico no va a acompañar.
 - **Para tu otra cuenta, la del libro en inglés:** no más impulsos con la audiencia predeterminada. La próxima prueba: 5 dólares con audiencia personalizada en Estados Unidos, Reino Unido, Canadá y Australia, y comparamos con la anterior. El texto en pantalla, la descripción y las etiquetas van siempre en inglés, aunque al principio pese más la región que el idioma.
 
@@ -304,9 +333,9 @@ Si una imagen no pasa la revisión, ese martes va una infografía de reserva.
 
 **Falta:**
 
-1. **TikTok:** pasar la cuenta a empresa, decirme cómo se llama y elegir la foto de perfil.
+1. **TikTok:** subir los tres videos (lunes, miércoles y viernes), elegir la foto y, cuando TikTok lo permita, cambiar el nombre visible a «Daniel Tommasi · Psicólogo».
 2. **La biografía de Pinterest:** sumar el libro antes del martes.
-3. **La edición inglesa en Amazon.com:** cuando tenga su ficha, me pasás el ASIN, creo los tableros en inglés con tu OK y entran los 15 pines en inglés.
+3. **La edición inglesa en Amazon.com:** cuando la tapa blanda figure «Activo», subir el interior con el ISBN («Editar contenido»). Cuando la ficha se vea en Amazon.com, creo los tableros en inglés con tu OK y entran los 15 pines en inglés. El ASIN del Kindle, cuando salga.
 4. **Opcional:** tu voz leyendo los videos, para sumar subtítulos sincronizados.
 
 ## Fuentes
