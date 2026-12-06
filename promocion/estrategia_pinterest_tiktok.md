@@ -196,7 +196,7 @@ Hay que leerlo con cautela: cuenta solo publicaciones que ya despegaron (11 vece
 |---|---|---|
 | ¿Por qué sientes celos aunque tu pareja no haya hecho nada? | Video didáctico, listo | La alarma, la historia y la elección (cap. 1) |
 | ¿Por qué preguntar por el pasado de tu pareja no te calma? | Video didáctico, listo | La ilusión, el bucle (con un esquema animado) y el agua salada (cap. 5) |
-| Celos o envidia | Carrusel listo. El video didáctico es el próximo | Cómo distinguirlos: Javier y Valeria en una misma cena (cap. 3) |
+| ¿Por qué te molesta que tu pareja admire a otra persona? | Video didáctico, listo (y el carrusel) | Lo que hay de celos, lo que hay de envidia y la prueba de la garantía (cap. 3) |
 
 **Próximos temas** (salen del libro, tres por semana): sufrir cuatro veces; sospecha o paranoia; el bucle del teléfono; las personas seguras también sienten celos; el mito de «yo no soy celoso» (cap. 4); jugar con fuego para sentir calor (cap. 2); el juicio del martes (cap. 7); la trampa de la transparencia total (cap. 6); el pañuelo de Otelo; lo que no se dice cambia de lugar (cap. 1); el baile que multiplica la sospecha (cap. 4); amar sin garantías (cap. 8).
 
