@@ -1,14 +1,14 @@
 # Texto para TikTok · «¿Por qué sientes celos aunque tu pareja no haya hecho nada?»
 
-**Cuándo:** lunes 7 de diciembre, 20 h (Argentina).
+**Dónde y cuándo:** en la cuenta de libros en español, lunes 7 de diciembre, 20 h (Argentina).
 
 **Video:** `celos-sin-motivo.mp4` (35 s, con música propia) o `celos-sin-motivo_sin_musica.mp4` (solo efectos, para sumar música de la biblioteca de TikTok). Portada: `celos-sin-motivo_portada.jpg`.
 
 **Texto de la publicación**
 
-¿Por qué sientes celos aunque tu pareja no haya hecho nada? Un psicólogo lo explica en tres pasos: la alarma, la historia y la elección.
+¿Por qué sientes celos aunque tu pareja no haya hecho nada? El libro «Psicología de las personas celosas», del psicólogo Daniel Tommasi, lo explica en tres pasos: la alarma, la historia y la elección.
 
-Del capítulo 1 de «Psicología de las personas celosas». Búscalo en Amazon con ese título: está incluido en Kindle Unlimited.
+Es del capítulo 1. Búscalo en Amazon con ese título: está incluido en Kindle Unlimited.
 
 #celos #psicologia #pareja #relaciones #celosenlapareja
 

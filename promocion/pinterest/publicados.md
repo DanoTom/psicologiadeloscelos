@@ -8,11 +8,13 @@ Los pines con ilustración hecha con IA (las escenas) se publican con la declara
 
 - Celos en la pareja: `1127940737865748351`
 - Frases sobre el amor y los celos: `1127940737865748352`
+- Jealousy in Relationships: `1127940737865748465`
+- Quotes on Love and Jealousy: `1127940737865748464`
 
 **Reglas**
 
 - Para borrar o cambiar un pin ya publicado, preguntarle antes a Daniel.
-- No crear tableros nuevos sin su OK. Los tableros en inglés se crean cuando la edición inglesa tenga su ficha en Amazon.com.
+- No crear tableros nuevos sin su OK. Los cuatro de arriba ya están creados (los de inglés, el 6 de diciembre, con su OK).
 - Nada a `main` sin su OK. El registro se guarda en la rama de trabajo.
 
 ## Edición en español
@@ -35,4 +37,26 @@ Los pines con ilustración hecha con IA (las escenas) se publican con la declara
 | 5 ene 2027 | `apego-seguro` · infografía | Celos en la pareja | pendiente | |
 | 5 ene 2027 | `el-libro` · producto | Celos en la pareja | pendiente | |
 
-**Desde el 12 de enero:** el lote siguiente (escenas nuevas de ChatGPT e infografías nuevas) se propone antes de publicarlo. Cuando la edición inglesa tenga su ficha, entran los 15 pines en inglés y el español baja a dos por semana.
+## Edición en inglés
+
+Arranca el primer martes después de que Daniel confirme que la ficha se ve en Amazon.com: Amazon responde con un captcha a las comprobaciones automáticas, así que no se puede verificar desde acá. Ese martes, si todavía no lo confirmó, se le pregunta. Cada pin lleva el link de `fichas_en.md` (hoy, la tapa blanda `B0HV128YTQ`). Cuando el Kindle tenga ASIN, el link pasa al Kindle, que está en Kindle Unlimited. Se publican el mismo martes que los tres en español.
+
+| Semana | Pin (id en `piezas.mjs`) | Tablero | Estado | Id del pin |
+|---|---|---|---|---|
+| 1 | `celos-envidia` · infografía | Jealousy in Relationships | pendiente | |
+| 1 | `cinco-segundos` · frase | Quotes on Love and Jealousy | pendiente | |
+| 1 | `telefono-boca-abajo` · escena (IA) | Jealousy in Relationships | pendiente | |
+| 2 | `celos-retrospectivos` · infografía | Jealousy in Relationships | pendiente | |
+| 2 | `pasado-asiento` · frase | Quotes on Love and Jealousy | pendiente | |
+| 2 | `rival-en-el-pasado` · escena (IA) | Jealousy in Relationships | pendiente | |
+| 3 | `sufrir-cuatro-veces` · infografía | Jealousy in Relationships | pendiente | |
+| 3 | `panuelo` · frase | Quotes on Love and Jealousy | pendiente | |
+| 3 | `nunca-somos-dos` · escena (IA) | Jealousy in Relationships | pendiente | |
+| 4 | `sospecha-o-paranoia` · infografía | Jealousy in Relationships | pendiente | |
+| 4 | `bucle-del-telefono` · infografía | Jealousy in Relationships | pendiente | |
+| 4 | `lo-que-refleja-el-rival` · escena (IA) | Jealousy in Relationships | pendiente | |
+| 5 | `senales-de-control` · infografía | Jealousy in Relationships | pendiente | |
+| 5 | `apego-seguro` · infografía | Jealousy in Relationships | pendiente | |
+| 5 | `el-libro` · producto | Jealousy in Relationships | pendiente | |
+
+**Desde el 12 de enero:** el lote siguiente en español (escenas nuevas de ChatGPT e infografías nuevas) se propone antes de publicarlo.

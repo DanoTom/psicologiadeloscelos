@@ -49,11 +49,11 @@ export const BOARDS = {
     desc: "Frases sobre los celos, el deseo y el miedo a perder a quien amamos, del ensayo Psicología de las personas celosas y de los autores con los que dialoga: Barthes, Proust, Shakespeare y Freud.",
   },
   enJealousy: {
-    lang: "en", name: "Jealousy in Relationships",
+    lang: "en", name: "Jealousy in Relationships", id: "1127940737865748465",
     desc: "The psychology of jealousy in relationships: jealousy vs envy, retroactive jealousy, insecurity and attachment, phones and social media, and when jealousy turns into control. Ideas from Inside the Psychology of Jealous People by psychologist Daniel Tommasi.",
   },
   enQuotes: {
-    lang: "en", name: "Quotes on Love and Jealousy",
+    lang: "en", name: "Quotes on Love and Jealousy", id: "1127940737865748464",
     desc: "Quotes on jealousy, desire, and the fear of losing the people we love, from the essay Inside the Psychology of Jealous People and the writers it talks with: Barthes, Proust, Shakespeare, and Freud.",
   },
 };

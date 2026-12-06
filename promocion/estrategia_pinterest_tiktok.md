@@ -105,7 +105,12 @@ Una vez por mes, en la sesión del martes: impresiones, guardados y clics salien
 
 ### Cuenta
 
-- **La cuenta:** @cozypagefinds. El nombre visible quedó «bigsisterbookclub» por una confusión, y TikTok todavía no deja cambiarlo (el nombre visible se puede cambiar cada 7 días; el usuario, cada 30). Apenas se pueda: nombre **«Daniel Tommasi · Psicólogo»**. El usuario, si querés, algo como @psicologiadeloscelos. Los dos cambios se ven al instante en todos los videos ya publicados, así que no hace falta esperar para empezar.
+- **Sin perfil personal: cuentas de libros, una por idioma.** Daniel no quiere un perfil con su nombre.
+  - **@cozypagefinds** (nombre visible «bigsisterbookclub») es la cuenta de libros en inglés, donde ya está el libro de Emily J. Winters. Sigue así, en inglés.
+  - **Para los libros en español, una cuenta nueva**, también de libros y sin su nombre. Propuesta: **«Psicología en libros»** (@psicologiaenlibros). Otras: «Libros que explican» o «Lo que dicen los libros».
+  - **Los videos no cambian.** El cierre muestra el libro y su autor, como cualquier cuenta que presenta libros. Los textos dicen «el libro… del psicólogo Daniel Tommasi lo explica» en vez de «un psicólogo lo explica».
+- **Por qué no los dos idiomas en una cuenta:** TikTok prueba cada video nuevo primero con los seguidores y con gente cercana a la cuenta, por región e idioma. Desde Argentina, un video en inglés se prueba con hispanohablantes y se apaga rápido, como pasó con la prueba de los 2 dólares. Además, quien sigue la cuenta por un idioma se encuentra con videos en el otro. Una cuenta, un idioma.
+- **Presentar, no reseñar.** Cuando el libro es propio (o de Emily J. Winters), el video lo presenta («del libro…») y lleva «Tu marca» en la divulgación de contenido. Lo que no conviene es hacerlo pasar por la reseña de un lector independiente: TikTok pide declarar la promoción de lo propio. Si se quiere el aire de cuenta de reseñas, se pueden sumar libros de otros autores que de verdad se recomienden. Eso le da variedad y credibilidad.
 - **Por ahora, cuenta personal.** Pasarla a empresa da, sobre todo, el link en el perfil sin los 1.000 seguidores. Pero con pocos seguidores TikTok pide registrar el negocio: nombre legal, dirección y verificación por llamada o SMS ([Stan](https://stan.store/blog/tiktok-link-bio-requirements-2026-guide/), [Linktree](https://linktr.ee/blog/how-to-add-a-linktree-to-your-tiktok-bio), [Bitly](https://bitly.com/blog/tiktok-link-in-bio/)).
   - **La dirección no decide quién ve los videos.** La cuenta ya es argentina porque la usás desde Argentina (lo mostró la prueba de los 2 dólares). Dar tu dirección real no la hace «más argentina». Inventar una de Estados Unidos va contra las reglas, pone en riesgo la cuenta y no ayudaría.
   - **No nos falta nada sin ella.** Nuestra música es original, Promote funciona en cuentas personales y la audiencia «Personalizado» llega a España, México y Estados Unidos igual.
@@ -114,7 +119,7 @@ Una vez por mes, en la sesión del martes: impresiones, guardados y clics salien
   - **`<video>.mp4`, con música propia:** un fondo suave de piano y acordes compuesto por código para el video, más los efectos (vibración, tic, golpe). Es sonido original: se publica tal cual y se puede promocionar.
   - **`<video>_sin_musica.mp4`, solo con los efectos:** para poner en la app una pista de la biblioteca comercial. Al subirlo, tocá «Agregar sonido», elegí la pista y en «Volumen» dejá el sonido original cerca del 50 % y la música un poco más baja, para que se sigan oyendo el tic y la vibración.
   - **La música de Canva** sirve para publicar, pero si TikTok reconoce la pista puede silenciarla o no dejar promocionar el video. Para lo que se vaya a promocionar, mejor nuestra música o la biblioteca comercial.
-- **Biografía** (hasta 80 caracteres): «Psicólogo y psicoanalista · Autor de «Psicología de las personas celosas»». La foto puede ser el retrato en duotono del A+ o la ilustración de tapa. Eso lo decidís vos.
+- **Biografía de la cuenta en español** (hasta 80 caracteres): «Libros de psicología, explicados en un minuto. Celos, amor y vínculos.». La foto puede ser una de las ilustraciones de los videos.
 - **Idioma:** **español primero.** Es tu idioma, es la edición que ya se vende y es el público al que TikTok le muestra una cuenta manejada desde Argentina. No conviene mezclar idiomas en una misma cuenta. Una cuenta del libro en inglés manejada desde Argentina arranca en desventaja, como mostró la prueba de los 2 dólares, así que el inglés queda para Pinterest (ver «El libro en inglés», más abajo).
 
 ### Formatos, sin mostrar la cara
@@ -258,8 +263,8 @@ El lunes 14 me mandás capturas de las estadísticas de los tres (visualizacione
 
 ### El libro en inglés
 
-- **Pinterest primero.** Es la red donde el inglés funciona desde tu cuenta: los pines se muestran según lo que la gente busca, no según desde dónde publicás. Las 15 piezas en inglés ya están hechas y arrancan cuando la edición tenga su ficha en Amazon.com. La tapa blanda ya tiene ASIN (`B0HV128YTQ`) y se está publicando; el Kindle sigue en revisión.
-- **TikTok en inglés, por ahora no.** Una cuenta manejada desde Argentina va a llegar sobre todo a hispanohablantes, como en tu otra cuenta. Solo tendría sentido pagando, con audiencia personalizada en Estados Unidos, Reino Unido, Canadá y Australia, y sabiendo que lo orgánico no va a acompañar.
+- **Pinterest primero.** Es la red donde el inglés funciona desde tu cuenta: los pines se muestran según lo que la gente busca, no según desde dónde publicás. Los dos tableros en inglés ya están creados y las 15 piezas, hechas: arrancan el primer martes después de que confirmes que la ficha se ve en Amazon.com (ver `pinterest/publicados.md`). La tapa blanda ya tiene ASIN (`B0HV128YTQ`) y se está publicando; el Kindle sigue en revisión.
+- **TikTok en inglés, en @cozypagefinds y con poco esfuerzo.** Una cuenta manejada desde Argentina llega sobre todo a hispanohablantes. Ahí van pocos videos en inglés (la versión inglesa de los didácticos, cuando el Kindle esté en Kindle Unlimited) y cada tanto un impulso pagado con audiencia personalizada en Estados Unidos, Reino Unido, Canadá y Australia, sabiendo que lo orgánico no va a acompañar.
 - **Para tu otra cuenta, la del libro en inglés:** no más impulsos con la audiencia predeterminada. La próxima prueba: 5 dólares con audiencia personalizada en Estados Unidos, Reino Unido, Canadá y Australia, y comparamos con la anterior. El texto en pantalla, la descripción y las etiquetas van siempre en inglés, aunque al principio pese más la región que el idioma.
 
 ### Qué miramos
@@ -325,7 +330,7 @@ Si una imagen no pasa la revisión, ese martes va una infografía de reserva.
 
 **Listo:**
 
-- Los dos tableros en español están creados («Celos en la pareja» y «Frases sobre el amor y los celos»).
+- Los cuatro tableros están creados: «Celos en la pareja» y «Frases sobre el amor y los celos», en español; «Jealousy in Relationships» y «Quotes on Love and Jealousy», en inglés.
 - Los links de Amazon están cargados y las descripciones mencionan Kindle Unlimited.
 - La tarea de los martes está creada. El 8 de diciembre publica los tres primeros pines.
 - La campaña de los planners quedó en pausa.
@@ -333,9 +338,9 @@ Si una imagen no pasa la revisión, ese martes va una infografía de reserva.
 
 **Falta:**
 
-1. **TikTok:** subir los tres videos (lunes, miércoles y viernes), elegir la foto y, cuando TikTok lo permita, cambiar el nombre visible a «Daniel Tommasi · Psicólogo».
+1. **TikTok:** crear la cuenta de libros en español (el nombre lo elegís vos) y subir ahí los tres videos: lunes, miércoles y viernes.
 2. **La biografía de Pinterest:** sumar el libro antes del martes.
-3. **La edición inglesa en Amazon.com:** cuando la tapa blanda figure «Activo», subir el interior con el ISBN («Editar contenido»). Cuando la ficha se vea en Amazon.com, creo los tableros en inglés con tu OK y entran los 15 pines en inglés. El ASIN del Kindle, cuando salga.
+3. **La edición inglesa en Amazon.com:** cuando la tapa blanda figure «Activo», subir el interior con el ISBN («Editar contenido»). Avisarme cuando la ficha se vea en Amazon.com: el martes siguiente entran los pines en inglés. Y pasarme el ASIN del Kindle cuando salga.
 4. **Opcional:** tu voz leyendo los videos, para sumar subtítulos sincronizados.
 
 ## Fuentes

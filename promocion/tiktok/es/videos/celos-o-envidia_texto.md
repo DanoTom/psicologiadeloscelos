@@ -1,14 +1,14 @@
 # Texto para TikTok · «¿Por qué te molesta que tu pareja admire a otra persona?»
 
-**Cuándo:** miércoles 9 de diciembre, 20 h (Argentina).
+**Dónde y cuándo:** en la cuenta de libros en español, miércoles 9 de diciembre, 20 h (Argentina).
 
 **Video:** `celos-o-envidia.mp4` (40 s, con música propia) o `celos-o-envidia_sin_musica.mp4` (solo efectos, para sumar música de la biblioteca de TikTok). Portada: `celos-o-envidia_portada.jpg`.
 
 **Texto de la publicación**
 
-¿Por qué te molesta que tu pareja admire a otra persona? A veces son celos, a veces es envidia, y casi siempre hay un poco de las dos. Un psicólogo te da una prueba para distinguirlas.
+¿Por qué te molesta que tu pareja admire a otra persona? A veces son celos, a veces es envidia, y casi siempre hay un poco de las dos. El capítulo 3 de «Psicología de las personas celosas», del psicólogo Daniel Tommasi, da una prueba para distinguirlas.
 
-Del capítulo 3 de «Psicología de las personas celosas». Búscalo en Amazon con ese título: está incluido en Kindle Unlimited.
+Búscalo en Amazon con ese título: está incluido en Kindle Unlimited.
 
 #celos #envidia #psicologia #pareja #relaciones
 
