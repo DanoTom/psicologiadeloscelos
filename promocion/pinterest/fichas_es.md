@@ -9,24 +9,24 @@ Generado por `node promocion/build_promo.mjs pins es` desde `promocion/piezas.mj
 
 ## Links
 
-- `esEs` · Amazon España · edición en español (Pinterest): PENDIENTE: link con etiqueta de Attribution a Amazon.es
-- `esCom` · Amazon.com · edición en español, para Latinoamérica y EE. UU. (Pinterest): PENDIENTE: link con etiqueta de Attribution a Amazon.com
+- `esEs` · Amazon España · edición en español, Kindle (Pinterest): https://www.amazon.es/dp/B0HTKCGZJZ
+- `esCom` · Amazon.com · edición en español, Kindle, para Latinoamérica y EE. UU. (Pinterest): https://www.amazon.com/dp/B0HTKCGZJZ
 
 ---
 
 ### celos-envidia · infografia
 
 - **Imagen:** `promocion/pinterest/es/diferencia-entre-celos-y-envidia.jpg`
-- **Tablero:** Celos en la pareja
-- **Link:** `esCom` (Amazon.com · edición en español, para Latinoamérica y EE. UU. (Pinterest))
+- **Tablero:** Celos en la pareja (id `1127940737865748351`)
+- **Link:** https://www.amazon.com/dp/B0HTKCGZJZ (Amazon.com · edición en español, Kindle, para Latinoamérica y EE. UU. (Pinterest))
 
 **Título** (82 caracteres)
 
 Diferencia entre celos y envidia en la pareja | Psicología de las personas celosas
 
-**Descripción** (383 caracteres)
+**Descripción** (413 caracteres)
 
-Celos y envidia se mezclan todo el tiempo, pero no son la misma emoción. Los celos miran el vínculo amenazado y temen perder. La envidia mira la ventaja del otro y duele por sentirse menos. Distinguirlos cambia lo que se discute en la pareja. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle.
+Celos y envidia se mezclan todo el tiempo, pero no son la misma emoción. Los celos miran el vínculo amenazado y temen perder. La envidia mira la ventaja del otro y duele por sentirse menos. Distinguirlos cambia lo que se discute en la pareja. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle, incluido en Kindle Unlimited.
 
 #celos #envidia #psicologia
 
@@ -39,16 +39,16 @@ Infografía en tonos hueso que compara celos y envidia en cuatro filas: cuántos
 ### sufrir-cuatro-veces · infografia
 
 - **Imagen:** `promocion/pinterest/es/verguenza-de-sentir-celos-barthes.jpg`
-- **Tablero:** Celos en la pareja
-- **Link:** `esCom` (Amazon.com · edición en español, para Latinoamérica y EE. UU. (Pinterest))
+- **Tablero:** Celos en la pareja (id `1127940737865748351`)
+- **Link:** https://www.amazon.com/dp/B0HTKCGZJZ (Amazon.com · edición en español, Kindle, para Latinoamérica y EE. UU. (Pinterest))
 
 **Título** (68 caracteres)
 
 Vergüenza de sentir celos: sufrir cuatro veces, según Roland Barthes
 
-**Descripción** (361 caracteres)
+**Descripción** (391 caracteres)
 
-Hay celos silenciosos que no hacen escenas: los de personas lúcidas que viven sus celos como una traición a su inteligencia. Barthes vio que el celoso sufre cuatro veces, y que la vergüenza pesa más que la punzada. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle.
+Hay celos silenciosos que no hacen escenas: los de personas lúcidas que viven sus celos como una traición a su inteligencia. Barthes vio que el celoso sufre cuatro veces, y que la vergüenza pesa más que la punzada. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle, incluido en Kindle Unlimited.
 
 #celos #rolandbarthes #psicologia
 
@@ -61,16 +61,16 @@ Infografía con los cuatro sufrimientos del celoso según Roland Barthes, numera
 ### sospecha-o-paranoia · infografia
 
 - **Imagen:** `promocion/pinterest/es/celos-o-intuicion-sospecha-o-paranoia.jpg`
-- **Tablero:** Celos en la pareja
-- **Link:** `esCom` (Amazon.com · edición en español, para Latinoamérica y EE. UU. (Pinterest))
+- **Tablero:** Celos en la pareja (id `1127940737865748351`)
+- **Link:** https://www.amazon.com/dp/B0HTKCGZJZ (Amazon.com · edición en español, Kindle, para Latinoamérica y EE. UU. (Pinterest))
 
 **Título** (73 caracteres)
 
 ¿Celos o intuición? Cuatro preguntas para distinguir sospecha de paranoia
 
-**Descripción** (324 caracteres)
+**Descripción** (354 caracteres)
 
-No toda sospecha es paranoia, y llamar «celos tóxicos» a una inquietud legítima también es una forma de manipulación. Cuatro preguntas para orientarse, que no reemplazan un diagnóstico. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle.
+No toda sospecha es paranoia, y llamar «celos tóxicos» a una inquietud legítima también es una forma de manipulación. Cuatro preguntas para orientarse, que no reemplazan un diagnóstico. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle, incluido en Kindle Unlimited.
 
 #celos #confianza #pareja
 
@@ -83,16 +83,16 @@ Infografía con cuatro preguntas numeradas para distinguir sospecha de paranoia 
 ### senales-de-control · infografia
 
 - **Imagen:** `promocion/pinterest/es/senales-de-que-los-celos-son-control.jpg`
-- **Tablero:** Celos en la pareja
-- **Link:** `esCom` (Amazon.com · edición en español, para Latinoamérica y EE. UU. (Pinterest))
+- **Tablero:** Celos en la pareja (id `1127940737865748351`)
+- **Link:** https://www.amazon.com/dp/B0HTKCGZJZ (Amazon.com · edición en español, Kindle, para Latinoamérica y EE. UU. (Pinterest))
 
 **Título** (58 caracteres)
 
 Señales de que los celos se volvieron control en la pareja
 
-**Descripción** (347 caracteres)
+**Descripción** (377 caracteres)
 
-El control rara vez empieza de golpe: avanza con concesiones pequeñas que parecen cuidado. Ningún pasado difícil ni herida de infancia da derecho a vigilar, aislar o intimidar a otra persona. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle.
+El control rara vez empieza de golpe: avanza con concesiones pequeñas que parecen cuidado. Ningún pasado difícil ni herida de infancia da derecho a vigilar, aislar o intimidar a otra persona. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle, incluido en Kindle Unlimited.
 
 #celos #controlcoercitivo #relacionessanas
 
@@ -105,16 +105,16 @@ Infografía con cinco señales de que los celos se volvieron control: aislamient
 ### celos-retrospectivos · infografia
 
 - **Imagen:** `promocion/pinterest/es/celos-retrospectivos-preguntar-por-el-pasado.jpg`
-- **Tablero:** Celos en la pareja
-- **Link:** `esCom` (Amazon.com · edición en español, para Latinoamérica y EE. UU. (Pinterest))
+- **Tablero:** Celos en la pareja (id `1127940737865748351`)
+- **Link:** https://www.amazon.com/dp/B0HTKCGZJZ (Amazon.com · edición en español, Kindle, para Latinoamérica y EE. UU. (Pinterest))
 
 **Título** (79 caracteres)
 
 Celos retrospectivos: por qué preguntar por el pasado de tu pareja empeora todo
 
-**Descripción** (375 caracteres)
+**Descripción** (405 caracteres)
 
-Saberlo todo promete paz y entrega lo contrario: cada respuesta trae unos segundos de alivio y abre diez preguntas nuevas. Proust lo vio en Swann hace más de un siglo, y en consulta el guion se repite casi palabra por palabra. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle.
+Saberlo todo promete paz y entrega lo contrario: cada respuesta trae unos segundos de alivio y abre diez preguntas nuevas. Proust lo vio en Swann hace más de un siglo, y en consulta el guion se repite casi palabra por palabra. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle, incluido en Kindle Unlimited.
 
 #celosretrospectivos #celos #pareja
 
@@ -127,16 +127,16 @@ Diagrama circular del bucle de los celos retrospectivos: preguntar por el pasado
 ### bucle-del-telefono · infografia
 
 - **Imagen:** `promocion/pinterest/es/revisar-el-celular-de-tu-pareja-celos-redes.jpg`
-- **Tablero:** Celos en la pareja
-- **Link:** `esCom` (Amazon.com · edición en español, para Latinoamérica y EE. UU. (Pinterest))
+- **Tablero:** Celos en la pareja (id `1127940737865748351`)
+- **Link:** https://www.amazon.com/dp/B0HTKCGZJZ (Amazon.com · edición en español, Kindle, para Latinoamérica y EE. UU. (Pinterest))
 
 **Título** (72 caracteres)
 
 Revisar el celular de tu pareja: el bucle de los celos en redes sociales
 
-**Descripción** (332 caracteres)
+**Descripción** (362 caracteres)
 
-Tener más información sobre la pareja no la vuelve más tranquila. Un comentario amable, una foto grupal, un nombre nuevo: fragmentos sin contexto que disparan celos y empujan a revisar más. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle.
+Tener más información sobre la pareja no la vuelve más tranquila. Un comentario amable, una foto grupal, un nombre nuevo: fragmentos sin contexto que disparan celos y empujan a revisar más. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle, incluido en Kindle Unlimited.
 
 #celos #redessociales #pareja
 
@@ -149,16 +149,16 @@ Diagrama circular del bucle de los celos en redes: entrar a revisar, un fragment
 ### apego-seguro · infografia
 
 - **Imagen:** `promocion/pinterest/es/apego-seguro-y-celos.jpg`
-- **Tablero:** Celos en la pareja
-- **Link:** `esCom` (Amazon.com · edición en español, para Latinoamérica y EE. UU. (Pinterest))
+- **Tablero:** Celos en la pareja (id `1127940737865748351`)
+- **Link:** https://www.amazon.com/dp/B0HTKCGZJZ (Amazon.com · edición en español, Kindle, para Latinoamérica y EE. UU. (Pinterest))
 
 **Título** (61 caracteres)
 
 Apego seguro y celos: qué hacen distinto las personas seguras
 
-**Descripción** (347 caracteres)
+**Descripción** (377 caracteres)
 
-Tener apego seguro no significa no sentir celos. En un estudio clásico, las personas seguras los sentían con la misma intensidad: la diferencia estaba en cuándo se encendían y en qué hacían con ellos. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle.
+Tener apego seguro no significa no sentir celos. En un estudio clásico, las personas seguras los sentían con la misma intensidad: la diferencia estaba en cuándo se encendían y en qué hacían con ellos. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle, incluido en Kindle Unlimited.
 
 #apegoseguro #apegoansioso #celos
 
@@ -171,16 +171,16 @@ Infografía sobre apego seguro y celos: las personas seguras sienten celos igual
 ### cinco-segundos · frase
 
 - **Imagen:** `promocion/pinterest/es/frase-sobre-los-celos-cinco-segundos.jpg`
-- **Tablero:** Frases sobre el amor y los celos
-- **Link:** `esCom` (Amazon.com · edición en español, para Latinoamérica y EE. UU. (Pinterest))
+- **Tablero:** Frases sobre el amor y los celos (id `1127940737865748352`)
+- **Link:** https://www.amazon.com/dp/B0HTKCGZJZ (Amazon.com · edición en español, Kindle, para Latinoamérica y EE. UU. (Pinterest))
 
 **Título** (73 caracteres)
 
 Frase sobre los celos: la frontera real son los cinco segundos siguientes
 
-**Descripción** (272 caracteres)
+**Descripción** (302 caracteres)
 
-La frontera de los celos no pasa entre sentirlos y no sentirlos nunca. El sobresalto no se elige. Lo que uno hace después, sí. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle.
+La frontera de los celos no pasa entre sentirlos y no sentirlos nunca. El sobresalto no se elige. Lo que uno hace después, sí. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle, incluido en Kindle Unlimited.
 
 #frasesdeamor #celos #psicologia
 
@@ -193,16 +193,16 @@ Frase en letras claras sobre azul noche: La frontera real pasa entre el sobresal
 ### panuelo · frase
 
 - **Imagen:** `promocion/pinterest/es/celos-otelo-panuelo-frase.jpg`
-- **Tablero:** Frases sobre el amor y los celos
-- **Link:** `esCom` (Amazon.com · edición en español, para Latinoamérica y EE. UU. (Pinterest))
+- **Tablero:** Frases sobre el amor y los celos (id `1127940737865748352`)
+- **Link:** https://www.amazon.com/dp/B0HTKCGZJZ (Amazon.com · edición en español, Kindle, para Latinoamérica y EE. UU. (Pinterest))
 
 **Título** (62 caracteres)
 
 Celos y Otelo: no inventa el pañuelo, inventa el crimen entero
 
-**Descripción** (341 caracteres)
+**Descripción** (371 caracteres)
 
-El celoso rara vez inventa sus pistas desde cero. Percibe gestos reales de su pareja, los arranca de su contexto y los vuelve prueba. Freud lo describió en 1922; Shakespeare lo había escrito en Otelo. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle.
+El celoso rara vez inventa sus pistas desde cero. Percibe gestos reales de su pareja, los arranca de su contexto y los vuelve prueba. Freud lo describió en 1922; Shakespeare lo había escrito en Otelo. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle, incluido en Kindle Unlimited.
 
 #frases #celos #shakespeare
 
@@ -215,16 +215,16 @@ Frase en letras claras sobre azul noche: No inventa el pañuelo. Inventa el crim
 ### pasado-asiento · frase
 
 - **Imagen:** `promocion/pinterest/es/frase-celos-del-pasado-de-tu-pareja.jpg`
-- **Tablero:** Frases sobre el amor y los celos
-- **Link:** `esCom` (Amazon.com · edición en español, para Latinoamérica y EE. UU. (Pinterest))
+- **Tablero:** Frases sobre el amor y los celos (id `1127940737865748352`)
+- **Link:** https://www.amazon.com/dp/B0HTKCGZJZ (Amazon.com · edición en español, Kindle, para Latinoamérica y EE. UU. (Pinterest))
 
 **Título** (62 caracteres)
 
 Frase sobre los celos del pasado: el pasado no compite contigo
 
-**Descripción** (292 caracteres)
+**Descripción** (322 caracteres)
 
-Lo que vuelve única a una relación no es haber llegado primero, sino la conversación irrepetible entre estas dos personas, aquí y ahora. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle.
+Lo que vuelve única a una relación no es haber llegado primero, sino la conversación irrepetible entre estas dos personas, aquí y ahora. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle, incluido en Kindle Unlimited.
 
 #frasesdeamor #celosretrospectivos #pareja
 
@@ -237,17 +237,17 @@ Frase en letras claras sobre azul noche: El pasado no compite contigo, a menos q
 ### telefono-boca-abajo · escena
 
 - **Imagen:** `promocion/pinterest/es/tu-pareja-deja-el-telefono-boca-abajo-celos.jpg`
-- **Tablero:** Celos en la pareja
-- **Link:** `esCom` (Amazon.com · edición en español, para Latinoamérica y EE. UU. (Pinterest))
+- **Tablero:** Celos en la pareja (id `1127940737865748351`)
+- **Link:** https://www.amazon.com/dp/B0HTKCGZJZ (Amazon.com · edición en español, Kindle, para Latinoamérica y EE. UU. (Pinterest))
 - **Ilustración:** `aplus/src/ilustraciones/4_amar_sin_garantias.jpg` (hecha con IA: Pinterest puede mostrar la etiqueta «AI modified»)
 
 **Título** (80 caracteres)
 
 Tu pareja deja el teléfono boca abajo: los celos y los cinco segundos siguientes
 
-**Descripción** (342 caracteres)
+**Descripción** (372 caracteres)
 
-Nadie elige el vuelco en el estómago. Lo que sí se elige viene después: revisar, interrogar, enfriarse como castigo, o notar el sobresalto, dejarlo pasar y volver a mirar a la persona que está enfrente. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle.
+Nadie elige el vuelco en el estómago. Lo que sí se elige viene después: revisar, interrogar, enfriarse como castigo, o notar el sobresalto, dejarlo pasar y volver a mirar a la persona que está enfrente. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle, incluido en Kindle Unlimited.
 
 #celos #pareja #psicologia
 
@@ -260,17 +260,17 @@ Ilustración pictórica de un sillón junto a la ventana con una manta terracota
 ### rival-en-el-pasado · escena
 
 - **Imagen:** `promocion/pinterest/es/celos-retrospectivos-el-rival-vive-en-el-pasado.jpg`
-- **Tablero:** Celos en la pareja
-- **Link:** `esCom` (Amazon.com · edición en español, para Latinoamérica y EE. UU. (Pinterest))
+- **Tablero:** Celos en la pareja (id `1127940737865748351`)
+- **Link:** https://www.amazon.com/dp/B0HTKCGZJZ (Amazon.com · edición en español, Kindle, para Latinoamérica y EE. UU. (Pinterest))
 - **Ilustración:** `aplus/src/ilustraciones/3_el_pasado_y_la_pantalla.jpg` (hecha con IA: Pinterest puede mostrar la etiqueta «AI modified»)
 
 **Título** (68 caracteres)
 
 Celos retrospectivos: cuando el rival vive en el pasado de tu pareja
 
-**Descripción** (393 caracteres)
+**Descripción** (423 caracteres)
 
-Los celos hacia una historia que ya terminó no figuraban en el manual clásico. En consulta aparecen con una frecuencia enorme: preguntas que no dejan dormir y una arqueología nocturna en redes que confunde una foto vieja con una amenaza de hoy. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle.
+Los celos hacia una historia que ya terminó no figuraban en el manual clásico. En consulta aparecen con una frecuencia enorme: preguntas que no dejan dormir y una arqueología nocturna en redes que confunde una foto vieja con una amenaza de hoy. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle, incluido en Kindle Unlimited.
 
 #celosretrospectivos #celos #pareja
 
@@ -283,17 +283,17 @@ Ilustración pictórica de un dormitorio a oscuras con un teléfono encendido en
 ### nunca-somos-dos · escena
 
 - **Imagen:** `promocion/pinterest/es/celos-sin-infidelidad-nunca-somos-dos.jpg`
-- **Tablero:** Celos en la pareja
-- **Link:** `esCom` (Amazon.com · edición en español, para Latinoamérica y EE. UU. (Pinterest))
+- **Tablero:** Celos en la pareja (id `1127940737865748351`)
+- **Link:** https://www.amazon.com/dp/B0HTKCGZJZ (Amazon.com · edición en español, Kindle, para Latinoamérica y EE. UU. (Pinterest))
 - **Ilustración:** `aplus/src/ilustraciones/1_nunca_somos_dos.jpg` (hecha con IA: Pinterest puede mostrar la etiqueta «AI modified»)
 
 **Título** (79 caracteres)
 
 Celos sin infidelidad: por qué aparece un tercero aunque nadie haya traicionado
 
-**Descripción** (370 caracteres)
+**Descripción** (400 caracteres)
 
-Hay una idea muy querida que rara vez discutimos: que en una pareja, alguna vez, somos solamente dos. El capítulo 2 explica por qué la sombra de un tercero entra incluso donde nadie engañó a nadie, y qué tiene que ver el deseo con eso. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle.
+Hay una idea muy querida que rara vez discutimos: que en una pareja, alguna vez, somos solamente dos. El capítulo 2 explica por qué la sombra de un tercero entra incluso donde nadie engañó a nadie, y qué tiene que ver el deseo con eso. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle, incluido en Kindle Unlimited.
 
 #celos #pareja #deseo
 
@@ -306,17 +306,17 @@ Ilustración pictórica de una mesa puesta para dos en una habitación en penumb
 ### lo-que-refleja-el-rival · escena
 
 - **Imagen:** `promocion/pinterest/es/celos-y-autoestima-lo-que-refleja-el-rival.jpg`
-- **Tablero:** Celos en la pareja
-- **Link:** `esCom` (Amazon.com · edición en español, para Latinoamérica y EE. UU. (Pinterest))
+- **Tablero:** Celos en la pareja (id `1127940737865748351`)
+- **Link:** https://www.amazon.com/dp/B0HTKCGZJZ (Amazon.com · edición en español, Kindle, para Latinoamérica y EE. UU. (Pinterest))
 - **Ilustración:** `aplus/src/ilustraciones/2_lo_que_el_rival_refleja.jpg` (hecha con IA: Pinterest puede mostrar la etiqueta «AI modified»)
 
 **Título** (49 caracteres)
 
 Celos y autoestima: lo que el rival refleja de ti
 
-**Descripción** (339 caracteres)
+**Descripción** (369 caracteres)
 
-Muchas escenas que llamamos celos tienen doble costura: por afuera parecen miedo a perder un vínculo, por adentro las alimenta la envidia y una herida en la imagen que cada uno sostiene de sí mismo. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle.
+Muchas escenas que llamamos celos tienen doble costura: por afuera parecen miedo a perder un vínculo, por adentro las alimenta la envidia y una herida en la imagen que cada uno sostiene de sí mismo. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle, incluido en Kindle Unlimited.
 
 #celos #autoestima #envidia
 
@@ -329,16 +329,16 @@ Ilustración pictórica de un hombre de espaldas frente a una ventana al atardec
 ### el-libro · producto
 
 - **Imagen:** `promocion/pinterest/es/libro-psicologia-de-las-personas-celosas.jpg`
-- **Tablero:** Celos en la pareja
-- **Link:** `esEs` (Amazon España · edición en español (Pinterest))
+- **Tablero:** Celos en la pareja (id `1127940737865748351`)
+- **Link:** https://www.amazon.es/dp/B0HTKCGZJZ (Amazon España · edición en español, Kindle (Pinterest))
 
 **Título** (73 caracteres)
 
 Psicología de las personas celosas: un libro sobre los celos en la pareja
 
-**Descripción** (428 caracteres)
+**Descripción** (458 caracteres)
 
-Un ensayo sobre el miedo a perder a quien amamos: por qué aparecen los celos aunque nadie haya traicionado a nadie, la diferencia con la envidia, los celos retrospectivos, el teléfono y cuándo la duda se vuelve control. Sin recetas, con escenas de la consulta, literatura e investigación. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle.
+Un ensayo sobre el miedo a perder a quien amamos: por qué aparecen los celos aunque nadie haya traicionado a nadie, la diferencia con la envidia, los celos retrospectivos, el teléfono y cuándo la duda se vuelve control. Sin recetas, con escenas de la consulta, literatura e investigación. Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle, incluido en Kindle Unlimited.
 
 #libros #celos #psicologia
 

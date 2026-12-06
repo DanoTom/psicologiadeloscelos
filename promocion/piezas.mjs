@@ -18,7 +18,7 @@ export const BOOK = {
     ledeBr: "Un ensayo sobre el miedo<br>a perder a quien amamos",
     availability: "Tapa blanda y Kindle · En Amazon",
     credit: "Del libro Psicología de las personas celosas",
-    tail: "Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle.",
+    tail: "Del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo. En Amazon, en tapa blanda y Kindle, incluido en Kindle Unlimited.",
     front: "aplus/src/front_es.jpg",
     spine: "aplus/src/spine_es.jpg",
   },
@@ -41,11 +41,11 @@ export const BOOK = {
 // Un idioma por tablero, como en el Pinterest de los planners.
 export const BOARDS = {
   esCelos: {
-    lang: "es", name: "Celos en la pareja",
+    lang: "es", name: "Celos en la pareja", id: "1127940737865748351",
     desc: "Psicología de los celos en la pareja: la diferencia entre celos y envidia, los celos retrospectivos, la inseguridad y el apego, el teléfono y las redes, y cuándo los celos se vuelven control. Ideas del libro Psicología de las personas celosas, de Daniel Tommasi, psicólogo.",
   },
   esFrases: {
-    lang: "es", name: "Frases sobre el amor y los celos",
+    lang: "es", name: "Frases sobre el amor y los celos", id: "1127940737865748352",
     desc: "Frases sobre los celos, el deseo y el miedo a perder a quien amamos, del ensayo Psicología de las personas celosas y de los autores con los que dialoga: Barthes, Proust, Shakespeare y Freud.",
   },
   enJealousy: {
@@ -58,11 +58,12 @@ export const BOARDS = {
   },
 };
 
-// Links con etiqueta de Amazon Attribution, una por canal, para saber qué vende.
-// Se completan cuando estén los ASIN (la edición inglesa todavía no está publicada).
+// Links a la ficha del Kindle, que está en Kindle Unlimited y desde la que se elige también la tapa
+// blanda (Kindle B0HTKCGZJZ, tapa blanda B0HTWTG97Z). El ASIN es el mismo en todas las tiendas de
+// Amazon. Si más adelante se crean etiquetas de Amazon Attribution, reemplazan a estos links.
 export const LINKS = {
-  esEs: { label: "Amazon España · edición en español (Pinterest)", url: "PENDIENTE: link con etiqueta de Attribution a Amazon.es" },
-  esCom: { label: "Amazon.com · edición en español, para Latinoamérica y EE. UU. (Pinterest)", url: "PENDIENTE: link con etiqueta de Attribution a Amazon.com" },
+  esEs: { label: "Amazon España · edición en español, Kindle (Pinterest)", url: "https://www.amazon.es/dp/B0HTKCGZJZ" },
+  esCom: { label: "Amazon.com · edición en español, Kindle, para Latinoamérica y EE. UU. (Pinterest)", url: "https://www.amazon.com/dp/B0HTKCGZJZ" },
   en: { label: "Amazon.com · English edition (Pinterest)", url: "PENDIENTE: el ASIN de la edición inglesa todavía no existe" },
 };
 

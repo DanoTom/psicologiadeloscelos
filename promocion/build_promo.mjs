@@ -371,8 +371,8 @@ function pinSheet(lang, pins) {
     if (desc.length > 500) warn.push(`descripción de ${desc.length} caracteres (máximo 500)`);
     L.push(`\n---\n\n### ${pin.id} · ${pin.type}\n`);
     L.push(`- **Imagen:** \`promocion/pinterest/${lang}/${d.slug}.jpg\``);
-    L.push(`- **Tablero:** ${BOARDS[d.board].name}`);
-    L.push(`- **Link:** \`${d.link}\` (${LINKS[d.link].label})`);
+    L.push(`- **Tablero:** ${BOARDS[d.board].name}${BOARDS[d.board].id ? ` (id \`${BOARDS[d.board].id}\`)` : ""}`);
+    L.push(`- **Link:** ${LINKS[d.link].url.startsWith("http") ? LINKS[d.link].url : `\`${d.link}\``} (${LINKS[d.link].label})`);
     if (pin.image) L.push(`- **Ilustración:** \`${pin.image}\` (hecha con IA: Pinterest puede mostrar la etiqueta «AI modified»)`);
     if (warn.length) L.push(`- **ATENCIÓN:** ${warn.join("; ")}`);
     L.push(`\n**Título** (${d.title.length} caracteres)\n\n${d.title}\n`);
