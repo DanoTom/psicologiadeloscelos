@@ -82,6 +82,13 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .files code{overflow-wrap:anywhere;font-size:14px}
 .del{margin-top:12px;font:inherit;font-size:14px;background:none;border:0;color:var(--acc);text-decoration:underline;cursor:pointer;min-height:40px;padding:0}
 .empty{padding:28px 0;color:var(--mut)}
+.tx-search{margin:2px 0 6px}
+.tx-g{padding:18px 0;border-bottom:1px solid var(--line)}
+.tx-g h2{font-size:15px;font-weight:700;margin-bottom:12px}
+.tx-i+.tx-i{margin-top:18px}
+.tx-i h3{font-size:16px;font-weight:700;margin-bottom:8px}
+.tx-i h3 span{font-weight:400;color:var(--mut)}
+.tx-i .cp+.cp{margin-top:10px}
 .hint{margin-top:16px;font-size:15px;color:var(--mut)}
 .hint button{font:inherit;color:var(--ink);background:none;border:0;text-decoration:underline;cursor:pointer;padding:0}
 aside section{padding:18px 0;border-top:1px solid var(--line)}
@@ -142,6 +149,7 @@ footer{padding:20px 0 32px;font-size:14px;color:var(--mut)}
       <button data-view="agenda" aria-pressed="true">Agenda</button>
       <button data-view="espera" aria-pressed="false">Esperando</button>
       <button data-view="hechas" aria-pressed="false">Hechas</button>
+      <button data-view="textos" aria-pressed="false">Textos</button>
     </div>
     <div class="chips" role="group" aria-label="De quién">
       <button class="chip" data-who="todo" aria-pressed="true">Todo</button>
@@ -151,7 +159,7 @@ footer{padding:20px 0 32px;font-size:14px;color:var(--mut)}
   </div>
 </nav>
 <main class="wrap grid">
-  <section id="list" aria-live="polite"><p class="empty">Cargando tareas…</p></section>
+  <section><div class="tx-search" id="txs" hidden><input id="txq" type="search" placeholder="Buscar un texto: biografía, envidia, links…" aria-label="Buscar un texto"></div><div id="list" aria-live="polite"><p class="empty">Cargando tareas…</p></div></section>
   <aside>
     <section>
       <h2>Por canal</h2>
@@ -260,7 +268,7 @@ const guideOf = (id) => GUIDES.find((g) => g.id === id);
 const short = (s) => { const d = parse(s); return DIAS[d.getDay()].slice(0, 3) + " " + d.getDate(); };
 const hora = (h) => h ? String(h).replace(/:00$/, "") + " h" : "";
 
-let db = null, col = null, tasks = [], loaded = false, failed = "";
+let db = null, col = null, tasks = [], textos = [], loaded = false, failed = "", q = "";
 let view = "agenda", who = "todo";
 const open = new Set(), busy = new Set(), copies = new Map();
 try { const s = JSON.parse(localStorage.getItem("plan-ui") || "{}"); if (s.view) view = s.view; if (s.who) who = s.who; } catch (e) {}
@@ -280,6 +288,27 @@ function toast(msg, undo) {
 }
 $("#toastBtn").addEventListener("click", () => { const f = undoFn; $("#toast").hidden = true; undoFn = null; if (f) f(); });
 
+function cpHtml(key, c) {
+  copies.set(key, String(c.texto ?? ""));
+  return `<div class="cp"><header><span>${esc(c.rotulo)}</span><button class="cbtn" data-copy="${esc(key)}" type="button">Copiar</button></header><pre>${esc(c.texto)}</pre></div>`;
+}
+
+function textosHtml(all) {
+  const norm = (x) => String(x ?? "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  const nq = norm(q.trim());
+  const items = [];
+  for (const t of all) if (t.copiar && t.copiar.length) items.push({ g: t.area, titulo: t.titulo, used: t.hecho, key: "t-" + t.id, bl: t.copiar });
+  for (const x of textos) if (x.bloques && x.bloques.length) items.push({ g: x.grupo, titulo: x.titulo, used: false, key: "x-" + x.id, bl: x.bloques });
+  const hit = (it) => !nq || norm(it.titulo).includes(nq) || it.bl.some((b) => norm(b.rotulo).includes(nq) || norm(b.texto).includes(nq));
+  const groups = [...AREAS.map((a) => ({ id: a.id, n: a.n, c: a.c })), { id: "general", n: "Para cualquier canal", c: "var(--mut)" }];
+  const out = groups.map((gr) => {
+    const its = items.filter((it) => (it.g === gr.id || (gr.id === "general" && !AREAS.some((a) => a.id === it.g))) && hit(it));
+    if (!its.length) return "";
+    return `<div class="tx-g"><h2><span class="area" style="--c:${gr.c}">${esc(gr.n)}</span></h2>${its.map((it) => `<div class="tx-i"><h3>${esc(it.titulo)}${it.used ? " <span>· ya hecho</span>" : ""}</h3>${it.bl.map((b, k) => cpHtml(it.key + ":" + k, b)).join("")}</div>`).join("")}</div>`;
+  }).join("");
+  return out || `<p class="empty">${nq ? "Ningún texto coincide con esa búsqueda." : "Todavía no hay textos."}</p>`;
+}
+
 function taskHtml(t) {
   const a = areaOf(t.area), g = guideOf(t.guia), isOpen = open.has(t.id);
   const meta = [`<span class="area" style="--c:${a.c}">${esc(a.n)}</span>`];
@@ -290,7 +319,7 @@ function taskHtml(t) {
   const has = t.detalle || g || (t.copiar && t.copiar.length) || (t.archivos && t.archivos.length) || t.creadoPor === "vos";
   let det = "";
   if (has && isOpen) {
-    const cps = (t.copiar || []).map((c, k) => { copies.set(t.id + ":" + k, String(c.texto ?? "")); return `<div class="cp"><header><span>${esc(c.rotulo)}</span><button class="cbtn" data-copy="${esc(t.id + ":" + k)}" type="button">Copiar</button></header><pre>${esc(c.texto)}</pre></div>`; }).join("");
+    const cps = (t.copiar || []).map((c, k) => cpHtml("t-" + t.id + ":" + k, c)).join("");
     det = `<div class="det" id="det-${esc(t.id)}">
       ${t.detalle ? `<p>${esc(t.detalle)}</p>` : ""}
       ${g ? `<h4>${g.t}</h4><ol>${g.p.map((x) => `<li>${x}</li>`).join("")}</ol>${g.note ? `<p class="hint">${g.note}</p>` : ""}` : ""}
@@ -330,7 +359,9 @@ function render() {
   document.querySelectorAll(".seg button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === view)));
   document.querySelectorAll(".chip").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.who === who)));
   const nWait = all.filter((t) => !t.hecho && !t.fecha && t.espera).length;
-  const segN = { agenda: all.filter((t) => !t.hecho && (t.fecha || !t.espera)).length, espera: nWait, hechas: done };
+  const nTx = all.reduce((k, t) => k + (t.copiar ? t.copiar.length : 0), 0) + textos.reduce((k, x) => k + (x.bloques ? x.bloques.length : 0), 0);
+  const segN = { agenda: all.filter((t) => !t.hecho && (t.fecha || !t.espera)).length, espera: nWait, hechas: done, textos: nTx };
+  $("#txs").hidden = view !== "textos";
   document.querySelectorAll(".seg button").forEach((b) => { b.innerHTML = b.textContent.replace(/\s*\d+$/, "") + (loaded ? ` <span class="count">${segN[b.dataset.view]}</span>` : ""); });
 
   const list = $("#list");
@@ -357,6 +388,8 @@ function render() {
     const wait = pool.filter((t) => !t.hecho && !t.fecha && t.espera).sort(byOrder);
     const groups = [...new Set(wait.map((t) => t.espera))];
     html = groups.map((g) => `<div class="day" style="grid-template-columns:minmax(0,1fr)"><div><p style="font-weight:700;margin-bottom:6px">${esc(g)}</p>${wait.filter((t) => t.espera === g).map(taskHtml).join("")}</div></div>`).join("") || `<p class="empty">Nada en espera.</p>`;
+  } else if (view === "textos") {
+    html = textosHtml(all);
   } else {
     const dn = pool.filter((t) => t.hecho).sort((a, b) => String(b.hechoEn || "").localeCompare(String(a.hechoEn || "")) || (a.orden || 0) - (b.orden || 0));
     html = dn.length ? `<div class="day" style="grid-template-columns:minmax(0,1fr)"><div>${dn.map(taskHtml).join("")}</div></div>` : `<p class="empty">Todavía no hay tareas hechas.</p>`;
@@ -397,6 +430,8 @@ document.addEventListener("click", async (ev) => {
   }
 });
 
+$("#txq").addEventListener("input", (ev) => { q = ev.target.value; render(); });
+
 $("#add").addEventListener("submit", async (ev) => {
   ev.preventDefault();
   const titulo = $("#fTit").value.trim();
@@ -418,6 +453,7 @@ render();
   try { db = window.claude && window.claude.use ? await window.claude.use("db") : null; } catch (e) { db = null; }
   if (!db) { clearTimeout(timer); failed = "Para ver y tildar las tareas, abrí esta página con tu cuenta de Claude."; render(); return; }
   col = db.collection("tareas");
+  db.collection("textos").orderBy("orden").onSnapshot((snap) => { textos = snap.docs.map((d) => ({ id: d.id, ...d.data() })); render(); }, () => {});
   col.orderBy("orden").onSnapshot((snap) => {
     tasks = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
     loaded = true;
