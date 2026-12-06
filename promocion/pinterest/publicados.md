@@ -39,7 +39,7 @@ Los pines con ilustración hecha con IA (las escenas) se publican con la declara
 
 ## Edición en inglés
 
-Arranca el primer martes después de que Daniel confirme que la ficha se ve en Amazon.com: Amazon responde con un captcha a las comprobaciones automáticas, así que no se puede verificar desde acá. Ese martes, si todavía no lo confirmó, se le pregunta. Cada pin lleva el link de `fichas_en.md` (hoy, la tapa blanda `B0HV128YTQ`). Cuando el Kindle tenga ASIN, el link pasa al Kindle, que está en Kindle Unlimited. Se publican el mismo martes que los tres en español.
+Arranca el primer martes después de que Daniel confirme que la ficha se ve en Amazon.com: Amazon responde con un captcha a las comprobaciones automáticas, así que no se puede verificar desde acá. Ese martes, si todavía no lo confirmó, se le pregunta. Cada pin lleva el link de `fichas_en.md`: el Kindle (`B0HV1D5P6Z`), que está en Kindle Unlimited. La ficha que tiene que verse es esa: <https://www.amazon.com/dp/B0HV1D5P6Z>. Se publican el mismo martes que los tres en español.
 
 | Semana | Pin (id en `piezas.mjs`) | Tablero | Estado | Id del pin |
 |---|---|---|---|---|

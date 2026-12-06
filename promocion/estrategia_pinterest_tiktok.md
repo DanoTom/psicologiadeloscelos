@@ -107,7 +107,7 @@ Una vez por mes, en la sesión del martes: impresiones, guardados y clics salien
 
 - **Sin perfil personal: cuentas de libros, una por idioma.** Daniel no quiere un perfil con su nombre.
   - **@cozypagefinds** (nombre visible «bigsisterbookclub») es la cuenta de libros en inglés, donde ya está el libro de Emily J. Winters. Sigue así, en inglés.
-  - **Para los libros en español, una cuenta nueva**, también de libros y sin su nombre. Propuesta: **«Psicología en libros»** (@psicologiaenlibros). Otras: «Libros que explican» o «Lo que dicen los libros».
+  - **Para los libros en español, «Psicología en libros»**, una cuenta nueva, también de libros y sin su nombre. Creada el 6 de diciembre. TikTok le asignó @psicologia.en.libr; la idea es cambiarlo por @psicologiaenlibros si está libre.
   - **Los videos no cambian.** El cierre muestra el libro y su autor, como cualquier cuenta que presenta libros. Los textos dicen «el libro… del psicólogo Daniel Tommasi lo explica» en vez de «un psicólogo lo explica».
 - **Por qué no los dos idiomas en una cuenta:** TikTok prueba cada video nuevo primero con los seguidores y con gente cercana a la cuenta, por región e idioma. Desde Argentina, un video en inglés se prueba con hispanohablantes y se apaga rápido, como pasó con la prueba de los 2 dólares. Además, quien sigue la cuenta por un idioma se encuentra con videos en el otro. Una cuenta, un idioma.
 - **Presentar, no reseñar.** Cuando el libro es propio (o de Emily J. Winters), el video lo presenta («del libro…») y lleva «Tu marca» en la divulgación de contenido. Lo que no conviene es hacerlo pasar por la reseña de un lector independiente: TikTok pide declarar la promoción de lo propio. Si se quiere el aire de cuenta de reseñas, se pueden sumar libros de otros autores que de verdad se recomienden. Eso le da variedad y credibilidad.
@@ -263,7 +263,7 @@ El lunes 14 me mandás capturas de las estadísticas de los tres (visualizacione
 
 ### El libro en inglés
 
-- **Pinterest primero.** Es la red donde el inglés funciona desde tu cuenta: los pines se muestran según lo que la gente busca, no según desde dónde publicás. Los dos tableros en inglés ya están creados y las 15 piezas, hechas: arrancan el primer martes después de que confirmes que la ficha se ve en Amazon.com (ver `pinterest/publicados.md`). La tapa blanda ya tiene ASIN (`B0HV128YTQ`) y se está publicando; el Kindle sigue en revisión.
+- **Pinterest primero.** Es la red donde el inglés funciona desde tu cuenta: los pines se muestran según lo que la gente busca, no según desde dónde publicás. Los dos tableros en inglés ya están creados y las 15 piezas, hechas: arrancan el primer martes después de que confirmes que la ficha se ve en Amazon.com (ver `pinterest/publicados.md`). Los pines llevan al Kindle (`B0HV1D5P6Z`, en Kindle Unlimited); la tapa blanda es `B0HV128YTQ`.
 - **TikTok en inglés, en @cozypagefinds y con poco esfuerzo.** Una cuenta manejada desde Argentina llega sobre todo a hispanohablantes. Ahí van pocos videos en inglés (la versión inglesa de los didácticos, cuando el Kindle esté en Kindle Unlimited) y cada tanto un impulso pagado con audiencia personalizada en Estados Unidos, Reino Unido, Canadá y Australia, sabiendo que lo orgánico no va a acompañar.
 - **Para tu otra cuenta, la del libro en inglés:** no más impulsos con la audiencia predeterminada. La próxima prueba: 5 dólares con audiencia personalizada en Estados Unidos, Reino Unido, Canadá y Australia, y comparamos con la anterior. El texto en pantalla, la descripción y las etiquetas van siempre en inglés, aunque al principio pese más la región que el idioma.
 
@@ -338,9 +338,9 @@ Si una imagen no pasa la revisión, ese martes va una infografía de reserva.
 
 **Falta:**
 
-1. **TikTok:** crear la cuenta de libros en español (el nombre lo elegís vos) y subir ahí los tres videos: lunes, miércoles y viernes.
+1. **TikTok:** cambiar el usuario de «Psicología en libros» a @psicologiaenlibros (si está libre), poner la biografía y la foto, y subir los tres videos: lunes, miércoles y viernes.
 2. **La biografía de Pinterest:** sumar el libro antes del martes.
-3. **La edición inglesa en Amazon.com:** cuando la tapa blanda figure «Activo», subir el interior con el ISBN («Editar contenido»). Avisarme cuando la ficha se vea en Amazon.com: el martes siguiente entran los pines en inglés. Y pasarme el ASIN del Kindle cuando salga.
+3. **La edición inglesa en Amazon.com:** cuando la tapa blanda figure «Activo», subir el interior con el ISBN («Editar contenido»). Avisarme cuando la ficha del Kindle se vea en Amazon.com (<https://www.amazon.com/dp/B0HV1D5P6Z>): el martes siguiente entran los pines en inglés.
 4. **Opcional:** tu voz leyendo los videos, para sumar subtítulos sincronizados.
 
 ## Fuentes

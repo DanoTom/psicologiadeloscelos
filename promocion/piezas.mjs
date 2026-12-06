@@ -62,12 +62,12 @@ export const BOARDS = {
 // blanda (Kindle B0HTKCGZJZ, tapa blanda B0HTWTG97Z). El ASIN es el mismo en todas las tiendas de
 // Amazon: Daniel comprobó el 6 de diciembre que el link de Amazon.com muestra el libro. Si más
 // adelante se crean etiquetas de Amazon Attribution, reemplazan a estos links.
-// La edición inglesa apunta por ahora a la tapa blanda (B0HV128YTQ). Cuando el Kindle tenga su
-// ASIN, conviene cambiar el link al Kindle, que está en Kindle Unlimited.
+// La edición inglesa apunta al Kindle (B0HV1D5P6Z), que está en Kindle Unlimited; la tapa blanda
+// es B0HV128YTQ y Amazon une las dos fichas.
 export const LINKS = {
   esEs: { label: "Amazon España · edición en español, Kindle (Pinterest)", url: "https://www.amazon.es/dp/B0HTKCGZJZ" },
   esCom: { label: "Amazon.com · edición en español, Kindle, para Latinoamérica y EE. UU. (Pinterest)", url: "https://www.amazon.com/dp/B0HTKCGZJZ" },
-  en: { label: "Amazon.com · English edition, paperback (Pinterest)", url: "https://www.amazon.com/dp/B0HV128YTQ" },
+  en: { label: "Amazon.com · English edition, Kindle (Pinterest)", url: "https://www.amazon.com/dp/B0HV1D5P6Z" },
 };
 
 const ILL = {
