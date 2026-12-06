@@ -86,12 +86,20 @@ if (!preview) {
   await done;
   console.log(`  ${total} cuadros en ${Math.round((Date.now() - t0) / 1000)} s`);
 
-  const wav = join(tmp, `${comp.id}.wav`);
-  renderAudio(comp.sounds, comp.duration, wav);
-  const out = join(outDir, `${comp.id}.mp4`);
-  execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", silent, "-i", wav, "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
-    "-shortest", "-movflags", "+faststart", out]);
+  // Two mixes when the composition has music: with the original music bed (to post as is) and
+  // with the effects only (to add a track from TikTok's Commercial Music Library in the app).
+  // Both are brought to the loudness phones expect (-14 LUFS).
+  const mixes = [["", comp.music ? [...comp.sounds, { type: "music", at: 0, end: comp.duration, ...comp.music }] : comp.sounds]];
+  if (comp.music) mixes.push(["_sin_musica", comp.sounds]);
+  for (const [suffix, cues] of mixes) {
+    const wav = join(tmp, `${comp.id}${suffix}.wav`);
+    renderAudio(cues, comp.duration, wav);
+    const out = join(outDir, `${comp.id}${suffix}.mp4`);
+    execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", silent, "-i", wav, "-c:v", "copy",
+      "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "44100", "-c:a", "aac", "-b:a", "160k",
+      "-shortest", "-movflags", "+faststart", out]);
+    console.log(`  ${out.replace(ROOT + "/", "")} ${comp.duration} s, ${Math.round(statSync(out).size / 1024)} KB`);
+  }
   writeFileSync(join(outDir, `${comp.id}_portada.jpg`), await shot(0));
-  console.log(`  ${out.replace(ROOT + "/", "")} ${comp.duration} s, ${Math.round(statSync(out).size / 1024)} KB`);
 }
 await browser.close();

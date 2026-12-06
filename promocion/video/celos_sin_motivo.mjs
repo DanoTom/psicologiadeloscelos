@@ -48,6 +48,10 @@ const split = (html) => html.split(/(<[^>]+>)/).map((p) => (p.startsWith("<") ? 
 
 const TICKS = [21.2, 22.2, 23.2, 24.2, 25.2];
 
+// Original music bed on a one-second beat that lands on the countdown ticks; the arpeggio steps
+// back during the countdown so the ticks lead.
+export const music = { beat0: 0.2, thin: [[21.0, 26.3]], gain: 0.2 };
+
 export const sounds = [
   { type: "buzz", at: 0.1 }, { type: "buzz", at: 0.55 },
   { type: "whoosh", at: 3.85, gain: 0.2 },

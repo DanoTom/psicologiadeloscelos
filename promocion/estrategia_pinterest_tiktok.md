@@ -4,7 +4,7 @@
 
 ## La idea en dos líneas
 
-**Pinterest** sirve para que nos encuentren cuando buscan algo sobre celos. Es gratis, se publica todos los jueves y el efecto se acumula durante meses. **TikTok** sirve para llegar a quienes todavía no buscan nada: primero publicamos sin pagar, y solo ponemos unos pocos dólares detrás de lo que ya funciona solo. Las dos redes usan las mismas piezas, con la estética y la voz del libro.
+**Pinterest** sirve para que nos encuentren cuando buscan algo sobre celos. Es gratis, se publica todos los martes y el efecto se acumula durante meses. **TikTok** sirve para llegar a quienes todavía no buscan nada: primero publicamos sin pagar, y solo ponemos unos pocos dólares detrás de lo que ya funciona solo. Las dos redes usan las mismas piezas, con la estética y la voz del libro.
 
 ## De dónde partimos
 
@@ -56,7 +56,7 @@ También están los colegas que ya te siguen en Pinterest por los planners: un p
 
 ### Cuenta y tableros
 
-Usamos **la misma cuenta** que los planners, así no arrancamos de cero, y la rutina de los jueves pasa a esta sesión mientras la campaña de los planners queda en pausa. Conviene que la biografía del perfil diga las dos cosas, algo como «Psicólogo y autor. Herramientas para el consultorio y ensayos sobre los vínculos». Los tableros siguen siendo de un solo idioma.
+Usamos **la misma cuenta** que los planners, así no arrancamos de cero, y la rutina semanal pasa a esta sesión, los martes mientras la campaña de los planners queda en pausa. Conviene que la biografía del perfil diga las dos cosas, algo como «Psicólogo y autor. Herramientas para el consultorio y ensayos sobre los vínculos». Los tableros siguen siendo de un solo idioma.
 
 | Tablero | Idioma | Qué va |
 |---|---|---|
@@ -69,23 +69,23 @@ Las descripciones de cada tablero están en `promocion/pinterest/fichas_es.md` y
 
 ### Ritmo
 
-**Tres pines del libro por jueves.** Con la campaña de los planners en pausa, son los únicos pines nuevos de la cuenta. Cada semana va una mezcla de formatos, para ver cuál rinde.
+**Tres pines del libro por martes.** Con la campaña de los planners en pausa, son los únicos pines nuevos de la cuenta. Cada semana va una mezcla de formatos, para ver cuál rinde.
 
 **Primeras cinco semanas, en español (listas):**
 
-| Jueves | Pin 1 | Pin 2 | Pin 3 |
+| Martes | Pin 1 | Pin 2 | Pin 3 |
 |---|---|---|---|
-| 10 de diciembre | Celos y envidia (infografía) | Los cinco segundos (frase) | El teléfono boca abajo (escena) |
-| 17 de diciembre | Celos retrospectivos: el bucle (infografía) | El pasado no compite contigo (frase) | El rival que vive en el pasado (escena) |
-| 24 de diciembre | Sufrir cuatro veces (infografía) | El pañuelo (frase) | Nunca somos dos (escena) |
-| 31 de diciembre | Sospecha o paranoia (infografía) | El bucle del teléfono (infografía) | Lo que refleja el rival (escena) |
-| 7 de enero | Señales de control (infografía) | Apego seguro (infografía) | El libro (producto) |
+| 8 de diciembre | Celos y envidia (infografía) | Los cinco segundos (frase) | El teléfono boca abajo (escena) |
+| 15 de diciembre | Celos retrospectivos: el bucle (infografía) | El pasado no compite contigo (frase) | El rival que vive en el pasado (escena) |
+| 22 de diciembre | Sufrir cuatro veces (infografía) | El pañuelo (frase) | Nunca somos dos (escena) |
+| 29 de diciembre | Sospecha o paranoia (infografía) | El bucle del teléfono (infografía) | Lo que refleja el rival (escena) |
+| 5 de enero | Señales de control (infografía) | Apego seguro (infografía) | El libro (producto) |
 
-**Desde el 14 de enero:**
+**Desde el 12 de enero:**
 
 - Entran las escenas nuevas de ChatGPT (ver abajo) e infografías nuevas.
 - Es temporada de San Valentín: en enero y febrero suben las búsquedas sobre pareja, así que conviene tener pines andando antes del 14 de febrero.
-- **El inglés** arranca el primer jueves después de que la edición inglesa tenga su ficha en Amazon.com, con tres pines por semana en el mismo orden. Las 15 piezas en inglés ya están hechas. El español baja entonces a dos pines por semana.
+- **El inglés** arranca el primer martes después de que la edición inglesa tenga su ficha en Amazon.com, con tres pines por semana en el mismo orden. Las 15 piezas en inglés ya están hechas. El español baja entonces a dos pines por semana.
 - Cada dos semanas, uno de los videos de TikTok se sube también como pin de video.
 
 ### Títulos, descripciones y links
@@ -97,7 +97,7 @@ Las descripciones de cada tablero están en `promocion/pinterest/fichas_es.md` y
 
 ### Qué miramos
 
-Una vez por mes, en la sesión del jueves: impresiones, guardados y clics salientes por pin, y clics y ventas por etiqueta de Attribution. A las ocho semanas comparamos los formatos y le damos más lugar al que junte más guardados y clics.
+Una vez por mes, en la sesión del martes: impresiones, guardados y clics salientes por pin, y clics y ventas por etiqueta de Attribution. A las ocho semanas comparamos los formatos y le damos más lugar al que junte más guardados y clics.
 
 ---
 
@@ -106,7 +106,10 @@ Una vez por mes, en la sesión del jueves: impresiones, guardados y clics salien
 ### Cuenta
 
 - **Pasala a cuenta de empresa.** Es gratis y te da la biblioteca de música comercial, las estadísticas y el link en la biografía. Según varias fuentes, ese link no exige los 1.000 seguidores que piden las cuentas personales, aunque TikTok puede pedir datos del negocio ([Buffer](https://buffer.com/resources/how-to-put-a-link-in-tiktok-bio), [Linktree](https://linktr.ee/blog/how-to-add-a-linktree-to-your-tiktok-bio)).
-- **Música:** solo se pueden promocionar videos con sonido original o con música de la Commercial Music Library ([TikTok](https://ads.tiktok.com/help/article/about-promote-on-tiktok?lang=en), [biblioteca](https://ads.tiktok.com/resources/help/article/commercial-music-library)). Los videos nuevos traen su propio sonido original, hecho por código: la vibración del teléfono, el tic del reloj, un golpe grave. Se puede promocionar y no tiene licencias que cuidar. Si querés sumar música, elegila dentro de TikTok, de esa biblioteca, y dejala a volumen bajo. Un piano tranquilo o algo ambiental va con el tono.
+- **Música:** solo se pueden promocionar videos con sonido original o con música de la Commercial Music Library ([TikTok](https://ads.tiktok.com/help/article/about-promote-on-tiktok?lang=en), [biblioteca](https://ads.tiktok.com/resources/help/article/commercial-music-library)). Por eso cada video sale en dos versiones:
+  - **`<video>.mp4`, con música propia:** un fondo suave de piano y acordes compuesto por código para el video, más los efectos (vibración, tic, golpe). Es sonido original: se publica tal cual y se puede promocionar.
+  - **`<video>_sin_musica.mp4`, solo con los efectos:** para poner en la app una pista de la biblioteca comercial. Al subirlo, tocá «Agregar sonido», elegí la pista y en «Volumen» dejá el sonido original cerca del 50 % y la música un poco más baja, para que se sigan oyendo el tic y la vibración.
+  - **La música de Canva** sirve para publicar, pero si TikTok reconoce la pista puede silenciarla o no dejar promocionar el video. Para lo que se vaya a promocionar, mejor nuestra música o la biblioteca comercial.
 - **Nombre y biografía:** «Daniel Tommasi · psicólogo». En la biografía, algo como: «Psicólogo y escritor. Cómo funcionan los celos, el deseo y el miedo a perder. Mi libro, abajo». La foto puede ser el retrato en duotono del A+ o la ilustración de tapa. Eso lo decidís vos.
 - **Idioma:** **español primero.** Es tu idioma, es la edición que ya se vende y es el público al que TikTok le muestra una cuenta manejada desde Argentina. No conviene mezclar idiomas en una misma cuenta. Una cuenta del libro en inglés manejada desde Argentina arranca en desventaja, como mostró la prueba de los 2 dólares, así que el inglés queda para Pinterest (ver «El libro en inglés», más abajo).
 
@@ -166,7 +169,7 @@ Hay que leerlo con cautela: cuenta solo publicaciones que ya despegaron (11 vece
 
 **Probar ganchos.** El cuerpo del video se mantiene y cambian los primeros 4 segundos. Probamos de a uno, con semanas de distancia y no el mismo día, porque TikTok castiga el contenido repetido.
 
-**Cómo se hacen.** Cada video es un archivo con su línea de tiempo: el texto, cuándo entra cada cosa y qué sonidos lleva. Un Chrome sin pantalla captura los 30 cuadros de cada segundo y FFmpeg arma el MP4 con el sonido. Es el mismo método de [HyperFrames](https://github.com/heygen-com/hyperframes), el proyecto de código abierto de HeyGen (96 mil estrellas en GitHub), resuelto sin descargar nada. Las otras referencias que miré:
+**Cómo se hacen.** Cada video es un guion corto en su propio archivo, y la plantilla `promocion/video/didactico.mjs` calcula los tiempos según la cantidad de texto, arma las capas, los sonidos y la música. Hay pasos de texto, de esquema animado y de cuenta regresiva. Un Chrome sin pantalla captura los 30 cuadros de cada segundo y FFmpeg arma el MP4 con el sonido. Es el mismo método de [HyperFrames](https://github.com/heygen-com/hyperframes), el proyecto de código abierto de HeyGen (96 mil estrellas en GitHub), resuelto sin descargar nada. Las otras referencias que miré:
 
 | Proyecto | Qué es | Para qué nos sirve |
 |---|---|---|
@@ -192,8 +195,8 @@ Hay que leerlo con cautela: cuenta solo publicaciones que ya despegaron (11 vece
 | Publicación | Formato | Qué cuenta |
 |---|---|---|
 | ¿Por qué sientes celos aunque tu pareja no haya hecho nada? | Video didáctico, listo | La alarma, la historia y la elección (cap. 1) |
-| Celos retrospectivos | Carrusel listo. El video didáctico se hace si te convence el modelo | Por qué preguntar por el pasado de tu pareja no calma: es como beber agua salada (cap. 5) |
-| Celos o envidia | Carrusel listo. El video didáctico se hace si te convence el modelo | Cómo distinguirlos: Javier y Valeria en una misma cena (cap. 3) |
+| ¿Por qué preguntar por el pasado de tu pareja no te calma? | Video didáctico, listo | La ilusión, el bucle (con un esquema animado) y el agua salada (cap. 5) |
+| Celos o envidia | Carrusel listo. El video didáctico es el próximo | Cómo distinguirlos: Javier y Valeria en una misma cena (cap. 3) |
 
 **Próximos temas** (salen del libro, tres por semana): sufrir cuatro veces; sospecha o paranoia; el bucle del teléfono; las personas seguras también sienten celos; el mito de «yo no soy celoso» (cap. 4); jugar con fuego para sentir calor (cap. 2); el juicio del martes (cap. 7); la trampa de la transparencia total (cap. 6); el pañuelo de Otelo; lo que no se dice cambia de lugar (cap. 1); el baile que multiplica la sospecha (cap. 4); amar sin garantías (cap. 8).
 
@@ -241,7 +244,7 @@ Hay que leerlo con cautela: cuenta solo publicaciones que ya despegaron (11 vece
 
 ## La rutina de cada semana
 
-**El jueves, en la sesión automática:**
+**El martes, en la sesión automática:**
 
 1. Genero las piezas de la semana desde `piezas.mjs`.
 2. Publico los tres pines del libro en tu cuenta de Pinterest.
@@ -254,7 +257,7 @@ Hay que leerlo con cautela: cuenta solo publicaciones que ya despegaron (11 vece
 2. Subís las tres publicaciones de TikTok desde el teléfono. Los videos ya traen sonido; si querés, sumás música de la biblioteca a volumen bajo. Son unos dos minutos cada una.
 3. Desde enero, lanzás el impulso que te indique, siempre con audiencia personalizada.
 
-**Cómo queda con lo de los planners:** vos pausás la campaña de los planners (la sesión «Campaña pinterest…»), que ya tiene muchas publicaciones, y la rutina de Pinterest pasa a vivir acá, en una tarea programada «Pinterest y TikTok del libro», los jueves a las 9:37 de Buenos Aires. Ya comprobé que esta sesión llega a tu cuenta de Pinterest: es la misma de los planners, cuenta de empresa, con 8 tableros y 130 pines. Los pines de los planners ya publicados siguen trabajando solos. Si algún día querés retomarlos, se suman a esta misma tarea. **La tarea ya está creada** y corre por primera vez el jueves 10 de diciembre. Sigue el calendario y el registro de `promocion/pinterest/publicados.md`.
+**Cómo queda con lo de los planners:** vos pausás la campaña de los planners (la sesión «Campaña pinterest…»), que ya tiene muchas publicaciones, y la rutina de Pinterest pasa a vivir acá, en una tarea programada «Pinterest y TikTok del libro», los martes a las 9:37 de Buenos Aires (la pasamos de jueves a martes para aprovechar la renovación semanal de uso). Ya comprobé que esta sesión llega a tu cuenta de Pinterest: es la misma de los planners, cuenta de empresa, con 8 tableros y 130 pines. Los pines de los planners ya publicados siguen trabajando solos. Si algún día querés retomarlos, se suman a esta misma tarea. **La tarea ya está creada** y corre por primera vez el martes 8 de diciembre. Sigue el calendario y el registro de `promocion/pinterest/publicados.md`.
 
 **La biografía de tu perfil de Pinterest** hoy habla solo de los planners. Antes del primer pin del libro conviene sumarlo (la propuesta está en «Cuenta y tableros»). Eso lo cambiás vos desde la app.
 
@@ -285,7 +288,7 @@ Hay que leerlo con cautela: cuenta solo publicaciones que ya despegaron (11 vece
 - que las manos estén bien;
 - que el terracota sea el único color fuerte.
 
-Si una imagen no pasa la revisión, ese jueves va una infografía de reserva.
+Si una imagen no pasa la revisión, ese martes va una infografía de reserva.
 
 ---
 
@@ -295,14 +298,14 @@ Si una imagen no pasa la revisión, ese jueves va una infografía de reserva.
 
 - Los dos tableros en español están creados («Celos en la pareja» y «Frases sobre el amor y los celos»).
 - Los links de Amazon están cargados y las descripciones mencionan Kindle Unlimited.
-- La tarea de los jueves está creada. El 10 de diciembre publica los tres primeros pines.
+- La tarea de los martes está creada. El 8 de diciembre publica los tres primeros pines.
 - La campaña de los planners quedó en pausa.
 - El interior inglés ya lleva el ISBN de tapa blanda.
 
 **Falta:**
 
 1. **TikTok:** pasar la cuenta a empresa, decirme cómo se llama y elegir la foto de perfil.
-2. **La biografía de Pinterest:** sumar el libro antes del jueves.
+2. **La biografía de Pinterest:** sumar el libro antes del martes.
 3. **La edición inglesa en Amazon.com:** cuando tenga su ficha, me pasás el ASIN, creo los tableros en inglés con tu OK y entran los 15 pines en inglés.
 4. **Opcional:** tu voz leyendo los videos, para sumar subtítulos sincronizados.
 

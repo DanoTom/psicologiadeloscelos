@@ -1,6 +1,6 @@
 # Pinterest del libro · calendario y registro
 
-Lo usa la tarea programada de los jueves (9:37, Buenos Aires). Cada jueves publica los tres pines de esa fecha, tal como están en `fichas_es.md` (imagen, tablero, link, título, descripción con etiquetas y texto alternativo), y anota acá el id de cada pin.
+Lo usa la tarea programada de los martes (9:37, Buenos Aires). Cada martes publica los tres pines de esa fecha, tal como están en `fichas_es.md` (imagen, tablero, link, título, descripción con etiquetas y texto alternativo), y anota acá el id de cada pin.
 
 Los pines con ilustración hecha con IA (las escenas) se publican con la declaración `AI_MODIFIED`.
 
@@ -17,22 +17,22 @@ Los pines con ilustración hecha con IA (las escenas) se publican con la declara
 
 ## Edición en español
 
-| Jueves | Pin (id en `piezas.mjs`) | Tablero | Estado | Id del pin |
+| Martes | Pin (id en `piezas.mjs`) | Tablero | Estado | Id del pin |
 |---|---|---|---|---|
-| 10 dic 2026 | `celos-envidia` · infografía | Celos en la pareja | pendiente | |
-| 10 dic 2026 | `cinco-segundos` · frase | Frases sobre el amor y los celos | pendiente | |
-| 10 dic 2026 | `telefono-boca-abajo` · escena (IA) | Celos en la pareja | pendiente | |
-| 17 dic 2026 | `celos-retrospectivos` · infografía | Celos en la pareja | pendiente | |
-| 17 dic 2026 | `pasado-asiento` · frase | Frases sobre el amor y los celos | pendiente | |
-| 17 dic 2026 | `rival-en-el-pasado` · escena (IA) | Celos en la pareja | pendiente | |
-| 24 dic 2026 | `sufrir-cuatro-veces` · infografía | Celos en la pareja | pendiente | |
-| 24 dic 2026 | `panuelo` · frase | Frases sobre el amor y los celos | pendiente | |
-| 24 dic 2026 | `nunca-somos-dos` · escena (IA) | Celos en la pareja | pendiente | |
-| 31 dic 2026 | `sospecha-o-paranoia` · infografía | Celos en la pareja | pendiente | |
-| 31 dic 2026 | `bucle-del-telefono` · infografía | Celos en la pareja | pendiente | |
-| 31 dic 2026 | `lo-que-refleja-el-rival` · escena (IA) | Celos en la pareja | pendiente | |
-| 7 ene 2027 | `senales-de-control` · infografía | Celos en la pareja | pendiente | |
-| 7 ene 2027 | `apego-seguro` · infografía | Celos en la pareja | pendiente | |
-| 7 ene 2027 | `el-libro` · producto | Celos en la pareja | pendiente | |
+| 8 dic 2026 | `celos-envidia` · infografía | Celos en la pareja | pendiente | |
+| 8 dic 2026 | `cinco-segundos` · frase | Frases sobre el amor y los celos | pendiente | |
+| 8 dic 2026 | `telefono-boca-abajo` · escena (IA) | Celos en la pareja | pendiente | |
+| 15 dic 2026 | `celos-retrospectivos` · infografía | Celos en la pareja | pendiente | |
+| 15 dic 2026 | `pasado-asiento` · frase | Frases sobre el amor y los celos | pendiente | |
+| 15 dic 2026 | `rival-en-el-pasado` · escena (IA) | Celos en la pareja | pendiente | |
+| 22 dic 2026 | `sufrir-cuatro-veces` · infografía | Celos en la pareja | pendiente | |
+| 22 dic 2026 | `panuelo` · frase | Frases sobre el amor y los celos | pendiente | |
+| 22 dic 2026 | `nunca-somos-dos` · escena (IA) | Celos en la pareja | pendiente | |
+| 29 dic 2026 | `sospecha-o-paranoia` · infografía | Celos en la pareja | pendiente | |
+| 29 dic 2026 | `bucle-del-telefono` · infografía | Celos en la pareja | pendiente | |
+| 29 dic 2026 | `lo-que-refleja-el-rival` · escena (IA) | Celos en la pareja | pendiente | |
+| 5 ene 2027 | `senales-de-control` · infografía | Celos en la pareja | pendiente | |
+| 5 ene 2027 | `apego-seguro` · infografía | Celos en la pareja | pendiente | |
+| 5 ene 2027 | `el-libro` · producto | Celos en la pareja | pendiente | |
 
-**Desde el 14 de enero:** el lote siguiente (escenas nuevas de ChatGPT e infografías nuevas) se propone antes de publicarlo. Cuando la edición inglesa tenga su ficha, entran los 15 pines en inglés y el español baja a dos por semana.
+**Desde el 12 de enero:** el lote siguiente (escenas nuevas de ChatGPT e infografías nuevas) se propone antes de publicarlo. Cuando la edición inglesa tenga su ficha, entran los 15 pines en inglés y el español baja a dos por semana.

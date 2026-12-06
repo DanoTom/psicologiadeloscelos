@@ -1,6 +1,6 @@
 # Texto para TikTok · «¿Por qué sientes celos aunque tu pareja no haya hecho nada?»
 
-**Video:** `celos-sin-motivo.mp4` (35 s, con sonido original). Portada: `celos-sin-motivo_portada.jpg`.
+**Video:** `celos-sin-motivo.mp4` (35 s, con música propia) o `celos-sin-motivo_sin_musica.mp4` (solo efectos, para sumar música de la biblioteca de TikTok). Portada: `celos-sin-motivo_portada.jpg`.
 
 **Texto de la publicación**
 
