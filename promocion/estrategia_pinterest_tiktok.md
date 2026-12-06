@@ -14,6 +14,10 @@
 - **Sin rostros.** Encaja con tu pudor y con el criterio del A+: escenas pictóricas, texto, el libro real y nunca personas generadas por IA.
 - **Video o carrusel.** En TikTok, el video llega a más gente nueva y el carrusel de fotos genera más interacción y más guardados ([Buffer](https://buffer.com/resources/data-best-content-format-social-media/), [Metricool](https://metricool.com/tiktok-study/)). Por eso cada publicación sale en los dos formatos, hechos con las mismas imágenes.
 - **Diciembre es el mes más caro para la publicidad**, por las compras de fin de año, y enero suele ser de los más baratos. Diciembre es para probar sin pagar, y los impulsos pagos arrancan en enero.
+- **La prueba de 2 dólares en tu otra cuenta (libro en inglés) dejó una lección.** Las visualizaciones llegaron rápido y en buena cantidad, pero de hispanohablantes. Promote quedó en automático, con la audiencia predeterminada, y TikTok no se guía por el idioma del libro: se guía sobre todo por la región de la cuenta (desde dónde se creó y se usa, o sea Argentina) y por quiénes interactúan primero ([Tokportal](https://www.tokportal.com/learn/reach-us-tiktok), [Metricool](https://help.metricool.com/en/article/how-location-works-on-tiktok-when-publishing-with-metricool-tlq8xn/)). De ahí salen tres reglas:
+  1. **Nunca la audiencia automática.** Siempre «crear la tuya», eligiendo países. Los pasos están más abajo.
+  2. **Lo orgánico de una cuenta manejada desde Argentina llega sobre todo a hispanohablantes.** Al libro en español eso le conviene; al inglés le juega en contra.
+  3. **El libro en inglés empieza por Pinterest**, donde manda lo que la gente busca y no la región de la cuenta. Ahí el inglés ya rindió 2,5 veces más que el español.
 
 ## A quién le hablamos
 
@@ -32,7 +36,8 @@ También están los colegas que ya te siguen en Pinterest por los planners: un p
 | **Infografía** | Un mecanismo del libro explicado en una imagen: tabla, lista o bucle | Yo, por código: el texto sale exacto y sin la etiqueta de IA | Pinterest |
 | **Frase** | Una frase textual del libro sobre azul noche, con el libro en 3D | Yo | Pinterest y diapositivas de TikTok |
 | **Escena** | Una ilustración sin rostros con una situación de celos y una línea de texto | Vos generás la imagen en ChatGPT y yo la compongo | Pinterest y la primera diapositiva de TikTok |
-| **Carrusel o video** | Seis o siete diapositivas verticales: escena, mecanismo, frase del libro y el libro | Yo | TikTok, y el video también como pin |
+| **Video corto** | Unos 20 segundos con movimiento, texto que entra palabra por palabra, un recurso del libro hecho imagen y sonido propio | Yo | TikTok, y también como pin de video |
+| **Carrusel** | Seis o siete diapositivas verticales: escena, mecanismo, frase del libro y el libro | Yo | TikTok |
 | **Producto** | El libro en 3D con «Nadie decide volverse celoso» | Yo | Pinterest, una vez por mes |
 
 **Reglas fijas**
@@ -43,7 +48,7 @@ También están los colegas que ya te siguen en Pinterest por los planners: un p
 - Las escenas no muestran rostros: solo figuras de espaldas o en sombra. Las imágenes hechas con IA se declaran como tales; Pinterest y TikTok suelen detectarlas solos por sus metadatos ([TikTok](https://newsroom.tiktok.com/helping-people-spot-and-understand-aigc-on-tiktok?lang=en-150)).
 - El contenido sobre control y maltrato siempre cierra indicando que se busque apoyo, y nunca se promociona pagando.
 
-**Todo sale de un solo archivo.** Los textos están en `promocion/piezas.mjs` y `node promocion/build_promo.mjs` genera las imágenes, los videos y las fichas con título, descripción y texto alternativo. Para sumar una pieza, se agrega al archivo y se vuelve a correr el generador.
+**Todo sale de un solo archivo.** Los textos están en `promocion/piezas.mjs`, y `node promocion/build_promo.mjs` genera las imágenes, los carruseles y las fichas con título, descripción y texto alternativo. Para sumar una pieza, se agrega al archivo y se vuelve a correr el generador. Cada video corto es un archivo propio en `promocion/video/` y se genera con `node promocion/video/render_video.mjs cinco_segundos`.
 
 ---
 
@@ -101,15 +106,50 @@ Una vez por mes, en la sesión del jueves: impresiones, guardados y clics salien
 ### Cuenta
 
 - **Pasala a cuenta de empresa.** Es gratis y te da la biblioteca de música comercial, las estadísticas y el link en la biografía. Según varias fuentes, ese link no exige los 1.000 seguidores que piden las cuentas personales, aunque TikTok puede pedir datos del negocio ([Buffer](https://buffer.com/resources/how-to-put-a-link-in-tiktok-bio), [Linktree](https://linktr.ee/blog/how-to-add-a-linktree-to-your-tiktok-bio)).
-- **Música:** solo se pueden promocionar videos con sonido original o con música de la Commercial Music Library ([TikTok](https://ads.tiktok.com/help/article/about-promote-on-tiktok?lang=en), [biblioteca](https://ads.tiktok.com/resources/help/article/commercial-music-library)). Por eso los videos salen sin audio: el sonido se elige dentro de TikTok, de esa biblioteca. Un piano tranquilo o algo ambiental va con el tono.
+- **Música:** solo se pueden promocionar videos con sonido original o con música de la Commercial Music Library ([TikTok](https://ads.tiktok.com/help/article/about-promote-on-tiktok?lang=en), [biblioteca](https://ads.tiktok.com/resources/help/article/commercial-music-library)). Los videos nuevos traen su propio sonido original, hecho por código: la vibración del teléfono, el tic del reloj, un golpe grave. Se puede promocionar y no tiene licencias que cuidar. Si querés sumar música, elegila dentro de TikTok, de esa biblioteca, y dejala a volumen bajo. Un piano tranquilo o algo ambiental va con el tono.
 - **Nombre y biografía:** «Daniel Tommasi · psicólogo». En la biografía, algo como: «Psicólogo y escritor. Cómo funcionan los celos, el deseo y el miedo a perder. Mi libro, abajo». La foto puede ser el retrato en duotono del A+ o la ilustración de tapa. Eso lo decidís vos.
-- **Idioma:** **español primero.** Es tu idioma y la edición que ya se vende. Una cuenta en inglés tiene sentido solo si el español funciona y la edición inglesa ya está publicada, y llevaría las mismas diapositivas traducidas. No conviene mezclar idiomas en una misma cuenta.
+- **Idioma:** **español primero.** Es tu idioma, es la edición que ya se vende y es el público al que TikTok le muestra una cuenta manejada desde Argentina. No conviene mezclar idiomas en una misma cuenta. Una cuenta del libro en inglés manejada desde Argentina arranca en desventaja, como mostró la prueba de los 2 dólares, así que el inglés queda para Pinterest (ver «El libro en inglés», más abajo).
 
 ### Formatos, sin mostrar la cara
 
-1. **Carrusel de fotos:** seis o siete diapositivas. Escena con gancho → el mecanismo en tres o cuatro frases cortas → la frase textual del libro → el libro.
-2. **El mismo carrusel como video**, de 30 a 40 segundos, con una transición suave. Ya está generado.
-3. **Opcional, cuando quieras:** tu voz leyendo el video, sin mostrarte. Es el salto de calidad más grande que se puede hacer sin cámara, y un audio propio se puede promocionar.
+1. **Video corto con ritmo, el formato principal.** Dura unos 20 segundos y está hecho con las reglas de abajo. El primero, «Los cinco segundos», está listo en `promocion/tiktok/es/videos/`.
+2. **Carrusel de fotos:** seis o siete diapositivas. Escena con gancho → el mecanismo en tres o cuatro frases cortas → la frase textual del libro → el libro. Sirve para alternar, porque junta más guardados.
+3. **Opcional, cuando quieras:** tu voz leyendo el texto del video, sin mostrarte. Es el salto de calidad más grande que se puede hacer sin cámara, y un audio propio se puede promocionar. Con tu grabación, saco los subtítulos sincronizados palabra por palabra.
+
+Los videos de 30 a 40 segundos hechos con las diapositivas del carrusel quedan como reserva. Son correctos, pero se mueven poco para TikTok.
+
+### Cómo es un video que retiene sin perder seriedad
+
+**Lo que dice TikTok** en su guía oficial para anunciantes ([buenas prácticas creativas](https://ads.tiktok.com/help/article/creative-best-practices)):
+
+- La propuesta tiene que estar en los primeros 3 segundos y el gancho, en los primeros 6.
+- Ayudan el texto en pantalla, las transiciones y los gráficos, y el sonido.
+- Formato vertical 9:16, con el texto dentro de la zona segura.
+- Rinde más un estilo cercano que uno publicitario demasiado pulido.
+- Conviene probar de 3 a 5 piezas bien distintas.
+
+**Cómo lo aplicamos**, con «Los cinco segundos» como modelo:
+
+- **Desde el primer cuadro se lee el gancho y algo se mueve:** el teléfono vibra sobre la mesa, con su sonido. No hay pantalla negra ni logo al principio.
+- **Un concepto del libro se vuelve estructura, no adorno.** La idea del capítulo 1 es que el sobresalto no se elige y lo que viene después sí. En el video hay una cuenta regresiva real de cinco segundos: mientras corre, se tachan las reacciones que dañan y quedan las que cuidan.
+- **Algo cambia cada 2 a 4 segundos:** la cámara se aleja, la imagen se desenfoca, corre la cuenta, sube el panel de la cita, aparece el libro.
+- **El texto entra palabra por palabra**, al ritmo de lectura. Nunca un párrafo entero de golpe.
+- **La frase del libro va textual y con su capítulo.** Es lo que le da peso.
+- **El libro aparece solo al final y durante 3 segundos**, sin «¡comprá ya!».
+- **Unos 20 segundos, en bucle:** el último cuadro empalma con el primero, así que si alguien lo mira dos veces el corte no se nota.
+- **La seriedad la dan la paleta y la tipografía del libro.** Sin emojis, sin voces sintéticas y sin efectos de moda como zooms bruscos o glitch.
+
+**Cómo se hacen.** Cada video es un archivo con su línea de tiempo: el texto, cuándo entra cada cosa y qué sonidos lleva. Un Chrome sin pantalla captura los 30 cuadros de cada segundo y FFmpeg arma el MP4 con el sonido. Es el mismo método de [HyperFrames](https://github.com/heygen-com/hyperframes), el proyecto de código abierto de HeyGen (96 mil estrellas en GitHub), resuelto sin descargar nada. Las otras referencias que miré:
+
+| Proyecto | Qué es | Para qué nos sirve |
+|---|---|---|
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | Video escrito en HTML y animado con GSAP. Licencia Apache 2.0 | El método que usamos. Se puede instalar si alguna vez queremos su editor |
+| [Remotion](https://github.com/remotion-dev/remotion) | Video escrito en React, 78 mil estrellas. Gratis para personas y equipos de hasta 3 | Su [plantilla de TikTok](https://github.com/remotion-dev/template-tiktok) saca subtítulos de una voz con Whisper: el camino si grabás tu voz |
+| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Animaciones explicativas con código. MIT | Ideas para infografías animadas |
+| [Revideo](https://github.com/redotvideo/revideo) | Variante de Motion Canvas pensada para generar muchos videos. MIT | Plantillas con texto variable |
+| [Editly](https://github.com/mifi/editly) | Montaje de clips por línea de comandos. MIT | Montajes simples de imágenes y clips |
+
+**Mejoras posibles:** tu voz con subtítulos sincronizados, e imágenes de ChatGPT en la mayor resolución posible para los primeros planos. En el video actual, la ilustración se amplía unas 2,4 veces al principio.
 
 ### Ritmo y texto
 
@@ -120,11 +160,11 @@ Una vez por mes, en la sesión del jueves: impresiones, guardados y clics salien
 
 **Lote 1, en español (listo):**
 
-| Publicación | Formato sugerido | Qué cuenta |
+| Publicación | Formato | Qué cuenta |
 |---|---|---|
-| Los cinco segundos | Carrusel | El teléfono boca abajo, lo que no se elige y lo que sí |
-| Celos retrospectivos | Video | Preguntar por el pasado como beber agua salada |
-| Celos o envidia | Carrusel | Javier y Valeria: los dos sentimientos mezclados en una misma cena |
+| Los cinco segundos | Video nuevo, listo. El carrusel también está | El teléfono boca abajo, lo que no se elige y lo que sí |
+| Celos retrospectivos | Carrusel listo. El video nuevo se hace si te gusta el prototipo | Preguntar por el pasado como beber agua salada |
+| Celos o envidia | Carrusel listo. El video nuevo se hace si te gusta el prototipo | Javier y Valeria: los dos sentimientos mezclados en una misma cena |
 
 **Próximos temas** (salen del libro, tres por semana): sufrir cuatro veces; sospecha o paranoia; el bucle del teléfono; las personas seguras también sienten celos; el mito de «yo no soy celoso» (cap. 4); jugar con fuego para sentir calor (cap. 2); el juicio del martes (cap. 7); la trampa de la transparencia total (cap. 6); el pañuelo de Otelo; lo que no se dice cambia de lugar (cap. 1); el baile que multiplica la sospecha (cap. 4); amar sin garantías (cap. 8).
 
@@ -134,12 +174,38 @@ Una vez por mes, en la sesión del jueves: impresiones, guardados y clics salien
 - **Desde enero, un impulso por semana:** la mejor publicación de la semana anterior, medida a las 72 horas por la retención (cuánto del video se mira) y los guardados. Promote funciona sobre videos: si no te deja promocionar un carrusel, promocioná su versión en video.
 - **Presupuesto:** de 3 a 5 dólares por impulso, durante uno o dos días. Son entre 20 y 30 dólares por mes, con un tope de 40.
 - **Objetivo:** alternamos dos. Primero «Visitas al sitio web», con el link de Amazon y su propia etiqueta de Attribution, para medir clics y ventas reales. Después «Visualizaciones» o «Visitas al perfil», para sumar seguidores. Con montos tan chicos, una sola prueba no dice mucho: decidimos después de cuatro a seis impulsos.
-- **Audiencia personalizada:**
+- **Audiencia: siempre personalizada, nunca la predeterminada.** Es la lección de la prueba de los 2 dólares.
   - **Países:** España, México y Estados Unidos, donde el libro se compra fácil.
   - **Argentina** queda para lo orgánico: el alcance es barato, pero comprar en Amazon desde ahí tiene mucha fricción.
   - **Edad y género:** de 25 a 54 años, todos los géneros.
   - **Intereses:** los más cercanos a libros y lectura, relaciones y educación.
 - **No se promociona** el contenido sobre control y maltrato. Se publica igual, sin pagar.
+
+**Cómo armar el impulso, paso a paso** (en la app; los nombres pueden variar un poco según la versión):
+
+1. En el video, tocá los tres puntos (o «Más») y después **Promocionar**.
+2. **Objetivo:** el que indique esa semana, «Visitas al sitio web» o «Visualizaciones / Visitas al perfil».
+3. **Audiencia:** elegí **«Crear la tuya»** (en inglés, *Create your own*) y no «Predeterminada» (*Default audience*). Completá:
+   - **Ubicación:** sacá Argentina y sumá España, México y Estados Unidos.
+   - **Edad:** 25 a 34, 35 a 44 y 45 a 54.
+   - **Género:** todos.
+   - **Intereses:** libros y literatura, relaciones, educación.
+4. **Presupuesto y duración:** de 3 a 5 dólares, en uno o dos días.
+5. Antes de pagar, mirá el resumen: tiene que decir la audiencia personalizada y los tres países.
+
+**Si la app no te deja elegir países fuera de Argentina.** TikTok habilita la segmentación por otros países de a poco, y depende de la cuenta, del país y del objetivo; se ve en el momento de armar la promoción ([TikTok](https://www.tiktok.com/support/faq_detail?id=7581821549309843980&category=web_account)). Si no aparece:
+
+- No pagues por «Visitas al sitio web». Desde Argentina, comprar en Amazon tiene demasiada fricción.
+- Como mucho, algún impulso chico para sumar seguidores, sabiendo que van a ser de Argentina.
+- La alternativa es TikTok Ads Manager, que segmenta por país pero exige al menos 20 dólares por día en cada grupo de anuncios. Es demasiado para esta etapa.
+
+Conviene probarlo ya, sin pagar: entrá a Promocionar en cualquier video, mirá qué países ofrece y salí sin confirmar.
+
+### El libro en inglés
+
+- **Pinterest primero.** Es la red donde el inglés funciona desde tu cuenta: los pines se muestran según lo que la gente busca, no según desde dónde publicás. Las 15 piezas en inglés ya están hechas y arrancan cuando la edición tenga su ficha en Amazon.com.
+- **TikTok en inglés, por ahora no.** Una cuenta manejada desde Argentina va a llegar sobre todo a hispanohablantes, como en tu otra cuenta. Solo tendría sentido pagando con audiencia personalizada en Estados Unidos, Reino Unido, Canadá y Australia, y solo si Promote te deja elegir esos países.
+- **Para tu otra cuenta, la del libro en inglés:** no más impulsos con la audiencia predeterminada. Si Promote te deja elegir países de habla inglesa, probá 5 dólares con audiencia personalizada y comparamos. Si no te deja, no conviene seguir pagando ahí. El texto en pantalla, la descripción y las etiquetas van siempre en inglés, aunque al principio pese más la región que el idioma.
 
 ### Qué miramos
 
@@ -162,8 +228,8 @@ Una vez por mes, en la sesión del jueves: impresiones, guardados y clics salien
 **Vos, una vez por semana:**
 
 1. Cuando haga falta, generás una o dos escenas en ChatGPT con los prompts de abajo y me las pasás.
-2. Subís las tres publicaciones de TikTok desde el teléfono y elegís el sonido. Son unos dos minutos cada una.
-3. Desde enero, lanzás el impulso que te indique.
+2. Subís las tres publicaciones de TikTok desde el teléfono. Los videos ya traen sonido; si querés, sumás música de la biblioteca a volumen bajo. Son unos dos minutos cada una.
+3. Desde enero, lanzás el impulso que te indique, siempre con audiencia personalizada.
 
 **Cómo se integra con lo de los planners:** propongo una **segunda tarea programada**, «Pinterest y TikTok del libro», los jueves a las 9:37 de Buenos Aires, después de la de los planners (8:44). Iría en esta sesión, que tiene este repositorio, el generador y el manuscrito. La tarea de los planners no se toca: trabaja en otro repositorio, y si una falla, la otra sigue. **No la creo sin tu OK.**
 
@@ -204,7 +270,9 @@ Si una imagen no pasa la revisión, ese jueves va una infografía de reserva.
 2. **Tu OK para crear los dos tableros en español** y publicar los tres primeros pines el jueves 10.
 3. **Tu OK para la tarea programada** de los jueves.
 4. **TikTok:** pasar la cuenta a empresa, decirme cómo se llama y elegir la foto de perfil.
-5. **El ISBN de la edición inglesa**, cuando KDP te deje subirla. Con eso regenero el interior, y los pines en inglés quedan listos para salir.
+5. **Tu opinión del video «Los cinco segundos».** Si el tono y el ritmo te convencen, hago los siguientes con el mismo criterio.
+6. **Mirar en Promote, sin pagar, qué países te deja elegir** con «Crear la tuya». De eso depende cómo pagamos desde enero.
+7. **El ISBN de la edición inglesa**, cuando KDP te deje subirla. Con eso regenero el interior, y los pines en inglés quedan listos para salir.
 
 ## Fuentes
 
@@ -214,6 +282,12 @@ Si una imagen no pasa la revisión, ese jueves va una infografía de reserva.
 - TikTok, qué se puede promocionar con Promote: <https://ads.tiktok.com/help/article/about-promote-on-tiktok?lang=en>
 - TikTok, Commercial Music Library: <https://ads.tiktok.com/resources/help/article/commercial-music-library>
 - TikTok, buenas prácticas de presupuesto: <https://ads.tiktok.com/help/article/budget-best-practices>
+- TikTok, buenas prácticas creativas: <https://ads.tiktok.com/help/article/creative-best-practices>
+- TikTok, buenas prácticas de Promote: <https://ads.tiktok.com/help/article/best-practices-for-using-promote-to-drive-customer-interest-and-actions>
+- TikTok, disponibilidad de la segmentación por otros países: <https://www.tiktok.com/support/faq_detail?id=7581821549309843980&category=web_account>
+- TikTok, opciones de ubicación según el país de registro: <https://ads.tiktok.com/help/article/placements-available-locations>
+- Región de la cuenta y alcance: <https://www.tokportal.com/learn/reach-us-tiktok> y <https://help.metricool.com/en/article/how-location-works-on-tiktok-when-publishing-with-metricool-tlq8xn/>
+- Herramientas de video con código: HyperFrames <https://github.com/heygen-com/hyperframes>, Remotion <https://github.com/remotion-dev/remotion> y su plantilla de TikTok <https://github.com/remotion-dev/template-tiktok>, Motion Canvas <https://github.com/motion-canvas/motion-canvas>, Revideo <https://github.com/redotvideo/revideo>, Editly <https://github.com/mifi/editly>
 - TikTok, etiquetas de contenido generado con IA: <https://newsroom.tiktok.com/helping-people-spot-and-understand-aigc-on-tiktok?lang=en-150>
 - Link en la biografía de TikTok: <https://buffer.com/resources/how-to-put-a-link-in-tiktok-bio> y <https://linktr.ee/blog/how-to-add-a-linktree-to-your-tiktok-bio>
 - Pinterest, guía para creadores: <https://create.pinterest.com/blog/pinterest-formats-and-features-creator-business/>
