@@ -40,6 +40,7 @@ const T = {
   c2: "Está en lo que haces<br><em>cinco segundos después.</em>",
   source: "Capítulo 1 · El malentendido de los celos",
   follow: "Sígueme para más psicología de los celos",
+  avail: "Tapa blanda · Kindle · Kindle Unlimited",
 };
 
 // Wrap every word in <span class="w"> so it can be revealed on its own; tags are kept.
@@ -149,7 +150,7 @@ export function body() {
     <div class="t" style="top:${220 + bk.h + 64}px;text-align:center">
       <p id="e1" class="serif" style="font-style:italic;font-size:46px;line-height:1.25;color:${C.soft};opacity:0">${B.ledeBr}</p>
       <p id="e2" class="kicker" style="margin-top:32px;font-size:23px;letter-spacing:.24em;color:${C.muted};opacity:0">Daniel Tommasi · ${B.role}</p>
-      <p id="e3" class="kicker" style="margin-top:14px;font-size:23px;letter-spacing:.24em;color:${C.muted};opacity:0">${B.availability}</p>
+      <p id="e3" class="kicker" style="margin-top:14px;font-size:23px;letter-spacing:.24em;color:${C.muted};opacity:0">${T.avail}</p>
       <p id="e4" class="serif" style="margin-top:56px;font-size:44px;line-height:1.2;color:${C.emOnDark};opacity:0">${T.follow}</p>
     </div>
   </div>

@@ -93,7 +93,7 @@ Las descripciones de cada tablero están en `promocion/pinterest/fichas_es.md` y
 - **Título:** la frase que alguien escribiría en el buscador, de 100 caracteres como máximo. Por ejemplo: «¿Celos o intuición? Cuatro preguntas para distinguir sospecha de paranoia».
 - **Descripción:** una idea del capítulo, el libro y su autor, y tres etiquetas. Todas están escritas en las fichas.
 - **Texto alternativo:** siempre.
-- **Links:** cada canal lleva su propia etiqueta de **Amazon Attribution**, para saber qué vende. El pin del producto va a Amazon.es. Las infografías, frases y escenas van a la ficha de Amazon.com, que es la que usa Latinoamérica para el Kindle; es la misma prueba que hacemos con los planners. A las seis semanas se ajusta según los datos.
+- **Links:** van a la ficha del Kindle, que está en Kindle Unlimited y desde la que también se elige la tapa blanda. El pin del producto va a [Amazon.es](https://www.amazon.es/dp/B0HTKCGZJZ). Las infografías, frases y escenas van a [Amazon.com](https://www.amazon.com/dp/B0HTKCGZJZ), que es la tienda que usa Latinoamérica para el Kindle; el ASIN es el mismo en todas las tiendas. Si más adelante creás etiquetas de **Amazon Attribution** (una por canal, para saber qué vende), reemplazan a estos links en `piezas.mjs`. A las seis semanas se ajusta según los datos.
 
 ### Qué miramos
 
@@ -120,7 +120,7 @@ Los videos de 30 a 40 segundos hechos con las diapositivas del carrusel quedan c
 
 ### Cómo es un video que retiene sin perder seriedad
 
-**El mensaje primero, con tono didáctico.** El prototipo «Los cinco segundos» funcionaba visualmente, pero era elíptico: el gancho («Deja el teléfono boca abajo») se leía como una orden al espectador, nunca aparecía la palabra «celos» y la idea quedaba en metáforas («ya escribiste la novela entera»). Nuestro fuerte es lo que un psicólogo puede explicar con claridad, así que cada video:
+**El mensaje primero, con tono didáctico.** La referencia, aprobada por vos, es la divulgación científica al estilo Veritasium, pero de psicología. El prototipo «Los cinco segundos» funcionaba visualmente, pero era elíptico: el gancho («Deja el teléfono boca abajo») se leía como una orden al espectador, nunca aparecía la palabra «celos» y la idea quedaba en metáforas («ya escribiste la novela entera»). Nuestro fuerte es lo que un psicólogo puede explicar con claridad, así que cada video:
 
 - **Nombra el tema en el primer segundo.** «Celos» aparece en el gancho. Además, TikTok funciona mucho como buscador.
 - **Hace una pregunta que el espectador se hace y la responde.** Nada de alusiones que haya que descifrar.
@@ -185,7 +185,7 @@ Hay que leerlo con cautela: cuenta solo publicaciones que ya despegaron (11 vece
 - **Tres publicaciones por semana**, alternando carrusel y video. Una hora fija ayuda: arrancá a las 20 h de Argentina y a las dos semanas la ajustamos con lo que muestren las estadísticas sobre cuándo está activa tu audiencia.
 - **Texto de la publicación:** la primera línea dice el gancho con las palabras que la gente busca (TikTok funciona mucho como buscador). Después, el libro y su capítulo, y de tres a cinco etiquetas. El link no va en el texto, porque ahí no se puede tocar.
 - **Comentarios:** respondé breve. Como psicólogo, mejor no dar indicaciones clínicas a una persona concreta en público. Una respuesta base: «Gracias por contarlo. No puedo opinar sobre un caso sin conocerlo, pero el capítulo 7 trabaja justo esa diferencia».
-- **Si el libro está en Kindle Unlimited** (KDP Select), conviene decirlo en la última diapositiva y en el texto: «Incluido en Kindle Unlimited» convierte mucho mejor que un precio.
+- **El libro está en Kindle Unlimited** (KDP Select). Hay que decirlo en el final del video o la última diapositiva, y en el texto de la publicación: «Incluido en Kindle Unlimited» convierte mucho mejor que un precio. Ya figura en las descripciones de los pines.
 
 **Lote 1, en español (listo):**
 
@@ -254,7 +254,7 @@ Hay que leerlo con cautela: cuenta solo publicaciones que ya despegaron (11 vece
 2. Subís las tres publicaciones de TikTok desde el teléfono. Los videos ya traen sonido; si querés, sumás música de la biblioteca a volumen bajo. Son unos dos minutos cada una.
 3. Desde enero, lanzás el impulso que te indique, siempre con audiencia personalizada.
 
-**Cómo queda con lo de los planners:** vos pausás la campaña de los planners (la sesión «Campaña pinterest…»), que ya tiene muchas publicaciones, y la rutina de Pinterest pasa a vivir acá, en una tarea programada «Pinterest y TikTok del libro», los jueves a las 9:37 de Buenos Aires. Ya comprobé que esta sesión llega a tu cuenta de Pinterest: es la misma de los planners, cuenta de empresa, con 8 tableros y 130 pines. Los pines de los planners ya publicados siguen trabajando solos. Si algún día querés retomarlos, se suman a esta misma tarea. La tarea la creo cuando tengamos los links.
+**Cómo queda con lo de los planners:** vos pausás la campaña de los planners (la sesión «Campaña pinterest…»), que ya tiene muchas publicaciones, y la rutina de Pinterest pasa a vivir acá, en una tarea programada «Pinterest y TikTok del libro», los jueves a las 9:37 de Buenos Aires. Ya comprobé que esta sesión llega a tu cuenta de Pinterest: es la misma de los planners, cuenta de empresa, con 8 tableros y 130 pines. Los pines de los planners ya publicados siguen trabajando solos. Si algún día querés retomarlos, se suman a esta misma tarea. **La tarea ya está creada** y corre por primera vez el jueves 10 de diciembre. Sigue el calendario y el registro de `promocion/pinterest/publicados.md`.
 
 **La biografía de tu perfil de Pinterest** hoy habla solo de los planners. Antes del primer pin del libro conviene sumarlo (la propuesta está en «Cuenta y tableros»). Eso lo cambiás vos desde la app.
 
@@ -289,14 +289,22 @@ Si una imagen no pasa la revisión, ese jueves va una infografía de reserva.
 
 ---
 
-## Lo que falta para arrancar el 10 de diciembre
+## Estado al 6 de diciembre
 
-1. **Links:** los ASIN de la edición en español (tapa blanda y Kindle), o directamente los links con etiqueta de Attribution: uno de Amazon.es y uno de Amazon.com para Pinterest, y dos de Amazon.com para TikTok (biografía e impulsos).
-2. **Tu OK para crear los dos tableros en español** y publicar los tres primeros pines el jueves 10.
-3. **Pausar la campaña de los planners** en la otra sesión. Con los links, creo acá la tarea de los jueves.
-4. **TikTok:** pasar la cuenta a empresa, decirme cómo se llama y elegir la foto de perfil.
-5. **Tu opinión del video didáctico** «¿Por qué sientes celos aunque tu pareja no haya hecho nada?». Si te convence, hago los siguientes con el mismo criterio. Y si te animás a grabar tu voz leyendo el texto, lo sumo con subtítulos sincronizados.
-6. **El ISBN de la edición inglesa**, cuando KDP te deje subirla. Con eso regenero el interior, y los pines en inglés quedan listos para salir.
+**Listo:**
+
+- Los dos tableros en español están creados («Celos en la pareja» y «Frases sobre el amor y los celos»).
+- Los links de Amazon están cargados y las descripciones mencionan Kindle Unlimited.
+- La tarea de los jueves está creada. El 10 de diciembre publica los tres primeros pines.
+- La campaña de los planners quedó en pausa.
+- El interior inglés ya lleva el ISBN de tapa blanda.
+
+**Falta:**
+
+1. **TikTok:** pasar la cuenta a empresa, decirme cómo se llama y elegir la foto de perfil.
+2. **La biografía de Pinterest:** sumar el libro antes del jueves.
+3. **La edición inglesa en Amazon.com:** cuando tenga su ficha, me pasás el ASIN, creo los tableros en inglés con tu OK y entran los 15 pines en inglés.
+4. **Opcional:** tu voz leyendo los videos, para sumar subtítulos sincronizados.
 
 ## Fuentes
 
