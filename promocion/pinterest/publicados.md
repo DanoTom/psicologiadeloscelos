@@ -11,6 +11,8 @@ Los pines con ilustración hecha con IA (las escenas) se publican con la declara
 - Jealousy in Relationships: `1127940737865748465`
 - Quotes on Love and Jealousy: `1127940737865748464`
 
+**Plataforma de tareas de Daniel:** «Plan de lanzamiento» (artifact `baae1363-f0ef-4c00-998b-94a83288717e`, colección `tareas`). Cada martes: leer qué tildó, marcar como hechas las tareas de Claude de ese día (con `hechoEn`) y sumar las tareas nuevas que salgan de la sesión. Las tareas que él agrega llevan `creadoPor: "vos"`.
+
 **Reglas**
 
 - Para borrar o cambiar un pin ya publicado, preguntarle antes a Daniel.

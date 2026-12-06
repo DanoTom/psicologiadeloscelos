@@ -330,6 +330,8 @@ Si una imagen no pasa la revisión, ese martes va una infografía de reserva.
 
 ## Estado al 6 de diciembre
 
+**Para organizarte:** la plataforma «Plan de lanzamiento» (código en `plataforma/index.html`) tiene la agenda, lo que espera algo, lo hecho, una guía paso a paso por tarea y los textos listos para copiar. Lo que tildás queda guardado y Claude lo lee los martes.
+
 **Listo:**
 
 - Los cuatro tableros están creados: «Celos en la pareja» y «Frases sobre el amor y los celos», en español; «Jealousy in Relationships» y «Quotes on Love and Jealousy», en inglés.

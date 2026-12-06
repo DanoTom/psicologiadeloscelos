@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan de lanzamiento</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500&family=Lato:wght@400;700&display=swap">
+<style>
+/* VOICE everyday work tool: calm, clear, nothing to learn
+   IDEA a page of the weekly planners Daniel makes for therapists: ruled days with large hanging dates, tasks to tick
+   PICTURE the agenda itself, opening the page: this week's days and what each one asks, with progress beside it
+   COLOUR white paper, navy ink #16212C, terracotta #C4613F for what is his and for today; one quiet hue per channel
+   TYPE EB Garamond 500 for the title and the day numbers, Lato for everything you read and tap
+   LAYOUT laptop: title and progress across the top, agenda (wide) beside channels, data and a quick-add form; phone: title, progress, agenda, then the rest */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#11181f);--ink:light-dark(#16212c,#eee9df);--mut:light-dark(#5b6570,#9ba6b0);--line:light-dark(#e6e2da,#26313b);--panel:light-dark(#f6f4f0,#17212a);--acc:light-dark(#c4613f,#e08a68);--accbg:light-dark(#fbeee8,#2a1d17);--tes:light-dark(#c4613f,#e08a68);--ten:light-dark(#3d6b8e,#78a6c8);--pin:light-dark(#9c4a6b,#cf86a5);--amz:light-dark(#a87d22,#d6ac52)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Lato,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3,p{margin:0}
+.serif{font-family:"EB Garamond",Garamond,Georgia,serif;font-weight:500}
+.top{padding:clamp(24px,4vw,44px) 0 18px;border-bottom:1px solid var(--line)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:24px 48px;align-items:end}
+h1{font-size:clamp(34px,5vw,50px);line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+.sub{margin-top:8px;color:var(--mut)}
+.frac{display:flex;align-items:baseline;gap:8px}
+.frac b{font-size:40px;line-height:1;font-family:"EB Garamond",Georgia,serif;font-weight:500}
+.frac span{color:var(--mut)}
+.bar{height:8px;border-radius:4px;background:var(--panel);overflow:hidden;margin-top:10px}
+.bar i{display:block;height:100%;width:0;background:var(--acc);border-radius:4px;transition:width .4s}
+.next{margin-top:12px;font-size:15px}
+.next b{color:var(--acc)}
+.tools{background:var(--bg);border-bottom:1px solid var(--line)}
+@media(min-width:601px){.tools{position:sticky;top:0;z-index:5}}
+.tools .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding-top:10px;padding-bottom:10px}
+.seg{display:inline-flex;background:var(--panel);border-radius:10px;padding:3px}
+.seg button,.chip{font:inherit;font-size:15px;border:0;background:none;color:var(--ink);min-height:40px;padding:0 14px;border-radius:8px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--bg);box-shadow:0 1px 2px rgba(0,0,0,.12);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);border-radius:20px}
+.chip[aria-pressed=true]{border-color:var(--ink);font-weight:700}
+.count{color:var(--mut);font-weight:400;margin-left:4px}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:36px;padding-top:24px;padding-bottom:40px}
+.day{display:grid;grid-template-columns:76px minmax(0,1fr);gap:0 18px;padding:18px 0;border-bottom:1px solid var(--line)}
+.dn{text-align:right}
+.dn b{display:block;font-family:"EB Garamond",Georgia,serif;font-weight:500;font-size:42px;line-height:1}
+.dn span{display:block;color:var(--mut);font-size:14px;line-height:1.3}
+.dn em{display:inline-block;margin-top:6px;font-style:normal;font-size:13px;font-weight:700;color:var(--acc);background:var(--accbg);border-radius:10px;padding:1px 8px}
+.dn.late b{color:var(--acc);font-size:24px;line-height:1.2}
+.dn.word b{font-size:22px;line-height:1.2}
+.task{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:2px 10px;align-items:start;padding:6px 0}
+.task+.task{border-top:1px dashed var(--line)}
+.chk{width:44px;height:44px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+.chk i{width:24px;height:24px;border:2px solid var(--mut);border-radius:6px;display:grid;place-items:center}
+.task.mine .chk i{border-color:var(--acc)}
+.chk svg{width:16px;height:16px;opacity:0}
+.task.done .chk i{background:var(--acc);border-color:var(--acc)}
+.task.done .chk svg{opacity:1}
+.task.done h3{text-decoration:line-through;color:var(--mut)}
+.tb{padding-top:10px}
+.task h3{font-size:17px;line-height:1.35;font-weight:700}
+.meta{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:4px;font-size:14px;color:var(--mut)}
+.area{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.area::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c)}
+.who{white-space:nowrap}
+.who.claude{font-style:italic}
+.more{font:inherit;font-size:14px;color:var(--ink);background:none;border:1px solid var(--line);border-radius:8px;min-height:40px;padding:0 12px;margin-top:2px;cursor:pointer;white-space:nowrap}
+.more[aria-expanded=true]{background:var(--panel)}
+.det{grid-column:2/4;margin:8px 0 10px;padding:16px 18px;background:var(--panel);border-radius:10px;font-size:15px}
+.det p+p,.det p+ol,.det ol+.cp,.det .cp+.cp,.det p+.cp,.det .files{margin-top:12px}
+.det ol{margin:10px 0 0;padding-left:22px}
+.det li+li{margin-top:6px}
+.det h4{margin:14px 0 0;font-size:14px}
+.cp{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.cp header{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px;font-weight:700}
+.cp pre{margin:8px 0 0;white-space:pre-wrap;font:inherit;font-size:15px;overflow-wrap:anywhere}
+.cbtn,.btn{font:inherit;font-size:14px;font-weight:700;min-height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+.btn.pri{background:var(--ink);color:var(--bg)}
+.files code{overflow-wrap:anywhere;font-size:14px}
+.del{margin-top:12px;font:inherit;font-size:14px;background:none;border:0;color:var(--acc);text-decoration:underline;cursor:pointer;min-height:40px;padding:0}
+.empty{padding:28px 0;color:var(--mut)}
+.hint{margin-top:16px;font-size:15px;color:var(--mut)}
+.hint button{font:inherit;color:var(--ink);background:none;border:0;text-decoration:underline;cursor:pointer;padding:0}
+aside section{padding:18px 0;border-top:1px solid var(--line)}
+aside section:first-child{border-top:0;padding-top:4px}
+aside h2{font-size:15px;font-weight:700;margin-bottom:12px}
+.ar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;font-size:15px}
+.ar+.ar{margin-top:12px}
+.ar .num{color:var(--mut);white-space:nowrap;font-variant-numeric:tabular-nums}
+.ar .bar{grid-column:1/3;margin-top:4px;height:6px}
+.ar .bar i{background:var(--c)}
+dl{margin:0;font-size:15px}
+dt{font-weight:700;margin-top:12px}
+dt:first-child{margin-top:0}
+dd{margin:2px 0 0;color:var(--mut)}
+dd a{color:var(--ink)}
+form{display:grid;gap:10px}
+label{font-size:14px;font-weight:700;display:grid;gap:4px}
+input,select{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.guides{background:var(--panel);padding:clamp(28px,4vw,52px) 0}
+.guides h2{font-size:clamp(26px,3.4vw,34px);line-height:1.1;margin-bottom:6px}
+.guides>.wrap>p{color:var(--mut);margin-bottom:22px}
+.gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px}
+.g{background:var(--bg);border-radius:12px;padding:20px 22px;scroll-margin-top:80px}
+.g h3{font-size:18px}
+.g ol{margin:12px 0 0;padding-left:22px;font-size:15px}
+.g li+li{margin-top:6px}
+.g .note{margin-top:12px;font-size:14px;color:var(--mut)}
+.g.flash{outline:3px solid var(--acc)}
+.status{margin:0 0 14px;padding:12px 14px;border-radius:10px;background:var(--accbg);font-size:15px}
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:10px;padding:10px 12px 10px 16px;display:flex;gap:12px;align-items:center;font-size:15px;z-index:9;max-width:calc(100% - 32px)}
+#toastMsg{min-width:0;overflow-wrap:anywhere}
+.toast button{flex:none;font:inherit;font-weight:700;color:var(--bg);background:none;border:1px solid var(--bg);border-radius:8px;min-height:36px;padding:0 10px;cursor:pointer}
+footer{padding:20px 0 32px;font-size:14px;color:var(--mut)}
+@media(min-width:901px){aside{position:sticky;top:76px;align-self:start;max-height:calc(100vh - 90px);overflow:auto}}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}.head{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.day{grid-template-columns:52px minmax(0,1fr);gap:0 10px}.dn b{font-size:32px}.task{grid-template-columns:44px minmax(0,1fr)}.more{grid-column:2;justify-self:start}.det{grid-column:1/3}.seg button,.chip{padding:0 11px}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap head">
+    <div>
+      <h1 class="serif">Plan de lanzamiento</h1>
+      <p class="sub">Psicología de las personas celosas · Inside the Psychology of Jealous People</p>
+    </div>
+    <div>
+      <div class="frac"><b id="nDone">–</b><span>de <span id="nAll">–</span> tareas hechas</span></div>
+      <div class="bar"><i id="barAll"></i></div>
+      <p class="next" id="next">Cargando…</p>
+    </div>
+  </div>
+</header>
+<nav class="tools" aria-label="Vistas">
+  <div class="wrap">
+    <div class="seg" role="group" aria-label="Vista">
+      <button data-view="agenda" aria-pressed="true">Agenda</button>
+      <button data-view="espera" aria-pressed="false">Esperando</button>
+      <button data-view="hechas" aria-pressed="false">Hechas</button>
+    </div>
+    <div class="chips" role="group" aria-label="De quién">
+      <button class="chip" data-who="todo" aria-pressed="true">Todo</button>
+      <button class="chip" data-who="vos" aria-pressed="false">Lo mío</button>
+      <button class="chip" data-who="claude" aria-pressed="false">Lo de Claude</button>
+    </div>
+  </div>
+</nav>
+<main class="wrap grid">
+  <section id="list" aria-live="polite"><p class="empty">Cargando tareas…</p></section>
+  <aside>
+    <section>
+      <h2>Por canal</h2>
+      <div id="areas"></div>
+    </section>
+    <section>
+      <h2>Agregar una tarea</h2>
+      <form id="add">
+        <label for="fTit">Qué hay que hacer<input id="fTit" required maxlength="160" placeholder="Por ejemplo: pedir la copia de prueba"></label>
+        <div class="row2">
+          <label for="fFec">Fecha<input id="fFec" type="date"></label>
+          <label for="fWho">Quién<select id="fWho"><option value="vos">Vos</option><option value="claude">Claude</option></select></label>
+        </div>
+        <label for="fArea">Canal<select id="fArea"></select></label>
+        <button class="btn pri" type="submit">Agregar</button>
+      </form>
+    </section>
+    <section>
+      <h2>Datos a mano</h2>
+      <dl>
+        <dt>TikTok en español</dt>
+        <dd>«Psicología en libros», @psicologiaenlibros (hoy @psicologia.en.libr). Lunes, miércoles y viernes, 20 h.</dd>
+        <dt>TikTok en inglés</dt>
+        <dd>@cozypagefinds. A las 21 h de Argentina (19 h en Nueva York).</dd>
+        <dt>Pinterest</dt>
+        <dd>Cuenta westartmind. Tableros: Celos en la pareja, Frases sobre el amor y los celos, Jealousy in Relationships, Quotes on Love and Jealousy. Claude publica los martes a las 9:37.</dd>
+        <dt>Amazon</dt>
+        <dd><a href="https://www.amazon.es/dp/B0HTKCGZJZ">Español, Kindle (amazon.es)</a> · <a href="https://www.amazon.com/dp/B0HTKCGZJZ">Español en Amazon.com</a> · <a href="https://www.amazon.com/dp/B0HV1D5P6Z">Inglés, Kindle</a> · <a href="https://www.amazon.com/dp/B0HV128YTQ">Inglés, tapa blanda</a></dd>
+        <dt>Videos y textos</dt>
+        <dd>Te los mandé en el chat. También están en el repositorio, en promocion/tiktok/es/videos y promocion/tiktok/en/videos.</dd>
+      </dl>
+    </section>
+  </aside>
+</main>
+<section class="guides" id="guias">
+  <div class="wrap">
+    <h2 class="serif">Guías paso a paso</h2>
+    <p>Cada tarea abre la suya con «Cómo». Acá están todas juntas.</p>
+    <div class="gl" id="gl"></div>
+  </div>
+</section>
+<footer><div class="wrap">Lo que tildás queda guardado en esta página, y Claude lo lee cuando trabaja en la campaña. Las tareas nuevas de Claude aparecen solas.</div></footer>
+<div class="toast" id="toast" hidden><span id="toastMsg"></span><button id="toastBtn" type="button" hidden>Deshacer</button></div>
+<script>
+{
+const AREAS = [
+  { id: "tiktok-es", n: "TikTok español", c: "var(--tes)" },
+  { id: "tiktok-en", n: "TikTok inglés", c: "var(--ten)" },
+  { id: "pinterest", n: "Pinterest", c: "var(--pin)" },
+  { id: "amazon", n: "Amazon", c: "var(--amz)" },
+];
+const GUIDES = [
+  { id: "subir-video", t: "Subir un video a TikTok", p: [
+    "Tocá «+» y elegí el video con música (el archivo que no dice «_sin_musica»). No le agregues sonido.",
+    "Portada: en «Editar portada», elegí el primer cuadro, el de la pregunta. Si te deja subir una imagen, usá el archivo «_portada.jpg».",
+    "Texto: pegá el de la tarea con el botón «Copiar», etiquetas incluidas.",
+    "Más opciones: «Quién puede ver», todos. Comentarios, Dúo y Stitch activados.",
+    "«Contenido generado por IA»: activado, porque las ilustraciones son de IA. «Divulgación de contenido»: «Tu marca», porque presenta tu propio libro.",
+    "«Subir en alta calidad», si aparece, activado. Sin ubicación. Publicá.",
+    "Apenas se publica, escribí el comentario de la tarea y fijalo. Respondé los comentarios de la primera hora.",
+    "No lo borres aunque arranque lento: TikTok sigue mostrando un video durante días."],
+    note: "Para dejarlo programado, desde la computadora: TikTok Studio permite subirlo y elegir día y hora." },
+  { id: "promote", t: "Promocionar un video con Promote", p: [
+    "En el video, tocá los tres puntos (o «Más») y después «Promocionar».",
+    "Objetivo: el que diga la tarea («Visualizaciones», «Visitas al perfil» o «Visitas al sitio web»).",
+    "Audiencia: «Personalizado», nunca la predeterminada.",
+    "Ubicación: sacá Argentina. En español: España, México y Estados Unidos. En inglés: Estados Unidos, Reino Unido, Canadá y Australia.",
+    "Edad: 25 a 34, 35 a 44 y 45 a 54. Género: todos. Intereses: libros y literatura, relaciones, educación.",
+    "Presupuesto: de 3 a 5 dólares, en uno o dos días.",
+    "Antes de pagar, mirá el resumen: tiene que decir la audiencia personalizada y los países."],
+    note: "Solo se pueden promocionar videos con sonido original (el nuestro) o con música de la biblioteca comercial de TikTok." },
+  { id: "estadisticas", t: "Mandarle las estadísticas a Claude", p: [
+    "Abrí cada video y entrá a sus estadísticas. Según la versión de la app, el botón dice «Estadísticas» o «Más datos».",
+    "Hacé captura de las visualizaciones, el tiempo promedio de reproducción, el porcentaje que lo vio completo y las visitas al perfil.",
+    "Mandá las capturas en la conversación con Claude. Con eso se elige qué se promociona y qué gancho usan los próximos videos."] },
+  { id: "perfil-tiktok", t: "Usuario, biografía y foto en TikTok", p: [
+    "Abrí tu perfil (abajo a la derecha) y tocá «Editar perfil».",
+    "«Nombre de usuario»: escribí psicologiaenlibros. Si aparece la marca verde, tocá «Guardar». Después no se puede volver a cambiar por 30 días.",
+    "Si está ocupado, otras opciones: psicologia.en.libros o libros.de.psicologia.",
+    "«Biografía»: pegá la de la tarea.",
+    "Foto: una ilustración de los videos, por ejemplo la del hombre en la ventana."] },
+  { id: "pinterest-bio", t: "Cambiar la biografía de Pinterest", p: [
+    "En Pinterest, abrí tu perfil y tocá «Editar perfil».",
+    "En «Información» (o «Acerca de»), reemplazá el texto por el de la tarea.",
+    "Guardá. El primer pin del libro sale el martes 8 de diciembre."] },
+  { id: "kdp-interior", t: "Subir un interior nuevo en KDP", p: [
+    "En KDP, entrá a «Biblioteca» y buscá el libro.",
+    "Junto al formato que vas a cambiar, tocá «…» y elegí «Editar contenido» (de la tapa blanda o del eBook).",
+    "En «Manuscrito», tocá «Subir manuscrito» y elegí el archivo de la tarea.",
+    "Abrí el previsualizador y mirá unas páginas: tiene que verse igual, con la corrección.",
+    "En la tapa blanda la portada no cambia, porque siguen siendo 162 páginas. Tocá «Guardar y continuar» hasta «Publicar».",
+    "El libro sigue a la venta mientras Amazon revisa el cambio, que puede tardar hasta 72 horas."] },
+  { id: "avisar", t: "Avisarle algo a Claude", p: [
+    "Escribilo en la conversación de Claude Code de este proyecto.",
+    "Las tareas que tildás acá quedan guardadas, y Claude las lee cuando trabaja en la campaña, los martes por la mañana."] },
+];
+const DIAS = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"];
+const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+const $ = (s) => document.querySelector(s);
+const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const pad = (n) => String(n).padStart(2, "0");
+const today = () => { const d = new Date(); return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); };
+const parse = (s) => { const [y, m, d] = String(s).split("-").map(Number); return new Date(y, m - 1, d); };
+const areaOf = (id) => AREAS.find((a) => a.id === id) || { id, n: "Otro", c: "var(--mut)" };
+const guideOf = (id) => GUIDES.find((g) => g.id === id);
+const short = (s) => { const d = parse(s); return DIAS[d.getDay()].slice(0, 3) + " " + d.getDate(); };
+const hora = (h) => h ? String(h).replace(/:00$/, "") + " h" : "";
+
+let db = null, col = null, tasks = [], loaded = false, failed = "";
+let view = "agenda", who = "todo";
+const open = new Set(), busy = new Set(), copies = new Map();
+try { const s = JSON.parse(localStorage.getItem("plan-ui") || "{}"); if (s.view) view = s.view; if (s.who) who = s.who; } catch (e) {}
+const saveUi = () => { try { localStorage.setItem("plan-ui", JSON.stringify({ view, who })); } catch (e) {} };
+
+$("#fArea").innerHTML = AREAS.map((a) => `<option value="${a.id}">${a.n}</option>`).join("");
+$("#gl").innerHTML = GUIDES.map((g) => `<article class="g" id="guia-${g.id}"><h3>${g.t}</h3><ol>${g.p.map((x) => `<li>${x}</li>`).join("")}</ol>${g.note ? `<p class="note">${g.note}</p>` : ""}</article>`).join("");
+
+let toastTimer = 0, undoFn = null;
+function toast(msg, undo) {
+  $("#toastMsg").textContent = msg;
+  undoFn = undo || null;
+  $("#toastBtn").hidden = !undo;
+  $("#toast").hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { $("#toast").hidden = true; undoFn = null; }, 6500);
+}
+$("#toastBtn").addEventListener("click", () => { const f = undoFn; $("#toast").hidden = true; undoFn = null; if (f) f(); });
+
+function taskHtml(t) {
+  const a = areaOf(t.area), g = guideOf(t.guia), isOpen = open.has(t.id);
+  const meta = [`<span class="area" style="--c:${a.c}">${esc(a.n)}</span>`];
+  if (view !== "agenda" && t.fecha) meta.push(`<span>${esc(short(t.fecha))}</span>`);
+  if (t.hora) meta.push(`<span>${esc(hora(t.hora))}</span>`);
+  meta.push(`<span class="who ${t.quien === "claude" ? "claude" : ""}">${t.quien === "claude" ? "Claude" : "Vos"}</span>`);
+  if (t.hecho && t.hechoEn) meta.push(`<span>hecha el ${esc(short(t.hechoEn))}</span>`);
+  const has = t.detalle || g || (t.copiar && t.copiar.length) || (t.archivos && t.archivos.length) || t.creadoPor === "vos";
+  let det = "";
+  if (has && isOpen) {
+    const cps = (t.copiar || []).map((c, k) => { copies.set(t.id + ":" + k, String(c.texto ?? "")); return `<div class="cp"><header><span>${esc(c.rotulo)}</span><button class="cbtn" data-copy="${esc(t.id + ":" + k)}" type="button">Copiar</button></header><pre>${esc(c.texto)}</pre></div>`; }).join("");
+    det = `<div class="det" id="det-${esc(t.id)}">
+      ${t.detalle ? `<p>${esc(t.detalle)}</p>` : ""}
+      ${g ? `<h4>${g.t}</h4><ol>${g.p.map((x) => `<li>${x}</li>`).join("")}</ol>${g.note ? `<p class="hint">${g.note}</p>` : ""}` : ""}
+      ${cps}
+      ${t.archivos && t.archivos.length ? `<p class="files">Archivo: ${t.archivos.map((f) => `<code>${esc(f)}</code>`).join(", ")}</p>` : ""}
+      ${t.creadoPor === "vos" ? `<button class="del" data-del="${esc(t.id)}" type="button">Quitar esta tarea</button>` : ""}
+    </div>`;
+  }
+  return `<article class="task${t.hecho ? " done" : ""}${t.quien !== "claude" ? " mine" : ""}">
+    <button class="chk" data-tog="${esc(t.id)}" aria-pressed="${t.hecho ? "true" : "false"}" aria-label="${t.hecho ? "Marcar como pendiente" : "Marcar como hecha"}: ${esc(t.titulo)}"><i><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></button>
+    <div class="tb"><h3>${esc(t.titulo)}</h3><p class="meta">${meta.join("")}</p></div>
+    ${has ? `<button class="more" data-open="${esc(t.id)}" aria-expanded="${isOpen}" aria-controls="det-${esc(t.id)}">${isOpen ? "Cerrar" : "Cómo"}</button>` : "<span></span>"}
+    ${det}
+  </article>`;
+}
+
+function dayHtml(key, label, items) {
+  return `<div class="day"><div class="dn ${label.cls || ""}">${label.html}</div><div>${items.map(taskHtml).join("")}</div></div>`;
+}
+
+function render() {
+  copies.clear();
+  const hoy = today();
+  const all = tasks;
+  const done = all.filter((t) => t.hecho).length;
+  $("#nDone").textContent = loaded ? done : "–";
+  $("#nAll").textContent = loaded ? all.length : "–";
+  $("#barAll").style.width = all.length ? (100 * done / all.length) + "%" : "0";
+  const mine = all.filter((t) => !t.hecho && t.quien !== "claude" && t.fecha).sort((a, b) => (a.fecha + (a.hora || "")).localeCompare(b.fecha + (b.hora || "")))[0];
+  const nx = $("#next");
+  if (!loaded) nx.textContent = failed || "Cargando…";
+  else if (mine) { nx.innerHTML = `Lo próximo para vos: <b>${esc(mine.fecha < hoy ? "atrasado" : mine.fecha === hoy ? "hoy" : short(mine.fecha))}${mine.hora ? " · " + esc(hora(mine.hora)) : ""}</b> · ${esc(mine.titulo)}`; }
+  else nx.textContent = "No tenés nada con fecha. Mirá «Esperando».";
+
+  $("#areas").innerHTML = AREAS.map((a) => { const ts = all.filter((t) => t.area === a.id); const d = ts.filter((t) => t.hecho).length; return `<div class="ar" style="--c:${a.c}"><span class="area" style="--c:${a.c}">${a.n}</span><span class="num">${d} de ${ts.length}</span><div class="bar"><i style="width:${ts.length ? 100 * d / ts.length : 0}%"></i></div></div>`; }).join("");
+
+  document.querySelectorAll(".seg button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === view)));
+  document.querySelectorAll(".chip").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.who === who)));
+  const nWait = all.filter((t) => !t.hecho && !t.fecha && t.espera).length;
+  const segN = { agenda: all.filter((t) => !t.hecho && (t.fecha || !t.espera)).length, espera: nWait, hechas: done };
+  document.querySelectorAll(".seg button").forEach((b) => { b.innerHTML = b.textContent.replace(/\s*\d+$/, "") + (loaded ? ` <span class="count">${segN[b.dataset.view]}</span>` : ""); });
+
+  const list = $("#list");
+  if (!loaded) { list.innerHTML = `${failed ? `<p class="status">${esc(failed)}</p>` : ""}<p class="empty">Cargando tareas…</p>`; return; }
+  const pool = all.filter((t) => who === "todo" || (who === "claude" ? t.quien === "claude" : t.quien !== "claude"));
+  const byOrder = (a, b) => (a.fecha || "").localeCompare(b.fecha || "") || (a.hora || "").localeCompare(b.hora || "") || (a.orden || 0) - (b.orden || 0);
+  let html = "";
+  if (view === "agenda") {
+    const pend = pool.filter((t) => !t.hecho);
+    const dated = pend.filter((t) => t.fecha).sort(byOrder);
+    const late = dated.filter((t) => t.fecha < hoy);
+    if (late.length) html += dayHtml("late", { cls: "late", html: "<b>Atrasado</b>" }, late);
+    const days = [...new Set(dated.filter((t) => t.fecha >= hoy).map((t) => t.fecha))];
+    for (const k of days) {
+      const d = parse(k);
+      html += dayHtml(k, { html: `<b>${d.getDate()}</b><span>${DIAS[d.getDay()]}</span><span>${MESES[d.getMonth()]}</span>${k === hoy ? "<em>hoy</em>" : ""}` }, dated.filter((t) => t.fecha === k));
+    }
+    const loose = pend.filter((t) => !t.fecha && !t.espera).sort(byOrder);
+    if (loose.length) html += dayHtml("sin", { cls: "word", html: "<b>Sin fecha</b>" }, loose);
+    const w = pend.filter((t) => !t.fecha && t.espera).length;
+    if (!html) html = `<p class="empty">${all.length ? "Nada pendiente con fecha." : "Todavía no hay tareas."}</p>`;
+    if (w) html += `<p class="hint">${w} ${w === 1 ? "tarea espera" : "tareas esperan"} que pase algo antes. <button type="button" data-goto="espera">Ver «Esperando»</button></p>`;
+  } else if (view === "espera") {
+    const wait = pool.filter((t) => !t.hecho && !t.fecha && t.espera).sort(byOrder);
+    const groups = [...new Set(wait.map((t) => t.espera))];
+    html = groups.map((g) => `<div class="day" style="grid-template-columns:minmax(0,1fr)"><div><p style="font-weight:700;margin-bottom:6px">${esc(g)}</p>${wait.filter((t) => t.espera === g).map(taskHtml).join("")}</div></div>`).join("") || `<p class="empty">Nada en espera.</p>`;
+  } else {
+    const dn = pool.filter((t) => t.hecho).sort((a, b) => String(b.hechoEn || "").localeCompare(String(a.hechoEn || "")) || (a.orden || 0) - (b.orden || 0));
+    html = dn.length ? `<div class="day" style="grid-template-columns:minmax(0,1fr)"><div>${dn.map(taskHtml).join("")}</div></div>` : `<p class="empty">Todavía no hay tareas hechas.</p>`;
+  }
+  list.innerHTML = (failed ? `<p class="status">${esc(failed)}</p>` : "") + html;
+}
+
+async function toggle(id) {
+  const t = tasks.find((x) => x.id === id);
+  if (!t || !col || busy.has(id)) return;
+  busy.add(id);
+  const now = !t.hecho;
+  try { await col.doc(id).update({ hecho: now, hechoEn: now ? today() : null }); if (now) toast("Tarea hecha.", () => toggle(id)); }
+  catch (e) { toast("No se pudo guardar. Probá de nuevo."); }
+  finally { busy.delete(id); }
+}
+
+document.addEventListener("click", async (ev) => {
+  const el = ev.target.closest("button");
+  if (!el) return;
+  if (el.dataset.view) { view = el.dataset.view; saveUi(); render(); return; }
+  if (el.dataset.who) { who = el.dataset.who; saveUi(); render(); return; }
+  if (el.dataset.goto) { view = el.dataset.goto; saveUi(); render(); $("#list").scrollIntoView({ block: "start" }); return; }
+  if (el.dataset.tog) { toggle(el.dataset.tog); return; }
+  if (el.dataset.open) { const id = el.dataset.open; open.has(id) ? open.delete(id) : open.add(id); render(); return; }
+  if (el.dataset.copy) {
+    const txt = copies.get(el.dataset.copy) || "";
+    try { await navigator.clipboard.writeText(txt); el.textContent = "Copiado"; setTimeout(() => { el.textContent = "Copiar"; }, 1600); }
+    catch (e) { const pre = el.closest(".cp").querySelector("pre"); const r = document.createRange(); r.selectNodeContents(pre); const s = getSelection(); s.removeAllRanges(); s.addRange(r); toast("Quedó seleccionado: copialo con el menú del teléfono."); }
+    return;
+  }
+  if (el.dataset.del && col) {
+    const t = tasks.find((x) => x.id === el.dataset.del);
+    if (!t) return;
+    const { id, ...body } = t;
+    try { await col.doc(id).delete(); open.delete(id); toast("Tarea quitada.", async () => { try { await col.doc(id).set(body); } catch (e) { toast("No se pudo recuperar."); } }); }
+    catch (e) { toast("No se pudo quitar. Probá de nuevo."); }
+  }
+});
+
+$("#add").addEventListener("submit", async (ev) => {
+  ev.preventDefault();
+  const titulo = $("#fTit").value.trim();
+  if (!titulo) return;
+  if (!col) { toast("Abrí la página con tu cuenta de Claude para guardar tareas."); return; }
+  const fecha = $("#fFec").value || null;
+  const data = { titulo, fecha, hora: null, espera: null, area: $("#fArea").value, quien: $("#fWho").value, guia: null, detalle: null, copiar: [], archivos: [], hecho: false, hechoEn: null, orden: Date.now(), creadoPor: "vos" };
+  const btn = ev.target.querySelector("button[type=submit]");
+  btn.disabled = true;
+  try { await col.add(data); $("#fTit").value = ""; $("#fFec").value = ""; toast("Tarea agregada."); if (!fecha && view !== "agenda") { view = "agenda"; saveUi(); render(); } }
+  catch (e) { toast(e && e.code === "quota_exceeded" ? "La página llegó a su límite de tareas: quitá algunas hechas." : "No se pudo agregar. Probá de nuevo."); }
+  finally { btn.disabled = false; }
+});
+
+render();
+
+(async () => {
+  const timer = setTimeout(() => { if (!loaded) { failed = "Las tareas todavía no responden. Aparecen apenas se conecte."; render(); } }, 10000);
+  try { db = window.claude && window.claude.use ? await window.claude.use("db") : null; } catch (e) { db = null; }
+  if (!db) { clearTimeout(timer); failed = "Para ver y tildar las tareas, abrí esta página con tu cuenta de Claude."; render(); return; }
+  col = db.collection("tareas");
+  col.orderBy("orden").onSnapshot((snap) => {
+    tasks = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+    loaded = true;
+    if (!snap.metadata.fromCache) { clearTimeout(timer); failed = ""; }
+    render();
+  }, (err) => {
+    clearTimeout(timer);
+    failed = "Se perdió la conexión con las tareas. Lo que ves puede no estar al día; recargá la página más tarde.";
+    render();
+  });
+})();
+}
+</script>
+</body>
+</html>
