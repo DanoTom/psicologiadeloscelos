@@ -48,8 +48,8 @@ const shot = async (t) => {
   return page.screenshot({ type: "jpeg", quality: 93 });
 };
 
-// Key frames for review: a strip of moments across the whole video.
-const keys = [0, 2.6, 5.6, 7.2, 9.0, 11.9, 13.0, 15.6, 18.9, comp.duration - 1 / FPS];
+// Key frames for review: a strip of moments across the whole video (a composition can name its own).
+const keys = comp.keys ?? [0, 2.6, 5.6, 7.2, 9.0, 11.9, 13.0, 15.6, 18.9, comp.duration - 1 / FPS];
 const sheetFiles = [];
 for (const [i, t] of keys.entries()) {
   const f = join(tmp, `kf_${comp.id}_${i}.jpg`);

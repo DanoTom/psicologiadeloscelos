@@ -15,7 +15,7 @@
 - **Video o carrusel.** En TikTok, el video llega a más gente nueva y el carrusel de fotos genera más interacción y más guardados ([Buffer](https://buffer.com/resources/data-best-content-format-social-media/), [Metricool](https://metricool.com/tiktok-study/)). Por eso cada publicación sale en los dos formatos, hechos con las mismas imágenes.
 - **Diciembre es el mes más caro para la publicidad**, por las compras de fin de año, y enero suele ser de los más baratos. Diciembre es para probar sin pagar, y los impulsos pagos arrancan en enero.
 - **La prueba de 2 dólares en tu otra cuenta (libro en inglés) dejó una lección.** Las visualizaciones llegaron rápido y en buena cantidad, pero de hispanohablantes. Promote quedó en automático, con la audiencia predeterminada, y TikTok no se guía por el idioma del libro: se guía sobre todo por la región de la cuenta (desde dónde se creó y se usa, o sea Argentina) y por quiénes interactúan primero ([Tokportal](https://www.tokportal.com/learn/reach-us-tiktok), [Metricool](https://help.metricool.com/en/article/how-location-works-on-tiktok-when-publishing-with-metricool-tlq8xn/)). De ahí salen tres reglas:
-  1. **Nunca la audiencia automática.** Siempre «crear la tuya», eligiendo países. Los pasos están más abajo.
+  1. **Nunca la audiencia automática.** Siempre «Personalizado», eligiendo países (ya comprobaste que se puede, incluso por ciudad). Los pasos están más abajo.
   2. **Lo orgánico de una cuenta manejada desde Argentina llega sobre todo a hispanohablantes.** Al libro en español eso le conviene; al inglés le juega en contra.
   3. **El libro en inglés empieza por Pinterest**, donde manda lo que la gente busca y no la región de la cuenta. Ahí el inglés ya rindió 2,5 veces más que el español.
 
@@ -56,7 +56,7 @@ También están los colegas que ya te siguen en Pinterest por los planners: un p
 
 ### Cuenta y tableros
 
-Usamos **la misma cuenta y la misma rutina de los jueves** que los planners. Así no arrancamos de cero. Conviene que la biografía del perfil diga las dos cosas, algo como «Psicólogo y autor. Herramientas para el consultorio y ensayos sobre los vínculos». Los tableros siguen siendo de un solo idioma.
+Usamos **la misma cuenta** que los planners, así no arrancamos de cero, y la rutina de los jueves pasa a esta sesión mientras la campaña de los planners queda en pausa. Conviene que la biografía del perfil diga las dos cosas, algo como «Psicólogo y autor. Herramientas para el consultorio y ensayos sobre los vínculos». Los tableros siguen siendo de un solo idioma.
 
 | Tablero | Idioma | Qué va |
 |---|---|---|
@@ -69,7 +69,7 @@ Las descripciones de cada tablero están en `promocion/pinterest/fichas_es.md` y
 
 ### Ritmo
 
-**Tres pines del libro por jueves**, aparte de los cuatro de los planners. Cada semana va una mezcla de formatos, para ver cuál rinde.
+**Tres pines del libro por jueves.** Con la campaña de los planners en pausa, son los únicos pines nuevos de la cuenta. Cada semana va una mezcla de formatos, para ver cuál rinde.
 
 **Primeras cinco semanas, en español (listas):**
 
@@ -112,13 +112,22 @@ Una vez por mes, en la sesión del jueves: impresiones, guardados y clics salien
 
 ### Formatos, sin mostrar la cara
 
-1. **Video corto con ritmo, el formato principal.** Dura unos 20 segundos y está hecho con las reglas de abajo. El primero, «Los cinco segundos», está listo en `promocion/tiktok/es/videos/`.
+1. **Video corto didáctico, el formato principal.** Dura entre 30 y 35 segundos y está hecho con las reglas de abajo. El modelo es «¿Por qué sientes celos aunque tu pareja no haya hecho nada?», listo en `promocion/tiktok/es/videos/celos-sin-motivo.mp4`.
 2. **Carrusel de fotos:** seis o siete diapositivas. Escena con gancho → el mecanismo en tres o cuatro frases cortas → la frase textual del libro → el libro. Sirve para alternar, porque junta más guardados.
 3. **Opcional, cuando quieras:** tu voz leyendo el texto del video, sin mostrarte. Es el salto de calidad más grande que se puede hacer sin cámara, y un audio propio se puede promocionar. Con tu grabación, saco los subtítulos sincronizados palabra por palabra.
 
 Los videos de 30 a 40 segundos hechos con las diapositivas del carrusel quedan como reserva. Son correctos, pero se mueven poco para TikTok.
 
 ### Cómo es un video que retiene sin perder seriedad
+
+**El mensaje primero, con tono didáctico.** El prototipo «Los cinco segundos» funcionaba visualmente, pero era elíptico: el gancho («Deja el teléfono boca abajo») se leía como una orden al espectador, nunca aparecía la palabra «celos» y la idea quedaba en metáforas («ya escribiste la novela entera»). Nuestro fuerte es lo que un psicólogo puede explicar con claridad, así que cada video:
+
+- **Nombra el tema en el primer segundo.** «Celos» aparece en el gancho. Además, TikTok funciona mucho como buscador.
+- **Hace una pregunta que el espectador se hace y la responde.** Nada de alusiones que haya que descifrar.
+- **Explica en pasos numerados con nombre:** 1 · La alarma, 2 · La historia, 3 · La elección.
+- **Usa una situación concreta como puerta de entrada**, en una o dos frases. Didáctico no quiere decir abstracto.
+- **Explica mecanismos, no da recetas.** La regla del libro sigue valiendo: nada de «5 tips». Cuando aparece qué hacer, sale del libro y se presenta como opción, no como receta.
+- **Cierra con la idea del capítulo en una frase**, la fuente y el libro.
 
 **Lo que dice TikTok** en su guía oficial para anunciantes ([buenas prácticas creativas](https://ads.tiktok.com/help/article/creative-best-practices)):
 
@@ -128,16 +137,34 @@ Los videos de 30 a 40 segundos hechos con las diapositivas del carrusel quedan c
 - Rinde más un estilo cercano que uno publicitario demasiado pulido.
 - Conviene probar de 3 a 5 piezas bien distintas.
 
-**Cómo lo aplicamos**, con «Los cinco segundos» como modelo:
+**Cómo lo aplicamos**, con «¿Por qué sientes celos aunque tu pareja no haya hecho nada?» como modelo:
 
-- **Desde el primer cuadro se lee el gancho y algo se mueve:** el teléfono vibra sobre la mesa, con su sonido. No hay pantalla negra ni logo al principio.
-- **Un concepto del libro se vuelve estructura, no adorno.** La idea del capítulo 1 es que el sobresalto no se elige y lo que viene después sí. En el video hay una cuenta regresiva real de cinco segundos: mientras corre, se tachan las reacciones que dañan y quedan las que cuidan.
-- **Algo cambia cada 2 a 4 segundos:** la cámara se aleja, la imagen se desenfoca, corre la cuenta, sube el panel de la cita, aparece el libro.
-- **El texto entra palabra por palabra**, al ritmo de lectura. Nunca un párrafo entero de golpe.
-- **La frase del libro va textual y con su capítulo.** Es lo que le da peso.
-- **El libro aparece solo al final y durante 3 segundos**, sin «¡comprá ya!».
-- **Unos 20 segundos, en bucle:** el último cuadro empalma con el primero, así que si alguien lo mira dos veces el corte no se nota.
+- **Desde el primer cuadro se lee la pregunta y algo se mueve:** el teléfono vibra sobre la mesa, con su sonido. No hay pantalla negra ni logo al principio.
+- **La situación, en dos frases:** «Su teléfono vibra sobre la mesa. Y sientes un vuelco en el estómago.»
+- **La respuesta, en tres pasos que salen del capítulo 1:**
+  1. **La alarma:** ese primer sobresalto no lo eliges. Es una alarma vieja, anterior a las palabras.
+  2. **La historia:** casi nunca reaccionamos al hecho, sino a la historia que armamos a su alrededor («¿Quién le escribe a esta hora?»).
+  3. **La elección:** lo que haces después, sí lo eliges. Corre una cuenta regresiva real de cinco segundos, con tic de reloj. Se tachan revisar su teléfono, interrogar y castigar con silencio, y quedan hacer una pausa y decirlo sin acusar, las dos salidas que propone el capítulo 8.
+- **La idea del capítulo en una frase, con su fuente:** «La diferencia no está entre sentir celos o no sentirlos. Está en lo que haces cinco segundos después.»
+- **El libro aparece solo al final**, durante 3 segundos, con una invitación a seguir la cuenta y sin «¡comprá ya!».
+- **Algo cambia cada 3 a 5 segundos**, y el texto entra palabra por palabra, al ritmo de lectura.
+- **En bucle:** el último cuadro empalma con el primero, así que si alguien lo mira dos veces el corte no se nota.
 - **La seriedad la dan la paleta y la tipografía del libro.** Sin emojis, sin voces sintéticas y sin efectos de moda como zooms bruscos o glitch.
+
+**Formatos de gancho que hoy rinden** (biblioteca de Volume, TikTok e Instagram, 3 de diciembre de 2026; datos en inglés):
+
+| Formato | Publicaciones que despegaron | Cómo lo usamos |
+|---|---|---|
+| «¿Por qué la gente [hábito común]?» | 1.028, de 831 cuentas. Es la muestra más grande | «¿Por qué sientes celos aunque tu pareja no haya hecho nada?» (el modelo) |
+| «Si te pasa [situación], tienes que saber esto» | 556, de 474 cuentas | «Si sientes celos y te avergüenzas de sentirlos, tienes que saber esto» |
+| «POV: [situación reconocible]» | 342, de 269 cuentas | «POV: su teléfono vibra y en cinco segundos ya imaginaste todo» |
+| «Día [N] de [un objetivo]» | 75, de 57 cuentas | Serie: «Pregunta 3 de 30 sobre los celos que nadie te responde». Junta seguidores |
+| «Ranking de [opciones] por nivel» | 74, de 57 cuentas | Con cuidado: «De lo esperable a la señal de alarma». Sin diagnosticar |
+| «[Algo] antes y después de [un cambio]» | 25, de 24 cuentas | Poco útil para el libro |
+
+Hay que leerlo con cautela: cuenta solo publicaciones que ya despegaron (11 veces o más su alcance habitual), no la probabilidad de que un formato funcione. Aun así, los dos formatos con más casos son los de pregunta y explicación, que es justamente el tono didáctico. En casi todos domina la persona hablando a cámara, y en segundo lugar la voz en off: **tu voz, sin mostrarte, es el paso que más acercaría estos videos a lo que funciona.**
+
+**Probar ganchos.** El cuerpo del video se mantiene y cambian los primeros 4 segundos. Probamos de a uno, con semanas de distancia y no el mismo día, porque TikTok castiga el contenido repetido.
 
 **Cómo se hacen.** Cada video es un archivo con su línea de tiempo: el texto, cuándo entra cada cosa y qué sonidos lleva. Un Chrome sin pantalla captura los 30 cuadros de cada segundo y FFmpeg arma el MP4 con el sonido. Es el mismo método de [HyperFrames](https://github.com/heygen-com/hyperframes), el proyecto de código abierto de HeyGen (96 mil estrellas en GitHub), resuelto sin descargar nada. Las otras referencias que miré:
 
@@ -149,7 +176,9 @@ Los videos de 30 a 40 segundos hechos con las diapositivas del carrusel quedan c
 | [Revideo](https://github.com/redotvideo/revideo) | Variante de Motion Canvas pensada para generar muchos videos. MIT | Plantillas con texto variable |
 | [Editly](https://github.com/mifi/editly) | Montaje de clips por línea de comandos. MIT | Montajes simples de imágenes y clips |
 
-**Mejoras posibles:** tu voz con subtítulos sincronizados, e imágenes de ChatGPT en la mayor resolución posible para los primeros planos. En el video actual, la ilustración se amplía unas 2,4 veces al principio.
+**Mejoras posibles:** tu voz con subtítulos sincronizados, e imágenes de ChatGPT en la mayor resolución posible para los primeros planos. En los videos actuales, la ilustración se amplía unas 2,4 veces al principio.
+
+«Los cinco segundos», la versión elíptica, queda como referencia visual y no se publica.
 
 ### Ritmo y texto
 
@@ -162,9 +191,9 @@ Los videos de 30 a 40 segundos hechos con las diapositivas del carrusel quedan c
 
 | Publicación | Formato | Qué cuenta |
 |---|---|---|
-| Los cinco segundos | Video nuevo, listo. El carrusel también está | El teléfono boca abajo, lo que no se elige y lo que sí |
-| Celos retrospectivos | Carrusel listo. El video nuevo se hace si te gusta el prototipo | Preguntar por el pasado como beber agua salada |
-| Celos o envidia | Carrusel listo. El video nuevo se hace si te gusta el prototipo | Javier y Valeria: los dos sentimientos mezclados en una misma cena |
+| ¿Por qué sientes celos aunque tu pareja no haya hecho nada? | Video didáctico, listo | La alarma, la historia y la elección (cap. 1) |
+| Celos retrospectivos | Carrusel listo. El video didáctico se hace si te convence el modelo | Por qué preguntar por el pasado de tu pareja no calma: es como beber agua salada (cap. 5) |
+| Celos o envidia | Carrusel listo. El video didáctico se hace si te convence el modelo | Cómo distinguirlos: Javier y Valeria en una misma cena (cap. 3) |
 
 **Próximos temas** (salen del libro, tres por semana): sufrir cuatro veces; sospecha o paranoia; el bucle del teléfono; las personas seguras también sienten celos; el mito de «yo no soy celoso» (cap. 4); jugar con fuego para sentir calor (cap. 2); el juicio del martes (cap. 7); la trampa de la transparencia total (cap. 6); el pañuelo de Otelo; lo que no se dice cambia de lugar (cap. 1); el baile que multiplica la sospecha (cap. 4); amar sin garantías (cap. 8).
 
@@ -185,7 +214,7 @@ Los videos de 30 a 40 segundos hechos con las diapositivas del carrusel quedan c
 
 1. En el video, tocá los tres puntos (o «Más») y después **Promocionar**.
 2. **Objetivo:** el que indique esa semana, «Visitas al sitio web» o «Visualizaciones / Visitas al perfil».
-3. **Audiencia:** elegí **«Crear la tuya»** (en inglés, *Create your own*) y no «Predeterminada» (*Default audience*). Completá:
+3. **Audiencia:** elegí **«Personalizado»** (en inglés, *Create your own*) y no la predeterminada (*Default audience*). Completá:
    - **Ubicación:** sacá Argentina y sumá España, México y Estados Unidos.
    - **Edad:** 25 a 34, 35 a 44 y 45 a 54.
    - **Género:** todos.
@@ -193,19 +222,13 @@ Los videos de 30 a 40 segundos hechos con las diapositivas del carrusel quedan c
 4. **Presupuesto y duración:** de 3 a 5 dólares, en uno o dos días.
 5. Antes de pagar, mirá el resumen: tiene que decir la audiencia personalizada y los tres países.
 
-**Si la app no te deja elegir países fuera de Argentina.** TikTok habilita la segmentación por otros países de a poco, y depende de la cuenta, del país y del objetivo; se ve en el momento de armar la promoción ([TikTok](https://www.tiktok.com/support/faq_detail?id=7581821549309843980&category=web_account)). Si no aparece:
-
-- No pagues por «Visitas al sitio web». Desde Argentina, comprar en Amazon tiene demasiada fricción.
-- Como mucho, algún impulso chico para sumar seguidores, sabiendo que van a ser de Argentina.
-- La alternativa es TikTok Ads Manager, que segmenta por país pero exige al menos 20 dólares por día en cada grupo de anuncios. Es demasiado para esta etapa.
-
-Conviene probarlo ya, sin pagar: entrá a Promocionar en cualquier video, mirá qué países ofrece y salí sin confirmar.
+**Comprobado por vos:** en «Personalizado» se puede elegir país e incluso ciudad, además de edad y género. Así que la segmentación por países funciona desde tu cuenta, y no hace falta Ads Manager, que exige al menos 20 dólares por día.
 
 ### El libro en inglés
 
 - **Pinterest primero.** Es la red donde el inglés funciona desde tu cuenta: los pines se muestran según lo que la gente busca, no según desde dónde publicás. Las 15 piezas en inglés ya están hechas y arrancan cuando la edición tenga su ficha en Amazon.com.
-- **TikTok en inglés, por ahora no.** Una cuenta manejada desde Argentina va a llegar sobre todo a hispanohablantes, como en tu otra cuenta. Solo tendría sentido pagando con audiencia personalizada en Estados Unidos, Reino Unido, Canadá y Australia, y solo si Promote te deja elegir esos países.
-- **Para tu otra cuenta, la del libro en inglés:** no más impulsos con la audiencia predeterminada. Si Promote te deja elegir países de habla inglesa, probá 5 dólares con audiencia personalizada y comparamos. Si no te deja, no conviene seguir pagando ahí. El texto en pantalla, la descripción y las etiquetas van siempre en inglés, aunque al principio pese más la región que el idioma.
+- **TikTok en inglés, por ahora no.** Una cuenta manejada desde Argentina va a llegar sobre todo a hispanohablantes, como en tu otra cuenta. Solo tendría sentido pagando, con audiencia personalizada en Estados Unidos, Reino Unido, Canadá y Australia, y sabiendo que lo orgánico no va a acompañar.
+- **Para tu otra cuenta, la del libro en inglés:** no más impulsos con la audiencia predeterminada. La próxima prueba: 5 dólares con audiencia personalizada en Estados Unidos, Reino Unido, Canadá y Australia, y comparamos con la anterior. El texto en pantalla, la descripción y las etiquetas van siempre en inglés, aunque al principio pese más la región que el idioma.
 
 ### Qué miramos
 
@@ -221,7 +244,7 @@ Conviene probarlo ya, sin pagar: entrá a Promocionar en cualquier video, mirá 
 **El jueves, en la sesión automática:**
 
 1. Genero las piezas de la semana desde `piezas.mjs`.
-2. Publico los tres pines del libro con la misma conexión de Pinterest de los planners.
+2. Publico los tres pines del libro en tu cuenta de Pinterest.
 3. Te dejo armado el paquete de TikTok de la semana siguiente: tres publicaciones con imágenes, video y texto.
 4. Te paso los números.
 
@@ -231,7 +254,9 @@ Conviene probarlo ya, sin pagar: entrá a Promocionar en cualquier video, mirá 
 2. Subís las tres publicaciones de TikTok desde el teléfono. Los videos ya traen sonido; si querés, sumás música de la biblioteca a volumen bajo. Son unos dos minutos cada una.
 3. Desde enero, lanzás el impulso que te indique, siempre con audiencia personalizada.
 
-**Cómo se integra con lo de los planners:** propongo una **segunda tarea programada**, «Pinterest y TikTok del libro», los jueves a las 9:37 de Buenos Aires, después de la de los planners (8:44). Iría en esta sesión, que tiene este repositorio, el generador y el manuscrito. La tarea de los planners no se toca: trabaja en otro repositorio, y si una falla, la otra sigue. **No la creo sin tu OK.**
+**Cómo queda con lo de los planners:** vos pausás la campaña de los planners (la sesión «Campaña pinterest…»), que ya tiene muchas publicaciones, y la rutina de Pinterest pasa a vivir acá, en una tarea programada «Pinterest y TikTok del libro», los jueves a las 9:37 de Buenos Aires. Ya comprobé que esta sesión llega a tu cuenta de Pinterest: es la misma de los planners, cuenta de empresa, con 8 tableros y 130 pines. Los pines de los planners ya publicados siguen trabajando solos. Si algún día querés retomarlos, se suman a esta misma tarea. La tarea la creo cuando tengamos los links.
+
+**La biografía de tu perfil de Pinterest** hoy habla solo de los planners. Antes del primer pin del libro conviene sumarlo (la propuesta está en «Cuenta y tableros»). Eso lo cambiás vos desde la app.
 
 ---
 
@@ -268,11 +293,10 @@ Si una imagen no pasa la revisión, ese jueves va una infografía de reserva.
 
 1. **Links:** los ASIN de la edición en español (tapa blanda y Kindle), o directamente los links con etiqueta de Attribution: uno de Amazon.es y uno de Amazon.com para Pinterest, y dos de Amazon.com para TikTok (biografía e impulsos).
 2. **Tu OK para crear los dos tableros en español** y publicar los tres primeros pines el jueves 10.
-3. **Tu OK para la tarea programada** de los jueves.
+3. **Pausar la campaña de los planners** en la otra sesión. Con los links, creo acá la tarea de los jueves.
 4. **TikTok:** pasar la cuenta a empresa, decirme cómo se llama y elegir la foto de perfil.
-5. **Tu opinión del video «Los cinco segundos».** Si el tono y el ritmo te convencen, hago los siguientes con el mismo criterio.
-6. **Mirar en Promote, sin pagar, qué países te deja elegir** con «Crear la tuya». De eso depende cómo pagamos desde enero.
-7. **El ISBN de la edición inglesa**, cuando KDP te deje subirla. Con eso regenero el interior, y los pines en inglés quedan listos para salir.
+5. **Tu opinión del video didáctico** «¿Por qué sientes celos aunque tu pareja no haya hecho nada?». Si te convence, hago los siguientes con el mismo criterio. Y si te animás a grabar tu voz leyendo el texto, lo sumo con subtítulos sincronizados.
+6. **El ISBN de la edición inglesa**, cuando KDP te deje subirla. Con eso regenero el interior, y los pines en inglés quedan listos para salir.
 
 ## Fuentes
 
