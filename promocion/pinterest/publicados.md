@@ -43,22 +43,24 @@ Los pines con ilustración hecha con IA (las escenas) se publican con la declara
 
 Arranca el primer martes después de que Daniel confirme que la ficha se ve en Amazon.com: Amazon responde con un captcha a las comprobaciones automáticas, así que no se puede verificar desde acá. Ese martes, si todavía no lo confirmó, se le pregunta. Cada pin lleva el link de `fichas_en.md`: el Kindle (`B0HV1D5P6Z`), que está en Kindle Unlimited. La ficha que tiene que verse es esa: <https://www.amazon.com/dp/B0HV1D5P6Z>. Se publican el mismo martes que los tres en español.
 
-| Semana | Pin (id en `piezas.mjs`) | Tablero | Estado | Id del pin |
+**Confirmado el 7 de diciembre:** Daniel mostró la ficha en Amazon.com, con Kindle (en Kindle Unlimited) y tapa blanda. Arranca el martes 8.
+
+| Martes | Pin (id en `piezas.mjs`) | Tablero | Estado | Id del pin |
 |---|---|---|---|---|
-| 1 | `celos-envidia` · infografía | Jealousy in Relationships | pendiente | |
-| 1 | `cinco-segundos` · frase | Quotes on Love and Jealousy | pendiente | |
-| 1 | `telefono-boca-abajo` · escena (IA) | Jealousy in Relationships | pendiente | |
-| 2 | `celos-retrospectivos` · infografía | Jealousy in Relationships | pendiente | |
-| 2 | `pasado-asiento` · frase | Quotes on Love and Jealousy | pendiente | |
-| 2 | `rival-en-el-pasado` · escena (IA) | Jealousy in Relationships | pendiente | |
-| 3 | `sufrir-cuatro-veces` · infografía | Jealousy in Relationships | pendiente | |
-| 3 | `panuelo` · frase | Quotes on Love and Jealousy | pendiente | |
-| 3 | `nunca-somos-dos` · escena (IA) | Jealousy in Relationships | pendiente | |
-| 4 | `sospecha-o-paranoia` · infografía | Jealousy in Relationships | pendiente | |
-| 4 | `bucle-del-telefono` · infografía | Jealousy in Relationships | pendiente | |
-| 4 | `lo-que-refleja-el-rival` · escena (IA) | Jealousy in Relationships | pendiente | |
-| 5 | `senales-de-control` · infografía | Jealousy in Relationships | pendiente | |
-| 5 | `apego-seguro` · infografía | Jealousy in Relationships | pendiente | |
-| 5 | `el-libro` · producto | Jealousy in Relationships | pendiente | |
+| 8 dic 2026 | `celos-envidia` · infografía | Jealousy in Relationships | pendiente | |
+| 8 dic 2026 | `cinco-segundos` · frase | Quotes on Love and Jealousy | pendiente | |
+| 8 dic 2026 | `telefono-boca-abajo` · escena (IA) | Jealousy in Relationships | pendiente | |
+| 15 dic 2026 | `celos-retrospectivos` · infografía | Jealousy in Relationships | pendiente | |
+| 15 dic 2026 | `pasado-asiento` · frase | Quotes on Love and Jealousy | pendiente | |
+| 15 dic 2026 | `rival-en-el-pasado` · escena (IA) | Jealousy in Relationships | pendiente | |
+| 22 dic 2026 | `sufrir-cuatro-veces` · infografía | Jealousy in Relationships | pendiente | |
+| 22 dic 2026 | `panuelo` · frase | Quotes on Love and Jealousy | pendiente | |
+| 22 dic 2026 | `nunca-somos-dos` · escena (IA) | Jealousy in Relationships | pendiente | |
+| 29 dic 2026 | `sospecha-o-paranoia` · infografía | Jealousy in Relationships | pendiente | |
+| 29 dic 2026 | `bucle-del-telefono` · infografía | Jealousy in Relationships | pendiente | |
+| 29 dic 2026 | `lo-que-refleja-el-rival` · escena (IA) | Jealousy in Relationships | pendiente | |
+| 5 ene 2027 | `senales-de-control` · infografía | Jealousy in Relationships | pendiente | |
+| 5 ene 2027 | `apego-seguro` · infografía | Jealousy in Relationships | pendiente | |
+| 5 ene 2027 | `el-libro` · producto | Jealousy in Relationships | pendiente | |
 
 **Desde el 12 de enero:** el lote siguiente en español (escenas nuevas de ChatGPT e infografías nuevas) se propone antes de publicarlo.

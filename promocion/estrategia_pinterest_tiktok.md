@@ -111,10 +111,10 @@ Una vez por mes, en la sesión del martes: impresiones, guardados y clics salien
   - **Los videos no cambian.** El cierre muestra el libro y su autor, como cualquier cuenta que presenta libros. Los textos dicen «el libro… del psicólogo Daniel Tommasi lo explica» en vez de «un psicólogo lo explica».
 - **Por qué no los dos idiomas en una cuenta:** TikTok prueba cada video nuevo primero con los seguidores y con gente cercana a la cuenta, por región e idioma. Desde Argentina, un video en inglés se prueba con hispanohablantes y se apaga rápido, como pasó con la prueba de los 2 dólares. Además, quien sigue la cuenta por un idioma se encuentra con videos en el otro. Una cuenta, un idioma.
 - **Presentar, no reseñar.** Cuando el libro es propio (o de Emily J. Winters), el video lo presenta («del libro…») y lleva «Tu marca» en la divulgación de contenido. Lo que no conviene es hacerlo pasar por la reseña de un lector independiente: TikTok pide declarar la promoción de lo propio. Si se quiere el aire de cuenta de reseñas, se pueden sumar libros de otros autores que de verdad se recomienden. Eso le da variedad y credibilidad.
-- **Por ahora, cuenta personal.** Pasarla a empresa da, sobre todo, el link en el perfil sin los 1.000 seguidores. Pero con pocos seguidores TikTok pide registrar el negocio: nombre legal, dirección y verificación por llamada o SMS ([Stan](https://stan.store/blog/tiktok-link-bio-requirements-2026-guide/), [Linktree](https://linktr.ee/blog/how-to-add-a-linktree-to-your-tiktok-bio), [Bitly](https://bitly.com/blog/tiktok-link-in-bio/)).
+- **Por ahora, cuenta personal** (decidido el 7 de diciembre). Pasarla a empresa da, sobre todo, el link en el perfil sin los 1.000 seguidores. Pero con pocos seguidores TikTok pide registrar el negocio: nombre legal, dirección y verificación por llamada o SMS ([Stan](https://stan.store/blog/tiktok-link-bio-requirements-2026-guide/), [Linktree](https://linktr.ee/blog/how-to-add-a-linktree-to-your-tiktok-bio), [Bitly](https://bitly.com/blog/tiktok-link-in-bio/)).
   - **La dirección no decide quién ve los videos.** La cuenta ya es argentina porque la usás desde Argentina (lo mostró la prueba de los 2 dólares). Dar tu dirección real no la hace «más argentina». Inventar una de Estados Unidos va contra las reglas, pone en riesgo la cuenta y no ayudaría.
   - **No nos falta nada sin ella.** Nuestra música es original, Promote funciona en cuentas personales y la audiencia «Personalizado» llega a España, México y Estados Unidos igual.
-  - **Mientras tanto, el texto dice «Búscalo en Amazon con ese título»** y un comentario fijado da el título completo. Si en enero, para los impulsos de «Visitas al sitio web», hace falta el link, la registrás con tus datos reales de consultorio (por ejemplo, tu monotributo). A los 1.000 seguidores, el link llega solo.
+  - **Mientras tanto, el texto dice «Búscalo en Amazon con ese título»** y un comentario fijado da el título completo. La búsqueda funciona: el 7 de diciembre, en Amazon.com, «psychology of jealous people» mostraba la edición inglesa en tercer lugar. Arriba aparece otro libro, de otro autor, con un título casi igual (*The Psychology of Jealous People*). Por eso los textos en inglés dicen siempre «Inside the Psychology of Jealous People» y nombran a Daniel Tommasi. Si en enero, para los impulsos de «Visitas al sitio web», hace falta el link, la registrás con tus datos reales de consultorio (por ejemplo, tu monotributo). A los 1.000 seguidores, el link llega solo.
 - **Música:** solo se pueden promocionar videos con sonido original o con música de la Commercial Music Library ([TikTok](https://ads.tiktok.com/help/article/about-promote-on-tiktok?lang=en), [biblioteca](https://ads.tiktok.com/resources/help/article/commercial-music-library)). Por eso cada video sale en dos versiones:
   - **`<video>.mp4`, con música propia:** un fondo suave de piano y acordes compuesto por código para el video, más los efectos (vibración, tic, golpe). Es sonido original: se publica tal cual y se puede promocionar.
   - **`<video>_sin_musica.mp4`, solo con los efectos:** para poner en la app una pista de la biblioteca comercial. Al subirlo, tocá «Agregar sonido», elegí la pista y en «Volumen» dejá el sonido original cerca del 50 % y la música un poco más baja, para que se sigan oyendo el tic y la vibración.
@@ -339,12 +339,15 @@ Si una imagen no pasa la revisión, ese martes va una infografía de reserva.
 - La tarea de los martes está creada. El 8 de diciembre publica los tres primeros pines.
 - La campaña de los planners quedó en pausa.
 - El interior inglés ya lleva el ISBN de tapa blanda.
+- «Psicología en libros» tiene biografía y foto, y la biografía de Pinterest suma el libro.
+- La edición inglesa se ve en Amazon.com, Kindle y tapa blanda (7 de diciembre), y el primer video en inglés está subido. Los pines en inglés arrancan el martes 8, junto con los tres en español.
+- La cuenta de TikTok sigue personal por ahora (decisión del 7 de diciembre).
 
 **Falta:**
 
-1. **TikTok:** cambiar el usuario de «Psicología en libros» a @psicologiaenlibros (si está libre), poner la biografía y la foto, y subir los tres videos: lunes, miércoles y viernes.
-2. **La biografía de Pinterest:** sumar el libro antes del martes.
-3. **La edición inglesa en Amazon.com:** cuando la tapa blanda figure «Activo», subir el interior con el ISBN («Editar contenido»). Avisarme cuando la ficha del Kindle se vea en Amazon.com (<https://www.amazon.com/dp/B0HV1D5P6Z>): el martes siguiente entran los pines en inglés.
+1. **TikTok en español:** los tres videos, lunes 7, miércoles 9 y viernes 11, a las 20 h.
+2. **TikTok en inglés:** el segundo video el jueves 10 a las 21 h y, el domingo 13, la promoción de 5 dólares del que mejor retenga.
+3. **El interior español corregido**, el jueves 10.
 4. **Opcional:** tu voz leyendo los videos, para sumar subtítulos sincronizados.
 
 ## Fuentes
