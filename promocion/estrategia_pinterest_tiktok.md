@@ -115,9 +115,10 @@ Una vez por mes, en la sesión del martes: impresiones, guardados y clics salien
 - **Presentar, no reseñar.** Cuando el libro es propio (o de Emily J. Winters), el video lo presenta («del libro…») y lleva «Tu marca» en la divulgación de contenido. Lo que no conviene es hacerlo pasar por la reseña de un lector independiente: TikTok pide declarar la promoción de lo propio. Si se quiere el aire de cuenta de reseñas, se pueden sumar libros de otros autores que de verdad se recomienden. Eso le da variedad y credibilidad.
 - **Por ahora, cuenta personal** (decidido el 7 de diciembre). Pasarla a empresa da, sobre todo, el link en el perfil sin los 1.000 seguidores. Pero con pocos seguidores TikTok pide registrar el negocio: nombre legal, dirección y verificación por llamada o SMS ([Stan](https://stan.store/blog/tiktok-link-bio-requirements-2026-guide/), [Linktree](https://linktr.ee/blog/how-to-add-a-linktree-to-your-tiktok-bio), [Bitly](https://bitly.com/blog/tiktok-link-in-bio/)).
   - **La dirección no decide quién ve los videos.** La cuenta ya es argentina porque la usás desde Argentina (lo mostró la prueba de los 2 dólares). Dar tu dirección real no la hace «más argentina». Inventar una de Estados Unidos va contra las reglas, pone en riesgo la cuenta y no ayudaría.
-  - **No nos falta nada sin ella.** Nuestra música es original, Promote funciona en cuentas personales y la audiencia «Personalizado» llega a España, México y Estados Unidos igual.
+  - **No nos falta nada sin ella.** Nuestro sonido es original, Promote funciona en cuentas personales y la audiencia «Personalizado» llega a España, México y Estados Unidos igual.
   - **Mientras tanto, el texto dice «Búscalo en Amazon con ese título»** y un comentario fijado da el título completo. La búsqueda funciona: el 7 de diciembre, en Amazon.com, «psychology of jealous people» mostraba la edición inglesa en tercer lugar. Arriba aparece otro libro, de otro autor, con un título casi igual (*The Psychology of Jealous People*). Por eso los textos en inglés dicen siempre «Inside the Psychology of Jealous People» y nombran a Daniel Tommasi. Si en enero, para los impulsos de «Visitas al sitio web», hace falta el link, la registrás con tus datos reales de consultorio (por ejemplo, tu monotributo). A los 1.000 seguidores, el link llega solo.
-- **Música:** solo se pueden promocionar videos con sonido original o con música de la Commercial Music Library ([TikTok](https://ads.tiktok.com/help/article/about-promote-on-tiktok?lang=en), [biblioteca](https://ads.tiktok.com/resources/help/article/commercial-music-library)). Por eso cada video sale en dos versiones:
+- **Sin música (decidido el 8 de diciembre).** Daniel prefiere cómo salen los videos solo con los efectos (vibración, tic, golpe), así que desde ahora cada video sale en una sola versión, `<video>.mp4`, y se sube sin agregarle música. Es sonido original, así que se puede promocionar. La plantilla ya no suma el fondo de piano: `music: true` en un guion lo vuelve a poner si algún día hace falta. Los videos ya publicados quedan como están.
+- **Música, para el registro:** solo se pueden promocionar videos con sonido original o con música de la Commercial Music Library ([TikTok](https://ads.tiktok.com/help/article/about-promote-on-tiktok?lang=en), [biblioteca](https://ads.tiktok.com/resources/help/article/commercial-music-library)). Hasta el 8 de diciembre cada video salía en dos versiones:
   - **`<video>.mp4`, con música propia:** un fondo suave de piano y acordes compuesto por código para el video, más los efectos (vibración, tic, golpe). Es sonido original: se publica tal cual y se puede promocionar.
   - **`<video>_sin_musica.mp4`, solo con los efectos:** para poner en la app una pista de la biblioteca comercial. Al subirlo, tocá «Agregar sonido», elegí la pista y en «Volumen» dejá el sonido original cerca del 50 % y la música un poco más baja, para que se sigan oyendo el tic y la vibración.
   - **La música de Canva** sirve para publicar, pero si TikTok reconoce la pista puede silenciarla o no dejar promocionar el video. Para lo que se vaya a promocionar, mejor nuestra música o la biblioteca comercial.
@@ -180,7 +181,7 @@ Hay que leerlo con cautela: cuenta solo publicaciones que ya despegaron (11 vece
 
 **Probar ganchos.** El cuerpo del video se mantiene y cambian los primeros 4 segundos. Probamos de a uno, con semanas de distancia y no el mismo día, porque TikTok castiga el contenido repetido.
 
-**Cómo se hacen.** Cada video es un guion corto en su propio archivo, y la plantilla `promocion/video/didactico.mjs` calcula los tiempos según la cantidad de texto, arma las capas, los sonidos y la música. Hay pasos de texto, de esquema animado y de cuenta regresiva. Un Chrome sin pantalla captura los 30 cuadros de cada segundo y FFmpeg arma el MP4 con el sonido. Es el mismo método de [HyperFrames](https://github.com/heygen-com/hyperframes), el proyecto de código abierto de HeyGen (96 mil estrellas en GitHub), resuelto sin descargar nada. Las otras referencias que miré:
+**Cómo se hacen.** Cada video es un guion corto en su propio archivo, y la plantilla `promocion/video/didactico.mjs` calcula los tiempos según la cantidad de texto, arma las capas y los efectos de sonido. Hay pasos de texto, de esquema animado y de cuenta regresiva. Un Chrome sin pantalla captura los 30 cuadros de cada segundo y FFmpeg arma el MP4 con el sonido. Es el mismo método de [HyperFrames](https://github.com/heygen-com/hyperframes), el proyecto de código abierto de HeyGen (96 mil estrellas en GitHub), resuelto sin descargar nada. Las otras referencias que miré:
 
 | Proyecto | Qué es | Para qué nos sirve |
 |---|---|---|
@@ -203,7 +204,7 @@ Hay que leerlo con cautela: cuenta solo publicaciones que ya despegaron (11 vece
 
 ### Cómo se sube cada video
 
-1. **El video con música** (`<video>.mp4`). No le agregues sonido.
+1. **El video** (`<video>.mp4`), que trae solo los efectos de sonido. No le agregues música.
 2. **Portada:** «Editar portada» y elegí el primer cuadro, el de la pregunta. Si te deja subir una imagen, usá `<video>_portada.jpg`.
 3. **Texto:** pegá el de `<video>_texto.md`, con sus etiquetas.
 4. **Más opciones:**
@@ -308,7 +309,7 @@ El lunes 14 me mandás capturas de las estadísticas de los tres (visualizacione
 **Vos, una vez por semana:**
 
 1. Cuando haga falta, generás una o dos escenas en ChatGPT con los prompts de abajo y me las pasás.
-2. Subís las tres publicaciones de TikTok desde el teléfono. Los videos ya traen sonido; si querés, sumás música de la biblioteca a volumen bajo. Son unos dos minutos cada una.
+2. Subís las tres publicaciones de TikTok desde el teléfono. Los videos ya traen sus efectos de sonido y van sin música. Son unos dos minutos cada una.
 3. Desde enero, lanzás el impulso que te indique, siempre con audiencia personalizada.
 
 **Cómo queda con lo de los planners:** vos pausás la campaña de los planners (la sesión «Campaña pinterest…»), que ya tiene muchas publicaciones, y la rutina de Pinterest pasa a vivir acá, en una tarea programada «Pinterest y TikTok del libro», los martes a las 9:37 de Buenos Aires (la pasamos de jueves a martes para aprovechar la renovación semanal de uso). Ya comprobé que esta sesión llega a tu cuenta de Pinterest: es la misma de los planners, cuenta de empresa, con 8 tableros y 130 pines. Los pines de los planners ya publicados siguen trabajando solos. Si algún día querés retomarlos, se suman a esta misma tarea. **La tarea ya está creada** y corre por primera vez el martes 8 de diciembre. Sigue el calendario y el registro de `promocion/pinterest/publicados.md`.

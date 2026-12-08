@@ -2,7 +2,7 @@
 
 **Dónde y cuándo:** en la cuenta de libros en español, miércoles 9 de diciembre, 20 h (Argentina). Es el primero sobre otro libro.
 
-**Video:** `barthes-cuatro-veces.mp4` (39 s, con música propia) o `barthes-cuatro-veces_sin_musica.mp4`. Portada: `barthes-cuatro-veces_portada.jpg`. Si llegan las imágenes nuevas, lo rehago con ellas y te lo mando de nuevo.
+**Video:** `barthes-cuatro-veces.mp4` (39 s, sin música: solo los efectos de sonido). No le agregues música. Portada: `barthes-cuatro-veces_portada.jpg`.
 
 **Texto de la publicación**
 

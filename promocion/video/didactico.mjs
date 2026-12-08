@@ -19,6 +19,9 @@
 // importante de la imagen está muy arriba (una cámara en el techo), `drop` la baja tantos píxeles,
 // con el borde de arriba fundido en el fondo oscuro.
 //
+// Sonido: solo los efectos (vibración, tic, golpe), sin música desde el 8 de diciembre de 2026.
+// `music: true` vuelve a sumar el fondo de piano.
+//
 // Final: sin `endCard`, la tapa del libro de Daniel. Con `endCard` ({ title, author, year, note }),
 // una tarjeta tipográfica para recomendar un libro de otro autor, sin tapa ni disponibilidad.
 //
@@ -135,9 +138,11 @@ export function didactico(spec) {
   sounds.push({ type: "whoosh", at: r2(bk.a - 0.15), gain: 0.22 });
   if (spec.intro === "buzz") sounds.push({ type: "buzz", at: r2(loop + 0.15), gain: 0.18, dur: 0.22 });
 
-  // The beat lands on the countdown ticks when there is one; the arpeggio steps back meanwhile.
+  // No music by default (Daniel, 8 Dec 2026: the videos work better with the effects alone), so the
+  // render gives a single <id>.mp4. `music: true` brings the bed back: the beat lands on the
+  // countdown ticks when there is one, and the arpeggio steps back meanwhile.
   const beat0 = cd ? r2(((cd.tick0 % 1) + 1) % 1) : 0.2;
-  const music = { beat0, thin: cd ? [[r2(cd.tick0 - 0.2), r2(cd.tick0 + 5.1)]] : [], gain: spec.musicGain || 0.2 };
+  const music = spec.music ? { beat0, thin: cd ? [[r2(cd.tick0 - 0.2), r2(cd.tick0 + 5.1)]] : [], gain: spec.musicGain || 0.2 } : null;
 
   // Key frames for the review sheet.
   const keys = [0, 3.0, r2(sit.b - 0.4)];

@@ -2,7 +2,7 @@
 
 **Dónde y cuándo:** en la cuenta de libros en español, miércoles 16 de diciembre, 20 h (Argentina).
 
-**Video:** `dar-celos.mp4` (39 s, con música propia) o `dar-celos_sin_musica.mp4` (solo efectos, para sumar música de la biblioteca de TikTok). Portada: `dar-celos_portada.jpg`.
+**Video:** `dar-celos.mp4` (39 s, sin música: solo los efectos de sonido). No le agregues música. Portada: `dar-celos_portada.jpg`.
 
 **Texto de la publicación**
 

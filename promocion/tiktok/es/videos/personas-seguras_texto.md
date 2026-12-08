@@ -2,7 +2,7 @@
 
 **Dónde y cuándo:** en la cuenta de libros en español, viernes 18 de diciembre, 20 h (Argentina).
 
-**Video:** `personas-seguras.mp4` (41 s, con música propia) o `personas-seguras_sin_musica.mp4` (solo efectos, para sumar música de la biblioteca de TikTok). Portada: `personas-seguras_portada.jpg`.
+**Video:** `personas-seguras.mp4` (41 s, sin música: solo los efectos de sonido). No le agregues música. Portada: `personas-seguras_portada.jpg`.
 
 **Texto de la publicación**
 

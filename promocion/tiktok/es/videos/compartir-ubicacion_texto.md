@@ -2,7 +2,7 @@
 
 **Dónde y cuándo:** en la cuenta de libros en español, lunes 14 de diciembre, 20 h (Argentina).
 
-**Video:** `compartir-ubicacion.mp4` (40 s, con música propia) o `compartir-ubicacion_sin_musica.mp4` (solo efectos, para sumar música de la biblioteca de TikTok). Portada: `compartir-ubicacion_portada.jpg`.
+**Video:** `compartir-ubicacion.mp4` (40 s, sin música: solo los efectos de sonido). No le agregues música. Portada: `compartir-ubicacion_portada.jpg`.
 
 **Texto de la publicación**
 
