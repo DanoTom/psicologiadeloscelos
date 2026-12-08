@@ -15,7 +15,9 @@
 //
 // Imágenes: `ill` es la del gancho y la situación (cualquier proporción, mientras no sea más angosta
 // que 9:16). Cada paso puede llevar la suya (`ill`, con `focus: [x, y]` opcional): se ve entera en
-// la mitad de abajo, con un acercamiento lento, y el texto queda arriba sobre un velo oscuro.
+// la mitad de abajo, con un acercamiento lento, y el texto queda arriba sobre un velo oscuro. Si lo
+// importante de la imagen está muy arriba (una cámara en el techo), `drop` la baja tantos píxeles,
+// con el borde de arriba fundido en el fondo oscuro.
 //
 // Final: sin `endCard`, la tapa del libro de Daniel. Con `endCard` ({ title, author, year, note }),
 // una tarjeta tipográfica para recomendar un libro de otro autor, sin tapa ni disponibilidad.
@@ -65,7 +67,7 @@ export function didactico(spec) {
   let t = sit.b;
   const steps = spec.steps.map((st, i) => {
     const s = { kind: st.kind || "text", a: r2(t), n: i + 1 };
-    if (st.ill) { s.ar = aspect(st.ill); s.focus = st.focus || [0.5, 0.6]; }
+    if (st.ill) { s.ar = aspect(st.ill); s.focus = st.focus || [0.5, 0.6]; s.drop = st.drop || 0; }
     if (s.kind === "countdown") {
       s.head = r2(s.a + 0.2);
       s.headEnd = s.head + nwords(st.head) * 0.09 + 0.3;
@@ -151,7 +153,7 @@ export function didactico(spec) {
 
   // A step's own image: whole frame, veiled at the top where the text sits, clear at the bottom.
   const stepBg = (st, i) => st.ill ? `
-    <div id="sb${i}" class="abs" style="left:0;top:0;background:url(${A(st.ill)}) center / 100% 100%"></div>
+    <div id="sb${i}" class="abs" style="left:0;top:0;background:url(${A(st.ill)}) center / 100% 100%${st.drop ? ";-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 260px);mask-image:linear-gradient(180deg,transparent 0,#000 260px)" : ""}"></div>
     <div class="layer" style="background:linear-gradient(180deg, rgba(22,33,44,.94) 0%, rgba(22,33,44,.9) 46%, rgba(22,33,44,.4) 66%, rgba(22,33,44,.1) 100%)"></div>` : "";
 
   const stepHtml = (st, s, i) => {
@@ -314,7 +316,7 @@ window.scene = function (t) {
       const zs = 1 + 0.08 * seg(t, s.a, s.b + 0.3, "linear");
       const Ss = 1920 * zs * Math.max(1, 0.5625 / s.ar), Ws = Ss * s.ar;
       const Ls = Math.min(0, Math.max(1080 - Ws, 540 - s.focus[0] * Ws)), Ts = Math.min(0, Math.max(1920 - Ss, 960 - s.focus[1] * Ss));
-      style($("#sb" + i), { width: Ws + "px", height: Ss + "px", transform: "translate(" + Ls + "px," + Ts + "px)" });
+      style($("#sb" + i), { width: Ws + "px", height: Ss + "px", transform: "translate(" + Ls + "px," + (Ts + s.drop) + "px)" });
     }
     const mk = el.querySelector(".mk");
     const p = seg(t, s.a + 0.1, s.a + 0.45, "outBack");

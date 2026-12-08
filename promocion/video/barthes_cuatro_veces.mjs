@@ -18,7 +18,7 @@ export const { id, lang, duration, keys, sounds, music, body } = didactico({
   kicker: "Psicología en libros",
   ill: own ? img(1) : "aplus/src/ilustraciones/2_lo_que_el_rival_refleja.jpg",
   // Own image: close on the phone screen, then open. Backup: the reflection in the window, then the room.
-  cam: own ? { close: [1.6, 0.5, 0.7], open: [1.0, 0.5, 0.55] } : { close: [1.3, 0.7, 0.48], open: [1.0, 0.56, 0.5] },
+  cam: own ? { close: [1.5, 0.55, 0.52], open: [1.0, 0.5, 0.55] } : { close: [1.3, 0.7, 0.48], open: [1.0, 0.56, 0.5] },
   hook: "¿Por qué los celos<br>duelen tanto?",
   situation: [
     "Un libro de 1977<br>lo explicó en una página.",
@@ -29,7 +29,8 @@ export const { id, lang, duration, keys, sounds, music, body } = didactico({
       label: "Excluido",
       main: "Sufre porque<br><em>queda afuera.</em>",
       sub: "Estar celoso es, primero, sentirse excluido.",
-      ...(own && { ill: img(2) }),
+      // The lit gap of the door is on the right, and the people at the table sit high: lower the image.
+      ...(own && { ill: img(2), focus: [0.9, 0], drop: 420 }),
     },
     {
       label: "El reproche",
