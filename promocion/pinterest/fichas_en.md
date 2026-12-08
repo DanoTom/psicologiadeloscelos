@@ -2,7 +2,7 @@
 
 Generado por `node promocion/build_promo.mjs pins en` desde `promocion/piezas.mjs`. No editar a mano.
 
-**Todavía no se publican:** esperan a que la edición inglesa tenga su ficha en Amazon.com.
+**Se publican desde el 8 de diciembre de 2026**, el mismo martes que los tres en español (calendario y registro en `publicados.md`).
 
 ## Tableros
 

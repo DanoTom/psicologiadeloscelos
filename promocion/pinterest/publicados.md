@@ -4,6 +4,8 @@ Lo usa la tarea programada de los martes (9:37, Buenos Aires). Cada martes publi
 
 Los pines con ilustración hecha con IA (las escenas) se publican con la declaración `AI_MODIFIED`.
 
+La imagen se manda como `image_url` con el link crudo de GitHub al commit (el repo es público): Pinterest la descarga y guarda su copia. Es la misma imagen que en base64, sin pasar cientos de KB por la llamada.
+
 **Tableros**
 
 - Celos en la pareja: `1127940737865748351`
@@ -23,9 +25,9 @@ Los pines con ilustración hecha con IA (las escenas) se publican con la declara
 
 | Martes | Pin (id en `piezas.mjs`) | Tablero | Estado | Id del pin |
 |---|---|---|---|---|
-| 8 dic 2026 | `celos-envidia` · infografía | Celos en la pareja | pendiente | |
-| 8 dic 2026 | `cinco-segundos` · frase | Frases sobre el amor y los celos | pendiente | |
-| 8 dic 2026 | `telefono-boca-abajo` · escena (IA) | Celos en la pareja | pendiente | |
+| 8 dic 2026 | `celos-envidia` · infografía | Celos en la pareja | publicado | [1127940669227336063](https://www.pinterest.com/pin/1127940669227336063/) |
+| 8 dic 2026 | `cinco-segundos` · frase | Frases sobre el amor y los celos | publicado | [1127940669227336197](https://www.pinterest.com/pin/1127940669227336197/) |
+| 8 dic 2026 | `telefono-boca-abajo` · escena (IA) | Celos en la pareja | publicado | [1127940669227336196](https://www.pinterest.com/pin/1127940669227336196/) |
 | 15 dic 2026 | `celos-retrospectivos` · infografía | Celos en la pareja | pendiente | |
 | 15 dic 2026 | `pasado-asiento` · frase | Frases sobre el amor y los celos | pendiente | |
 | 15 dic 2026 | `rival-en-el-pasado` · escena (IA) | Celos en la pareja | pendiente | |
@@ -47,9 +49,9 @@ Arranca el primer martes después de que Daniel confirme que la ficha se ve en A
 
 | Martes | Pin (id en `piezas.mjs`) | Tablero | Estado | Id del pin |
 |---|---|---|---|---|
-| 8 dic 2026 | `celos-envidia` · infografía | Jealousy in Relationships | pendiente | |
-| 8 dic 2026 | `cinco-segundos` · frase | Quotes on Love and Jealousy | pendiente | |
-| 8 dic 2026 | `telefono-boca-abajo` · escena (IA) | Jealousy in Relationships | pendiente | |
+| 8 dic 2026 | `celos-envidia` · infografía | Jealousy in Relationships | publicado | [1127940669227336198](https://www.pinterest.com/pin/1127940669227336198/) |
+| 8 dic 2026 | `cinco-segundos` · frase | Quotes on Love and Jealousy | publicado | [1127940669227336195](https://www.pinterest.com/pin/1127940669227336195/) |
+| 8 dic 2026 | `telefono-boca-abajo` · escena (IA) | Jealousy in Relationships | publicado | [1127940669227336200](https://www.pinterest.com/pin/1127940669227336200/) |
 | 15 dic 2026 | `celos-retrospectivos` · infografía | Jealousy in Relationships | pendiente | |
 | 15 dic 2026 | `pasado-asiento` · frase | Quotes on Love and Jealousy | pendiente | |
 | 15 dic 2026 | `rival-en-el-pasado` · escena (IA) | Jealousy in Relationships | pendiente | |

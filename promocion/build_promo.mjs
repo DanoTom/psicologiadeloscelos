@@ -354,7 +354,7 @@ function pinSheet(lang, pins) {
   const L = [];
   L.push(lang === "es"
     ? `# Pines de Pinterest · edición en español\n\nGenerado por \`node promocion/build_promo.mjs pins es\` desde \`promocion/piezas.mjs\`. No editar a mano: los cambios van en \`piezas.mjs\`.\n`
-    : `# Pines de Pinterest · English edition\n\nGenerado por \`node promocion/build_promo.mjs pins en\` desde \`promocion/piezas.mjs\`. No editar a mano.\n\n**Todavía no se publican:** esperan a que la edición inglesa tenga su ficha en Amazon.com.\n`);
+    : `# Pines de Pinterest · English edition\n\nGenerado por \`node promocion/build_promo.mjs pins en\` desde \`promocion/piezas.mjs\`. No editar a mano.\n\n**Se publican desde el 8 de diciembre de 2026**, el mismo martes que los tres en español (calendario y registro en \`publicados.md\`).\n`);
   L.push(`## Tableros\n`);
   for (const [key, b] of Object.entries(BOARDS).filter(([, b]) => b.lang === lang)) {
     L.push(`- **${b.name}** (\`${key}\`): ${b.desc}`);
