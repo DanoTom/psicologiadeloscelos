@@ -13,11 +13,33 @@
 //
 // Idioma: con lang "en" cambian los textos fijos (rótulos del esquema, final) y la tapa del libro.
 //
+// Imágenes: `ill` es la del gancho y la situación (cualquier proporción, mientras no sea más angosta
+// que 9:16). Cada paso puede llevar la suya (`ill`, con `focus: [x, y]` opcional): se ve entera en
+// la mitad de abajo, con un acercamiento lento, y el texto queda arriba sobre un velo oscuro.
+//
+// Final: sin `endCard`, la tapa del libro de Daniel. Con `endCard` ({ title, author, year, note }),
+// una tarjeta tipográfica para recomendar un libro de otro autor, sin tapa ni disponibilidad.
+//
 // Uso, en un archivo de composición:
 //   import { didactico } from "./didactico.mjs";
 //   export const { id, lang, duration, keys, sounds, music, body } = didactico({ ... });
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { BOOK } from "../piezas.mjs";
-import { A, C, book } from "../estilo.mjs";
+import { A, C, ROOT, book } from "../estilo.mjs";
+
+// Width / height of a PNG or JPEG, read from its header.
+function aspect(rel) {
+  const b = readFileSync(join(ROOT, rel));
+  if (b[0] === 0x89 && b[1] === 0x50) return b.readUInt32BE(16) / b.readUInt32BE(20);
+  for (let i = 2; i < b.length - 9;) {
+    if (b[i] !== 0xff) { i++; continue; }
+    const m = b[i + 1];
+    if (m >= 0xc0 && m <= 0xcf && m !== 0xc4 && m !== 0xc8 && m !== 0xcc) return b.readUInt16BE(i + 7) / b.readUInt16BE(i + 5);
+    i += 2 + b.readUInt16BE(i + 2);
+  }
+  throw new Error("No se pudo leer el tamaño de " + rel);
+}
 
 // Wrap every word in <span class="w"> so it can be revealed on its own; tags are kept.
 const split = (html) => html.split(/(<[^>]+>)/).map((p) => (p.startsWith("<") ? p : p.replace(/[^\s]+/g, (w) => `<span class="w">${w}</span>`))).join("");
@@ -43,6 +65,7 @@ export function didactico(spec) {
   let t = sit.b;
   const steps = spec.steps.map((st, i) => {
     const s = { kind: st.kind || "text", a: r2(t), n: i + 1 };
+    if (st.ill) { s.ar = aspect(st.ill); s.focus = st.focus || [0.5, 0.6]; }
     if (s.kind === "countdown") {
       s.head = r2(s.a + 0.2);
       s.headEnd = s.head + nwords(st.head) * 0.09 + 0.3;
@@ -119,17 +142,22 @@ export function didactico(spec) {
   steps.forEach((s) => { if (s.kind === "countdown") keys.push(r2(s.tick0 + 1.7)); keys.push(r2(s.b - 0.4)); });
   keys.push(r2(cl.b - 0.4), r2(bk.b - 0.5), r2(duration - 0.03));
 
-  const TL = { hookEnd, sit, steps, cl, bk, loop, cam: spec.cam, buzz: spec.intro === "buzz", graph };
+  const TL = { hookEnd, sit, steps, cl, bk, loop, cam: spec.cam, ar: aspect(spec.ill), buzz: spec.intro === "buzz", graph, card: !!spec.endCard };
 
   // ---------- Page ----------
   const bkg = book(470, 24);
   const R = 165, CX = 510, CY = 790, CIRC = 2 * Math.PI * R;
   const marker = (n, label) => `<div class="mk"><span class="mk-n serif">${n}</span><span class="kicker mk-l">${label}</span></div>`;
 
+  // A step's own image: whole frame, veiled at the top where the text sits, clear at the bottom.
+  const stepBg = (st, i) => st.ill ? `
+    <div id="sb${i}" class="abs" style="left:0;top:0;background:url(${A(st.ill)}) center / 100% 100%"></div>
+    <div class="layer" style="background:linear-gradient(180deg, rgba(22,33,44,.94) 0%, rgba(22,33,44,.9) 46%, rgba(22,33,44,.4) 66%, rgba(22,33,44,.1) 100%)"></div>` : "";
+
   const stepHtml = (st, s, i) => {
     if (s.kind === "countdown") {
       return `
-  <div id="S${i}" class="layer dark-em step" style="opacity:0">
+  <div id="S${i}" class="layer dark-em step" style="opacity:0">${stepBg(st, i)}
     <div class="t" style="top:236px">${marker(s.n, st.label)}</div>
     <p id="head${i}" class="t serif" style="top:370px;text-align:center;font-size:74px;line-height:1.12;color:${C.boneText}">${split(st.head)}</p>
     <svg class="abs" style="left:${CX - R - 14}px;top:${CY - R - 14}px" width="${2 * R + 28}" height="${2 * R + 28}">
@@ -159,7 +187,7 @@ export function didactico(spec) {
         <p class="kicker g-l" style="position:absolute;right:0;top:${GRAPH.H + 46}px;font-size:20px;letter-spacing:.24em;color:${C.muted}">${st.graph?.x || (lang === "en" ? "Time" : "Tiempo")}</p>
       </div>` : "";
     return `
-  <div id="S${i}" class="layer dark-em step" style="opacity:0">
+  <div id="S${i}" class="layer dark-em step" style="opacity:0">${stepBg(st, i)}
     <div class="t" style="top:${top}px">
       ${marker(s.n, st.label)}
       <p id="m${i}" class="serif main" style="margin-top:56px">${split(st.main)}</p>
@@ -173,6 +201,31 @@ export function didactico(spec) {
   const closingHtml = cl.kind === "quote"
     ? spec.closing.lines.map((l) => `<p class="cl serif" style="font-style:italic;font-size:70px;line-height:1.2;color:${C.ink};opacity:0">${l}</p>`).join("")
     : spec.closing.lines.map((l, k) => `<p id="c${k}" class="serif" style="${k ? "margin-top:44px;" : ""}font-size:76px;line-height:1.14;color:${C.ink}">${split(l)}</p>`).join("");
+
+  const bookHtml = () => `
+    <div id="bk" class="abs persp" style="left:${520 - bkg.w / 2 + 16}px;top:220px;width:${bkg.w}px;height:${bkg.h}px">${bkg.html}</div>
+    <div class="t" style="top:${220 + bkg.h + 64}px;text-align:center">
+      <p id="e1" class="serif" style="font-style:italic;font-size:46px;line-height:1.25;color:${C.soft};opacity:0">${B.ledeBr}</p>
+      <p id="e2" class="kicker" style="margin-top:32px;font-size:23px;letter-spacing:.24em;color:${C.muted};opacity:0">Daniel Tommasi · ${B.role}</p>
+      <p id="e3" class="kicker" style="margin-top:14px;font-size:23px;letter-spacing:.24em;color:${C.muted};opacity:0">${spec.avail || (lang === "en" ? "Paperback · Kindle · Kindle Unlimited" : "Tapa blanda · Kindle · Kindle Unlimited")}</p>
+      <p id="e4" class="serif" style="margin-top:56px;font-size:44px;line-height:1.2;color:${C.emOnDark};opacity:0">${spec.follow || (lang === "en" ? "Follow for more psychology of jealousy" : "Sígueme para más psicología de los celos")}</p>
+    </div>`;
+
+  // A typographic card for another author's book: no cover, no availability line.
+  const endCardHtml = () => {
+    const c = spec.endCard;
+    return `
+    <div class="t" style="left:110px;right:110px;top:470px;text-align:center">
+      <p id="e1" class="kicker" style="font-size:24px;letter-spacing:.26em;color:${C.emOnDark};opacity:0">${c.kicker || (lang === "en" ? "The book" : "El libro")}</p>
+      <div id="bk" style="opacity:0">
+        <div class="abs" style="left:50%;top:44px;width:120px;height:2px;margin-left:-60px;background:${C.accent}"></div>
+        <p class="serif" style="padding-top:96px;font-style:italic;font-size:${c.size || 96}px;line-height:1.06;color:${C.boneText}">${c.title}</p>
+      </div>
+      <p id="e2" class="kicker" style="margin-top:56px;font-size:25px;letter-spacing:.24em;color:${C.muted};opacity:0">${c.author} · ${c.year}</p>
+      <p id="e3" class="serif" style="margin-top:44px;font-style:italic;font-size:46px;line-height:1.25;color:${C.soft};opacity:0">${c.note || ""}</p>
+      <p id="e4" class="serif" style="margin-top:96px;font-size:44px;line-height:1.2;color:${C.emOnDark};opacity:0">${spec.follow || (lang === "en" ? "Follow for more psychology in books" : "Sígueme para más psicología en libros")}</p>
+    </div>`;
+  };
 
   const body = () => `
 <style>
@@ -218,13 +271,7 @@ export function didactico(spec) {
   </div>
   <div id="E" class="layer dark" style="clip-path:inset(100% 0 0 0)">
     <div class="layer" style="background:radial-gradient(ellipse 620px 560px at 520px 660px, rgba(239,233,221,.11), rgba(0,0,0,0) 70%)"></div>
-    <div id="bk" class="abs persp" style="left:${520 - bkg.w / 2 + 16}px;top:220px;width:${bkg.w}px;height:${bkg.h}px">${bkg.html}</div>
-    <div class="t" style="top:${220 + bkg.h + 64}px;text-align:center">
-      <p id="e1" class="serif" style="font-style:italic;font-size:46px;line-height:1.25;color:${C.soft};opacity:0">${B.ledeBr}</p>
-      <p id="e2" class="kicker" style="margin-top:32px;font-size:23px;letter-spacing:.24em;color:${C.muted};opacity:0">Daniel Tommasi · ${B.role}</p>
-      <p id="e3" class="kicker" style="margin-top:14px;font-size:23px;letter-spacing:.24em;color:${C.muted};opacity:0">${spec.avail || (lang === "en" ? "Paperback · Kindle · Kindle Unlimited" : "Tapa blanda · Kindle · Kindle Unlimited")}</p>
-      <p id="e4" class="serif" style="margin-top:56px;font-size:44px;line-height:1.2;color:${C.emOnDark};opacity:0">${spec.follow || (lang === "en" ? "Follow for more psychology of jealousy" : "Sígueme para más psicología de los celos")}</p>
-    </div>
+    ${spec.endCard ? endCardHtml() : bookHtml()}
   </div>
 </div>
 <script>
@@ -244,11 +291,11 @@ window.scene = function (t) {
   const fy = key(ct, [[0, yc], [1.2, yc - 0.005], [4.3, yo, "inOut"]]);
   let shake = 0;
   if (TL.buzz) for (const b of [0.1, 0.55]) if (ct >= b && ct < b + 0.3) shake = 6 * Math.sin(2 * Math.PI * 34 * (ct - b)) * (1 - (ct - b) / 0.3);
-  const S = 1920 * z;
-  let L = 540 - fx * S, Tp = 960 - fy * S;
-  L = Math.min(0, Math.max(1080 - S, L)); Tp = Math.min(0, Math.max(1920 - S, Tp));
+  const S = 1920 * z * Math.max(1, 0.5625 / TL.ar), W = S * TL.ar;
+  let L = 540 - fx * W, Tp = 960 - fy * S;
+  L = Math.min(0, Math.max(1080 - W, L)); Tp = Math.min(0, Math.max(1920 - S, Tp));
   const blur = live ? key(t, [[S0 - 0.2, 0], [S0 + 0.3, 8]]) : 0;
-  style($("#img"), { width: S + "px", height: S + "px", transform: "translate(" + (L + shake) + "px," + Tp + "px)", filter: blur > 0.05 ? "blur(" + blur + "px)" : "none" });
+  style($("#img"), { width: W + "px", height: S + "px", transform: "translate(" + (L + shake) + "px," + Tp + "px)", filter: blur > 0.05 ? "blur(" + blur + "px)" : "none" });
   style($("#shade"), { opacity: live ? key(t, [[TL.hookEnd - 0.1, 0], [TL.hookEnd + 0.4, 0.3], [S0 - 0.2, 0.3], [S0 + 0.3, 0.84]]) : 0 });
 
   // Hook and situation.
@@ -262,6 +309,13 @@ window.scene = function (t) {
   TL.steps.forEach((s, i) => {
     const el = $("#S" + i);
     style(el, { opacity: seg(t, s.a, s.a + 0.25) * (1 - seg(t, s.b - 0.25, s.b)) });
+    if (s.ar) {
+      // The step's own image: a slow push-in over the whole step.
+      const zs = 1 + 0.08 * seg(t, s.a, s.b + 0.3, "linear");
+      const Ss = 1920 * zs * Math.max(1, 0.5625 / s.ar), Ws = Ss * s.ar;
+      const Ls = Math.min(0, Math.max(1080 - Ws, 540 - s.focus[0] * Ws)), Ts = Math.min(0, Math.max(1920 - Ss, 960 - s.focus[1] * Ss));
+      style($("#sb" + i), { width: Ws + "px", height: Ss + "px", transform: "translate(" + Ls + "px," + Ts + "px)" });
+    }
     const mk = el.querySelector(".mk");
     const p = seg(t, s.a + 0.1, s.a + 0.45, "outBack");
     style(mk, { opacity: Math.min(1, p * 1.4), transform: "scale(" + (0.82 + 0.18 * p) + ")", transformOrigin: "left center" });
@@ -320,9 +374,15 @@ window.scene = function (t) {
   const a = TL.bk.a;
   const eIn = seg(t, a, a + 0.5, "inOut");
   style($("#E"), { clipPath: "inset(" + (1 - eIn) * 100 + "% 0 0 0)", opacity: 1 - loopIn });
-  style($("#bk"), { opacity: seg(t, a + 0.2, a + 0.6), transform: "translateY(" + key(t, [[a + 0.2, 150], [a + 1.05, 0, "out"]]) + "px)" });
-  $("#bk .book").style.transform = "rotateY(" + key(t, [[a + 0.2, 42], [a + 1.2, 24, "out"]]) + "deg)";
-  ["#e1", "#e2", "#e3", "#e4"].forEach((s, i) => style($(s), { opacity: seg(t, a + 0.8 + i * 0.22, a + 1.2 + i * 0.22) }));
+  if (TL.card) {
+    style($("#e1"), { opacity: seg(t, a + 0.2, a + 0.5) });
+    style($("#bk"), { opacity: seg(t, a + 0.35, a + 0.8), transform: "translateY(" + key(t, [[a + 0.35, 40], [a + 1.0, 0, "out"]]) + "px)" });
+    ["#e2", "#e3", "#e4"].forEach((s, i) => style($(s), { opacity: seg(t, a + 0.9 + i * 0.25, a + 1.3 + i * 0.25) }));
+  } else {
+    style($("#bk"), { opacity: seg(t, a + 0.2, a + 0.6), transform: "translateY(" + key(t, [[a + 0.2, 150], [a + 1.05, 0, "out"]]) + "px)" });
+    $("#bk .book").style.transform = "rotateY(" + key(t, [[a + 0.2, 42], [a + 1.2, 24, "out"]]) + "deg)";
+    ["#e1", "#e2", "#e3", "#e4"].forEach((s, i) => style($(s), { opacity: seg(t, a + 0.8 + i * 0.22, a + 1.2 + i * 0.22) }));
+  }
 };
 </script>`;
 
