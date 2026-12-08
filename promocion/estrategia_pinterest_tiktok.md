@@ -222,6 +222,14 @@ Si preferís dejarlos programados, desde la computadora, en TikTok Studio, podé
 | Miércoles 9 | ¿Por qué te molesta que tu pareja admire a otra persona? (`celos-o-envidia`) |
 | Viernes 11 | ¿Por qué preguntar por el pasado de tu pareja no te calma? (`celos-retrospectivos`) |
 
+**Semana del 14 de diciembre, a las 20 h de Argentina** (hechos el martes 8):
+
+| Día | Video |
+|---|---|
+| Lunes 14 | ¿Por qué compartir la ubicación no te da paz? (`compartir-ubicacion`, cap. 6) |
+| Miércoles 16 | ¿Por qué algunas personas dan celos a propósito? (`dar-celos`, cap. 2) |
+| Viernes 18 | ¿Las personas seguras no sienten celos? (`personas-seguras`, cap. 4) |
+
 El lunes 14 me mandás capturas de las estadísticas de los tres (visualizaciones, tiempo promedio, porcentaje que lo mira completo, visitas al perfil). Con eso elegimos el primero que se promociona y el gancho de los videos siguientes.
 
 **Lote 1, en español (listo):**
@@ -232,7 +240,15 @@ El lunes 14 me mandás capturas de las estadísticas de los tres (visualizacione
 | ¿Por qué preguntar por el pasado de tu pareja no te calma? | Video didáctico, listo | La ilusión, el bucle (con un esquema animado) y el agua salada (cap. 5) |
 | ¿Por qué te molesta que tu pareja admire a otra persona? | Video didáctico, listo (y el carrusel) | Lo que hay de celos, lo que hay de envidia y la prueba de la garantía (cap. 3) |
 
-**Próximos temas** (salen del libro, tres por semana): sufrir cuatro veces; sospecha o paranoia; el bucle del teléfono; las personas seguras también sienten celos; el mito de «yo no soy celoso» (cap. 4); jugar con fuego para sentir calor (cap. 2); el juicio del martes (cap. 7); la trampa de la transparencia total (cap. 6); el pañuelo de Otelo; lo que no se dice cambia de lugar (cap. 1); el baile que multiplica la sospecha (cap. 4); amar sin garantías (cap. 8).
+**Lote 2, en español (listo):**
+
+| Publicación | Formato | Qué cuenta |
+|---|---|---|
+| ¿Por qué compartir la ubicación no te da paz? | Video didáctico, listo | La promesa, los ángulos ciegos y el cambio de la confianza al control. Cierra con la frase textual de la aplicación que no entra en la cabeza del otro (cap. 6) |
+| ¿Por qué algunas personas dan celos a propósito? | Video didáctico, listo | El atajo, el efecto («Todavía le importo», textual) y el préstamo con intereses impagables (cap. 2) |
+| ¿Las personas seguras no sienten celos? | Video didáctico, listo | El mito, lo que contaron en el estudio de 1997 y la diferencia: el umbral y la respuesta (cap. 4) |
+
+**Próximos temas** (salen del libro, tres por semana): sufrir cuatro veces; sospecha o paranoia; el bucle del teléfono; el mito de «yo no soy celoso» (cap. 4); el juicio del martes (cap. 7); el pañuelo de Otelo; lo que no se dice cambia de lugar (cap. 1); el baile que multiplica la sospecha (cap. 4); amar sin garantías (cap. 8).
 
 ### Pagar poco y solo detrás de lo que ya funciona
 
