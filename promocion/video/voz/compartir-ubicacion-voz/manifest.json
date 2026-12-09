@@ -1,0 +1,69 @@
+{
+ "hook": {
+  "text": "¿Por qué compartir la ubicación no te da paz?",
+  "dur": 2.325,
+  "voz": "b884156dbd1c"
+ },
+ "s1": {
+  "text": "Comparten la ubicación para estar tranquilos.",
+  "dur": 2.423,
+  "voz": "b884156dbd1c"
+ },
+ "s2": {
+  "text": "Y su punto azul se queda quieto catorce minutos.",
+  "dur": 2.784,
+  "voz": "b884156dbd1c"
+ },
+ "m0": {
+  "text": "Quien nada oculta, nada teme.",
+  "dur": 2.61,
+  "voz": "b884156dbd1c",
+  "semilla": 23
+ },
+ "u0": {
+  "text": "Contraseñas, ubicación en vivo, el teléfono desbloqueado: parece la solución.",
+  "dur": 5.277,
+  "voz": "b884156dbd1c"
+ },
+ "m1": {
+  "text": "El alivio dura poco.",
+  "dur": 1.151,
+  "voz": "b884156dbd1c"
+ },
+ "u1": {
+  "text": "La mente celosa encuentra enseguida lo que el mapa no muestra:",
+  "dur": 3.23,
+  "voz": "b884156dbd1c"
+ },
+ "n1_0": {
+  "text": "¿Y si borró los chats?",
+  "dur": 1.173,
+  "voz": "b884156dbd1c"
+ },
+ "n1_1": {
+  "text": "¿Y si tiene otra cuenta?",
+  "dur": 1.272,
+  "voz": "b884156dbd1c",
+  "semilla": 23
+ },
+ "m2": {
+  "text": "Si lo ves todo, ya no hace falta confiar.",
+  "dur": 2.77,
+  "voz": "b884156dbd1c"
+ },
+ "u2": {
+  "text": "La confianza se retira y le deja el lugar al control.",
+  "dur": 3.187,
+  "voz": "b884156dbd1c"
+ },
+ "c": {
+  "text": "Siempre queda un lugar al que ninguna aplicación puede entrar, la cabeza y el deseo del otro.",
+  "dur": 5.298,
+  "voz": "b884156dbd1c"
+ },
+ "fin": {
+  "text": "Psicología de las personas celosas, de Daniel Tommasi. Está en Amazon.",
+  "dur": 5.066,
+  "voz": "b884156dbd1c"
+ }
+}

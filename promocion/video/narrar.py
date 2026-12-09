@@ -2,6 +2,7 @@
 # misma voz de referencia, así la voz es igual en todos los videos.
 #
 # Uso:  <python del entorno de voz> promocion/video/narrar.py promocion/video/voz/<id-del-video>
+#       --rehacer m0,n1_1 --semilla 11   rehace esos tramos con otra semilla (si una frase salió mal)
 #
 # La plantilla didáctica (con `voz: true`) escribe en esa carpeta segmentos.json, con lo que se dice en
 # cada tramo. Este script deja un .wav por tramo y manifest.json con su texto y su duración. Solo rehace
@@ -43,7 +44,10 @@ def trim(w, sr, pad=0.06):
 
 
 def main():
-    d = Path(sys.argv[1]).resolve()
+    args = sys.argv[1:]
+    d = Path(args[0]).resolve()
+    redo = set(args[args.index("--rehacer") + 1].split(",")) if "--rehacer" in args else set()
+    seed = int(args[args.index("--semilla") + 1]) if "--semilla" in args else 7
     spec = json.loads((d / "segmentos.json").read_text())
     ref_wav, ref_txt = VOZ / "referencia.wav", (VOZ / "referencia.txt").read_text().strip()
     ref_id = hashlib.sha1(ref_wav.read_bytes() + ref_txt.encode()).hexdigest()[:12]
@@ -51,7 +55,8 @@ def main():
     man = json.loads(man_path.read_text()) if man_path.exists() else {}
 
     todo = [s for s in spec["segments"]
-            if not (man.get(s["id"], {}).get("text") == s["text"] and man[s["id"]].get("voz") == ref_id
+            if s["id"] in redo
+            or not (man.get(s["id"], {}).get("text") == s["text"] and man[s["id"]].get("voz") == ref_id
                     and (d / f"{s['id']}.wav").exists())]
     if todo:
         print(f"{len(todo)} tramos para generar", flush=True)
@@ -59,12 +64,13 @@ def main():
         prompt = m.create_voice_clone_prompt(ref_audio=str(ref_wav), ref_text=ref_txt)
         for s in todo:
             t = time.time()
-            torch.manual_seed(7)
+            torch.manual_seed(seed if s["id"] in redo else man.get(s["id"], {}).get("semilla", 7))
             w, sr = m.generate_voice_clone(text=s["text"], language=spec.get("language", "Spanish"),
                                            voice_clone_prompt=prompt)
             w = trim(np.asarray(w[0], dtype=np.float32), sr)
             sf.write(d / f"{s['id']}.wav", w, sr)
-            man[s["id"]] = {"text": s["text"], "dur": round(len(w) / sr, 3), "voz": ref_id}
+            man[s["id"]] = {"text": s["text"], "dur": round(len(w) / sr, 3), "voz": ref_id,
+                            "semilla": seed if s["id"] in redo else man.get(s["id"], {}).get("semilla", 7)}
             print(f"  {s['id']}: {len(w) / sr:.1f} s en {time.time() - t:.0f} s · {s['text']}", flush=True)
     keep = {s["id"] for s in spec["segments"]}
     man = {k: v for k, v in man.items() if k in keep}
