@@ -20,6 +20,11 @@ const name = process.argv[2];
 const preview = process.argv.includes("--preview");
 if (!name) { console.error("Falta el nombre de la composición, por ejemplo: cinco_segundos"); process.exit(1); }
 const comp = await import(`./${name}.mjs`);
+// A narrated video needs its voice lines first (narrar.py); the preview can go ahead with estimates.
+if (comp.voice?.pending && !preview) {
+  console.error(`Faltan las voces de ${comp.id}. Generalas con:\n  <python del entorno de voz> promocion/video/narrar.py ${comp.voice.dir.replace(ROOT + "/", "")}`);
+  process.exit(1);
+}
 
 const tmp = join(ROOT, "promocion/build_html");
 const outDir = join(ROOT, "promocion/tiktok", comp.lang, "videos");
@@ -92,8 +97,17 @@ if (!preview) {
   const mixes = [["", comp.music ? [...comp.sounds, { type: "music", at: 0, end: comp.duration, ...comp.music }] : comp.sounds]];
   if (comp.music) mixes.push(["_sin_musica", comp.sounds]);
   for (const [suffix, cues] of mixes) {
-    const wav = join(tmp, `${comp.id}${suffix}.wav`);
+    let wav = join(tmp, `${comp.id}${suffix}.wav`);
     renderAudio(cues, comp.duration, wav);
+    if (comp.voice) {
+      // The voice on top, each line at its time; the effects go down so it stays in front.
+      const mixed = join(tmp, `${comp.id}${suffix}_voz.wav`);
+      const cv = comp.voice.cues;
+      const parts = cv.map((c, k) => `[${k + 1}]aresample=44100,adelay=${Math.round(c.at * 1000)}:all=1[v${k}]`);
+      const graph = [...parts, `[0]volume=${comp.voice.fx ?? 0.35}[fx]`, `[fx]${cv.map((_, k) => `[v${k}]`).join("")}amix=inputs=${cv.length + 1}:normalize=0:duration=first`].join(";");
+      execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", wav, ...cv.flatMap((c) => ["-i", c.file]), "-filter_complex", graph, mixed]);
+      wav = mixed;
+    }
     const out = join(outDir, `${comp.id}${suffix}.mp4`);
     execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", silent, "-i", wav, "-c:v", "copy",
       "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "44100", "-c:a", "aac", "-b:a", "160k",

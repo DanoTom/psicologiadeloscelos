@@ -1,0 +1,57 @@
+{
+ "language": "Spanish",
+ "segments": [
+  {
+   "id": "hook",
+   "text": "¿Por qué compartir la ubicación no te da paz?"
+  },
+  {
+   "id": "s1",
+   "text": "Comparten la ubicación para estar tranquilos."
+  },
+  {
+   "id": "s2",
+   "text": "Y su punto azul se queda quieto catorce minutos."
+  },
+  {
+   "id": "m0",
+   "text": "Quien nada oculta, nada teme."
+  },
+  {
+   "id": "u0",
+   "text": "Contraseñas, ubicación en vivo, el teléfono desbloqueado: parece la solución."
+  },
+  {
+   "id": "m1",
+   "text": "El alivio dura poco."
+  },
+  {
+   "id": "u1",
+   "text": "La mente celosa encuentra enseguida lo que el mapa no muestra:"
+  },
+  {
+   "id": "n1_0",
+   "text": "¿Y si borró los chats?"
+  },
+  {
+   "id": "n1_1",
+   "text": "¿Y si tiene otra cuenta?"
+  },
+  {
+   "id": "m2",
+   "text": "Si lo ves todo, ya no hace falta confiar."
+  },
+  {
+   "id": "u2",
+   "text": "La confianza se retira y le deja el lugar al control."
+  },
+  {
+   "id": "c",
+   "text": "Siempre queda un lugar al que ninguna aplicación puede entrar, la cabeza y el deseo del otro."
+  },
+  {
+   "id": "fin",
+   "text": "Psicología de las personas celosas, de Daniel Tommasi. Está en Amazon."
+  }
+ ]
+}

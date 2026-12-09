@@ -20,6 +20,10 @@
 // con el borde de arriba fundido en el fondo oscuro.
 //
 // Sonido: solo los efectos (vibración, tic, golpe), sin música desde el 8 de diciembre de 2026.
+// Narración: con `voz: true`, una voz lee cada texto (Qwen3-TTS, ver narrar.py) y el ritmo del video
+// sale de la duración de cada frase, con las palabras apareciendo al compás. Lo que se lee es el texto
+// en pantalla sin etiquetas ni comillas; `say: { id: "..." }` cambia lo que se dice en un tramo (ids:
+// hook, s1, s2, m0, u0, n0_0, h0 para la cuenta regresiva, c para el cierre, fin para el final).
 // `music: true` vuelve a sumar el fondo de piano.
 //
 // Final: sin `endCard`, la tapa del libro de Daniel. Con `endCard` ({ title, author, year, note }),
@@ -28,7 +32,7 @@
 // Uso, en un archivo de composición:
 //   import { didactico } from "./didactico.mjs";
 //   export const { id, lang, duration, keys, sounds, music, body } = didactico({ ... });
-import { readFileSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 import { BOOK } from "../piezas.mjs";
 import { A, C, ROOT, book } from "../estilo.mjs";
@@ -48,6 +52,8 @@ function aspect(rel) {
 
 // Wrap every word in <span class="w"> so it can be revealed on its own; tags are kept.
 const split = (html) => html.split(/(<[^>]+>)/).map((p) => (p.startsWith("<") ? p : p.replace(/[^\s]+/g, (w) => `<span class="w">${w}</span>`))).join("");
+// What the voice reads: the text without tags or quotation marks.
+const speak = (html = "") => html.replace(/<br\s*\/?>/gi, " ").replace(/<[^>]+>/g, "").replace(/[«»"“”]/g, "").replace(/\s+/g, " ").trim();
 const nwords = (html = "") => html.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
 const r2 = (x) => Math.round(x * 100) / 100;
 
@@ -58,20 +64,85 @@ export function didactico(spec) {
   const lang = spec.lang || "es";
   const B = BOOK[lang];
 
-  // ---------- Timeline, from the amount of text ----------
-  const hookEnd = spec.hookDur || 4.0;
+  // ---------- Narration: what is said in each stretch, and how long the voice takes ----------
+  const voz = !!spec.voz;
+  const say = spec.say || {};
+  const segs = [];
+  const seg_ = (id, html) => segs.push({ id, text: say[id] ?? speak(html) });
+  if (voz) {
+    seg_("hook", spec.hook);
+    seg_("s1", spec.situation[0]);
+    seg_("s2", spec.situation[1]);
+    spec.steps.forEach((st, i) => {
+      if ((st.kind || "text") === "countdown") { seg_("h" + i, st.head); return; }
+      seg_("m" + i, st.main);
+      if (st.sub) seg_("u" + i, st.sub);
+      (st.notes || []).forEach((x, k) => seg_(`n${i}_${k}`, x));
+    });
+    seg_("c", spec.closing.lines.join(" "));
+    const follow = spec.follow || (lang === "en" ? "Follow for more." : "Sígueme para más.");
+    seg_("fin", spec.endCard
+      ? `${speak(spec.endCard.title)}, ${lang === "en" ? "by" : "de"} ${spec.endCard.author}. ${follow}`
+      : lang === "en" ? `${B.title}, by Daniel Tommasi. It's on Amazon.` : `${B.title}, de Daniel Tommasi. Está en Amazon.`);
+  }
+  const vdir = join(ROOT, "promocion/video/voz", spec.id);
+  let man = {};
+  if (voz) { try { man = JSON.parse(readFileSync(join(vdir, "manifest.json"), "utf8")); } catch {} }
+  let pending = false;
+  const vstart = {};
+  // How long the voice takes for a stretch; an estimate while it has not been generated yet.
+  const D = (id) => {
+    const sg = segs.find((x) => x.id === id), m = man[id];
+    if (m && m.text === sg.text) return m.dur;
+    pending = true;
+    return nwords(sg.text) / 2.6 + 0.3;
+  };
+  // Word stagger so the words land with the voice (a touch ahead of it).
+  const per = (html, d) => r2(Math.min(0.3, Math.max(0.06, (0.85 * d) / Math.max(1, nwords(html)))));
+
+  // ---------- Timeline, from the amount of text (or from the voice) ----------
+  const hookEnd = voz ? r2(Math.max(2.4, 0.3 + D("hook") + 0.5)) : spec.hookDur || 4.0;
+  if (voz) vstart.hook = 0.3;
   const sit = { a: hookEnd };
   sit.l1 = sit.a + 0.2;
-  sit.l1End = sit.l1 + nwords(spec.situation[0]) * 0.12 + 0.3;
-  sit.l2 = sit.l1End + 0.8;
-  sit.l2End = sit.l2 + nwords(spec.situation[1]) * 0.13 + 0.3;
-  sit.b = r2(sit.l2End + 1.7);
+  if (voz) {
+    const d1 = D("s1"), d2 = D("s2");
+    vstart.s1 = r2(sit.l1); sit.p1 = per(spec.situation[0], d1);
+    sit.l1End = sit.l1 + d1;
+    sit.l2 = r2(sit.l1End + 0.35);
+    vstart.s2 = sit.l2; sit.p2 = per(spec.situation[1], d2);
+    sit.l2End = sit.l2 + d2;
+    sit.b = r2(sit.l2End + 0.7);
+  } else {
+    sit.l1End = sit.l1 + nwords(spec.situation[0]) * 0.12 + 0.3;
+    sit.l2 = sit.l1End + 0.8;
+    sit.l2End = sit.l2 + nwords(spec.situation[1]) * 0.13 + 0.3;
+    sit.b = r2(sit.l2End + 1.7);
+  }
 
   let t = sit.b;
   const steps = spec.steps.map((st, i) => {
     const s = { kind: st.kind || "text", a: r2(t), n: i + 1 };
     if (st.ill) { s.ar = aspect(st.ill); s.focus = st.focus || [0.5, 0.6]; s.drop = st.drop || 0; }
-    if (s.kind === "countdown") {
+    if (voz) {
+      if (s.kind === "countdown") {
+        s.head = r2(s.a + 0.2);
+        const d = D("h" + i);
+        vstart["h" + i] = s.head; s.ph = per(st.head, d);
+        s.headEnd = s.head + d;
+        s.tick0 = r2(Math.ceil((s.headEnd + 0.4) * 10) / 10);
+        s.b = r2(s.tick0 + 5.4);
+      } else {
+        s.main = r2(s.a + 0.35);
+        let d = D("m" + i);
+        vstart["m" + i] = s.main; s.pm = per(st.main, d);
+        let cur = s.main + d;
+        if (st.sub) { s.sub = r2(cur + 0.3); d = D("u" + i); vstart["u" + i] = s.sub; s.pu = per(st.sub, d); cur = s.sub + d; }
+        if (s.kind === "graph") { s.g0 = r2(cur + 0.2); s.g1 = r2(s.g0 + 3.6); cur = Math.max(cur, s.g1); }
+        s.notes = (st.notes || []).map((x, k) => { const at = r2(cur + 0.3); vstart[`n${i}_${k}`] = at; cur = at + D(`n${i}_${k}`); return at; });
+        s.b = r2(cur + 0.7);
+      }
+    } else if (s.kind === "countdown") {
       s.head = r2(s.a + 0.2);
       s.headEnd = s.head + nwords(st.head) * 0.09 + 0.3;
       s.tick0 = r2(Math.ceil((s.headEnd + 0.4) * 10) / 10);
@@ -91,7 +162,17 @@ export function didactico(spec) {
   });
 
   const cl = { a: r2(t), kind: spec.closing.kind };
-  {
+  if (voz) {
+    // One voice line for the whole closing; each line shows up when the voice reaches it.
+    const c0 = r2(cl.a + 0.6), d = D("c");
+    vstart.c = c0;
+    const counts = spec.closing.lines.map((x) => nwords(x)), total = counts.reduce((a, b) => a + b, 0);
+    let before = 0;
+    cl.lines = counts.map((n) => { const at = r2(c0 + (0.9 * d * before) / total); before += n; return at; });
+    cl.pw = per(spec.closing.lines.join(" "), d);
+    cl.src = r2(c0 + d + 0.2);
+    cl.b = r2(c0 + d + 0.9);
+  } else {
     let cur = cl.a + 0.6;
     if (cl.kind === "quote") {
       cl.lines = spec.closing.lines.map(() => { const at = r2(cur); cur += 0.45; return at; });
@@ -104,6 +185,7 @@ export function didactico(spec) {
     cl.b = r2(Math.max(cl.src + 1.4, cl.a + 0.6 + words / (cl.kind === "quote" ? 3.6 : 3.4) + 0.6));
   }
   const bk = { a: cl.b, b: r2(cl.b + 3.2) };
+  if (voz) { vstart.fin = r2(bk.a + 0.5); bk.b = r2(Math.max(bk.b, vstart.fin + D("fin") + 0.8)); }
   const loop = bk.b;
   const duration = r2(loop + 0.6);
 
@@ -309,8 +391,8 @@ window.scene = function (t) {
   const hookOut = seg(t, TL.hookEnd - 0.15, TL.hookEnd + 0.2, "in");
   style($("#hook"), { opacity: live ? 1 - hookOut : loopIn, transform: "translateY(" + (live ? -40 * hookOut : 0) + "px)" });
   style($("#sit"), { opacity: live ? 1 - seg(t, S0 - 0.25, S0 + 0.05) : 0 });
-  words("#s1", TL.sit.l1, 0.12, 0.32, 24);
-  words("#s2", TL.sit.l2, 0.13, 0.32, 24);
+  words("#s1", TL.sit.l1, TL.sit.p1 || 0.12, 0.32, 24);
+  words("#s2", TL.sit.l2, TL.sit.p2 || 0.13, 0.32, 24);
 
   // Steps.
   TL.steps.forEach((s, i) => {
@@ -327,7 +409,7 @@ window.scene = function (t) {
     const p = seg(t, s.a + 0.1, s.a + 0.45, "outBack");
     style(mk, { opacity: Math.min(1, p * 1.4), transform: "scale(" + (0.82 + 0.18 * p) + ")", transformOrigin: "left center" });
     if (s.kind === "countdown") {
-      words("#head" + i, s.head, 0.09, 0.3, 20);
+      words("#head" + i, s.head, s.ph || 0.09, 0.3, 20);
       $("#ring" + i).setAttribute("stroke-dashoffset", (CIRC * seg(t, s.tick0, s.tick0 + 5)).toFixed(2));
       const idx = Math.max(0, Math.min(4, Math.floor(t - s.tick0)));
       const local = t - s.tick0 - idx;
@@ -343,8 +425,8 @@ window.scene = function (t) {
       });
       return;
     }
-    words("#m" + i, s.main, 0.11, 0.32, 24);
-    if (s.sub) words("#u" + i, s.sub, 0.09, 0.3, 20);
+    words("#m" + i, s.main, s.pm || 0.11, 0.32, 24);
+    if (s.sub) words("#u" + i, s.sub, s.pu || 0.09, 0.3, 20);
     el.querySelectorAll(".note").forEach((n, k) => {
       const q = seg(t, s.notes[k], s.notes[k] + 0.35, "out");
       style(n, { opacity: q, transform: "translateX(" + (1 - q) * -30 + "px)" });
@@ -372,7 +454,7 @@ window.scene = function (t) {
       style(el, { opacity: q, transform: "translateY(" + (1 - q) * 24 + "px)" });
     });
   } else {
-    TL.cl.lines.forEach((at, k) => words("#c" + k, at, 0.08, 0.3, 20));
+    TL.cl.lines.forEach((at, k) => words("#c" + k, at, TL.cl.pw || 0.08, 0.3, 20));
   }
   style($("#src"), { opacity: seg(t, TL.cl.src, TL.cl.src + 0.4) });
   style($("#cbox"), { transform: "scale(" + (1 + 0.02 * seg(t, CL + 0.5, TL.cl.b)) + ")" });
@@ -393,5 +475,11 @@ window.scene = function (t) {
 };
 </script>`;
 
-  return { id: spec.id, lang, duration, keys, sounds, music, body };
+  let voice = null;
+  if (voz) {
+    mkdirSync(vdir, { recursive: true });
+    writeFileSync(join(vdir, "segmentos.json"), JSON.stringify({ language: lang === "en" ? "English" : "Spanish", segments: segs }, null, 1) + "\n");
+    voice = { pending, dir: vdir, cues: segs.map((sg) => ({ id: sg.id, at: vstart[sg.id], file: join(vdir, sg.id + ".wav") })) };
+  }
+  return { id: spec.id, lang, duration, keys, sounds, music, body, voice };
 }

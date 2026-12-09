@@ -5,7 +5,7 @@
 // Imágenes propias (promocion/tiktok/es/imagenes/ubicacion_1…4), una por momento.
 import { didactico } from "./didactico.mjs";
 
-export const { id, lang, duration, keys, sounds, music, body } = didactico({
+export const spec = {
   id: "compartir-ubicacion",
   ill: "promocion/tiktok/es/imagenes/ubicacion_1.jpg",
   // Close on the map with the blue dot, then open to the dark kitchen.
@@ -43,4 +43,6 @@ export const { id, lang, duration, keys, sounds, music, body } = didactico({
     source: "Capítulo 6 · La pantalla como panóptico",
     top: 500,
   },
-});
+};
+
+export const { id, lang, duration, keys, sounds, music, body } = didactico(spec);
