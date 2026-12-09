@@ -8,8 +8,8 @@
 # los tramos cuyo texto cambió. Después, render_video.mjs arma el video al ritmo de la voz.
 #
 # La voz: promocion/video/voz/referencia.wav (unos 15 segundos) y referencia.txt (lo que dice). Salió
-# del modelo VoiceDesign de Qwen3-TTS, con una descripción de narrador de documental, y Daniel la eligió
-# el 9 de diciembre de 2026.
+# del modelo VoiceDesign de Qwen3-TTS («narrador cálido de documental, acento latinoamericano neutro») y
+# se bajó un semitono para darle más profundidad. Daniel la eligió el 9 de diciembre de 2026.
 #
 # Entorno, una vez por sesión (unos 5 minutos; corre en CPU, unas 5 veces la duración del audio):
 #   uv venv -p python3.11 ~/.voz
