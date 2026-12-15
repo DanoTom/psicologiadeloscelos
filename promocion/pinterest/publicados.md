@@ -77,4 +77,4 @@ Arranca el primer martes después de que Daniel confirme que la ficha se ve en A
 | Frase (cinco segundos) | 13 | 14 | 0 |
 | Escena (teléfono boca abajo) | 13 | 13 | 0 |
 
-Todavía no alcanza para elegir formato: Pinterest reparte un pin nuevo de a poco durante semanas. La infografía es la única que se abre, así que por ahora no se cambia nada. La infografía en español figura como promocionada en la API (`has_been_promoted`): preguntarle a Daniel si la impulsó.
+Todavía no alcanza para elegir formato: Pinterest reparte un pin nuevo de a poco durante semanas. La infografía es la única que se abre, así que por ahora no se cambia nada. La infografía en español figura como promocionada en la API (`has_been_promoted`), pero Daniel no la impulsó (lo confirmó el 15 de diciembre). Con 15 impresiones no hay señal de distribución paga. Si el martes siguiente sigue marcada y sube de golpe, revisar con él si hay alguna campaña activa en el administrador de anuncios.
