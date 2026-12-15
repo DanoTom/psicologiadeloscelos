@@ -235,6 +235,16 @@ Si preferís dejarlos programados, desde la computadora, en TikTok Studio, podé
 
 El lunes 14 me mandás capturas de las estadísticas de los tres (visualizaciones, tiempo promedio, porcentaje que lo mira completo, visitas al perfil). Con eso elegimos el primero que se promociona y el gancho de los videos siguientes.
 
+**Semana del 21 de diciembre, a las 20 h de Argentina** (hechos el martes 15):
+
+| Día | Video |
+|---|---|
+| Lunes 21 | ¿Por qué te molesta que tu pareja admire a otra persona? (`celos-o-envidia`, cap. 3) |
+| Miércoles 23 | ¿Son celos o es intuición? (`celos-o-intuicion`, cap. 7) |
+| Sábado 26 | ¿Por qué los celos te hacen sentir que no alcanzas? (`illouz-duele-el-amor`), el segundo sobre otro libro: *Por qué duele el amor*, de Eva Illouz. El viernes 25 es Navidad y la noche del 24 casi nadie mira el teléfono |
+
+Los tres salieron con una ilustración del libro de respaldo. Las 13 imágenes propias están pedidas en `tiktok/es/imagenes/prompts_semana_21dic.md`: cuando lleguen, se rehacen con el mismo comando.
+
 **Lote 1, en español (listo):**
 
 | Publicación | Formato | Qué cuenta |
@@ -251,7 +261,14 @@ El lunes 14 me mandás capturas de las estadísticas de los tres (visualizacione
 | ¿Por qué algunas personas dan celos a propósito? | Video didáctico, listo | El atajo, el efecto («Todavía le importo», textual) y el préstamo con intereses impagables (cap. 2) |
 | ¿Las personas seguras no sienten celos? | Video didáctico, listo | El mito, lo que contaron en el estudio de 1997 y la diferencia: el umbral y la respuesta (cap. 4) |
 
-**Próximos temas** (salen del libro, tres por semana): sufrir cuatro veces; sospecha o paranoia; el bucle del teléfono; el mito de «yo no soy celoso» (cap. 4); el juicio del martes (cap. 7); el pañuelo de Otelo; lo que no se dice cambia de lugar (cap. 1); el baile que multiplica la sospecha (cap. 4); amar sin garantías (cap. 8).
+**Lote 3, en español (listo):**
+
+| Publicación | Formato | Qué cuenta |
+|---|---|---|
+| ¿Son celos o es intuición? | Video didáctico, listo | Los cuatro criterios para orientarse (señal o patrón, la historia propia, las respuestas, qué te haría cambiar de opinión) y la aclaración de que no son un diagnóstico (cap. 7) |
+| ¿Por qué los celos te hacen sentir que no alcanzas? | Video didáctico sobre otro libro, listo | El argumento de Eva Illouz en *Por qué duele el amor*, tal como lo cuenta el capítulo 3: antes el valor venía de afuera, hoy depende de que te elijan, y por eso cada mirada a otro cae como una sentencia |
+
+**Próximos temas** (salen del libro, tres por semana): sufrir cuatro veces; el bucle del teléfono; el mito de «yo no soy celoso» (cap. 4); el juicio del martes (cap. 7); el pañuelo de Otelo; lo que no se dice cambia de lugar (cap. 1); el baile que multiplica la sospecha (cap. 4); amar sin garantías (cap. 8).
 
 ### Pagar poco y solo detrás de lo que ya funciona
 

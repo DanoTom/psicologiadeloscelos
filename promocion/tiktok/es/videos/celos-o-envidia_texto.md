@@ -1,8 +1,8 @@
 # Texto para TikTok · «¿Por qué te molesta que tu pareja admire a otra persona?»
 
-**Dónde y cuándo:** en la cuenta de libros en español, miércoles 9 de diciembre, 20 h (Argentina).
+**Dónde y cuándo:** en la cuenta de libros en español, lunes 21 de diciembre, 20 h (Argentina).
 
-**Video:** `celos-o-envidia.mp4` (40 s, con música propia) o `celos-o-envidia_sin_musica.mp4` (solo efectos, para sumar música de la biblioteca de TikTok). Portada: `celos-o-envidia_portada.jpg`.
+**Video:** `celos-o-envidia.mp4` (sin música: solo los efectos de sonido). No le agregues música. Portada: `celos-o-envidia_portada.jpg`.
 
 **Texto de la publicación**
 
@@ -11,6 +11,8 @@
 Búscalo en Amazon con ese título: está incluido en Kindle Unlimited.
 
 #celos #envidia #psicologia #pareja #relaciones
+
+**Al subirlo:** «Divulgación de contenido» activada, con «Tu marca». «Contenido generado por IA», activado.
 
 **Si lo promocionás:** «Personalizado», España, México y Estados Unidos, de 25 a 54 años, todos los géneros.
 
