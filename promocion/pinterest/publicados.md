@@ -28,9 +28,9 @@ La imagen se manda como `image_url` con el link crudo de GitHub al commit (el re
 | 8 dic 2026 | `celos-envidia` · infografía | Celos en la pareja | publicado | [1127940669227336063](https://www.pinterest.com/pin/1127940669227336063/) |
 | 8 dic 2026 | `cinco-segundos` · frase | Frases sobre el amor y los celos | publicado | [1127940669227336197](https://www.pinterest.com/pin/1127940669227336197/) |
 | 8 dic 2026 | `telefono-boca-abajo` · escena (IA) | Celos en la pareja | publicado | [1127940669227336196](https://www.pinterest.com/pin/1127940669227336196/) |
-| 15 dic 2026 | `celos-retrospectivos` · infografía | Celos en la pareja | pendiente | |
-| 15 dic 2026 | `pasado-asiento` · frase | Frases sobre el amor y los celos | pendiente | |
-| 15 dic 2026 | `rival-en-el-pasado` · escena (IA) | Celos en la pareja | pendiente | |
+| 15 dic 2026 | `celos-retrospectivos` · infografía | Celos en la pareja | publicado | [1127940669227866428](https://www.pinterest.com/pin/1127940669227866428/) |
+| 15 dic 2026 | `pasado-asiento` · frase | Frases sobre el amor y los celos | publicado | [1127940669227866431](https://www.pinterest.com/pin/1127940669227866431/) |
+| 15 dic 2026 | `rival-en-el-pasado` · escena (IA) | Celos en la pareja | publicado | [1127940669227866430](https://www.pinterest.com/pin/1127940669227866430/) |
 | 22 dic 2026 | `sufrir-cuatro-veces` · infografía | Celos en la pareja | pendiente | |
 | 22 dic 2026 | `panuelo` · frase | Frases sobre el amor y los celos | pendiente | |
 | 22 dic 2026 | `nunca-somos-dos` · escena (IA) | Celos en la pareja | pendiente | |
@@ -52,9 +52,9 @@ Arranca el primer martes después de que Daniel confirme que la ficha se ve en A
 | 8 dic 2026 | `celos-envidia` · infografía | Jealousy in Relationships | publicado | [1127940669227336198](https://www.pinterest.com/pin/1127940669227336198/) |
 | 8 dic 2026 | `cinco-segundos` · frase | Quotes on Love and Jealousy | publicado | [1127940669227336195](https://www.pinterest.com/pin/1127940669227336195/) |
 | 8 dic 2026 | `telefono-boca-abajo` · escena (IA) | Jealousy in Relationships | publicado | [1127940669227336200](https://www.pinterest.com/pin/1127940669227336200/) |
-| 15 dic 2026 | `celos-retrospectivos` · infografía | Jealousy in Relationships | pendiente | |
-| 15 dic 2026 | `pasado-asiento` · frase | Quotes on Love and Jealousy | pendiente | |
-| 15 dic 2026 | `rival-en-el-pasado` · escena (IA) | Jealousy in Relationships | pendiente | |
+| 15 dic 2026 | `celos-retrospectivos` · infografía | Jealousy in Relationships | publicado | [1127940669227866429](https://www.pinterest.com/pin/1127940669227866429/) |
+| 15 dic 2026 | `pasado-asiento` · frase | Quotes on Love and Jealousy | publicado | [1127940669227866437](https://www.pinterest.com/pin/1127940669227866437/) |
+| 15 dic 2026 | `rival-en-el-pasado` · escena (IA) | Jealousy in Relationships | publicado | [1127940669227866436](https://www.pinterest.com/pin/1127940669227866436/) |
 | 22 dic 2026 | `sufrir-cuatro-veces` · infografía | Jealousy in Relationships | pendiente | |
 | 22 dic 2026 | `panuelo` · frase | Quotes on Love and Jealousy | pendiente | |
 | 22 dic 2026 | `nunca-somos-dos` · escena (IA) | Jealousy in Relationships | pendiente | |
@@ -66,3 +66,15 @@ Arranca el primer martes después de que Daniel confirme que la ficha se ve en A
 | 5 ene 2027 | `el-libro` · producto | Jealousy in Relationships | pendiente | |
 
 **Desde el 12 de enero:** el lote siguiente en español (escenas nuevas de ChatGPT e infografías nuevas) se propone antes de publicarlo.
+
+## Seguimiento
+
+**15 de diciembre** (los seis pines del 8, a la semana): 82 impresiones en total, 4 clics en el pin y ningún guardado ni clic a Amazon.
+
+| Tipo | Español | Inglés | Clics en el pin |
+|---|---|---|---|
+| Infografía (celos y envidia) | 15 | 14 | 3 en español, 1 en inglés |
+| Frase (cinco segundos) | 13 | 14 | 0 |
+| Escena (teléfono boca abajo) | 13 | 13 | 0 |
+
+Todavía no alcanza para elegir formato: Pinterest reparte un pin nuevo de a poco durante semanas. La infografía es la única que se abre, así que por ahora no se cambia nada. La infografía en español figura como promocionada en la API (`has_been_promoted`): preguntarle a Daniel si la impulsó.
