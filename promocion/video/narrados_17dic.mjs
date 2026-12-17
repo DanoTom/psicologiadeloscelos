@@ -2,7 +2,7 @@
 // narrar.py), música suave de fondo y, a pedido de Daniel, sin su nombre: solo el título del libro y que
 // está en Amazon (`autor: false`).
 //
-// 1. El pañuelo de Otelo (capítulo 1): por qué un detalle mínimo parece una prueba. Cierra con la frase
+// 1. El pañuelo de Otelo (capítulo 1): por qué un detalle mínimo te convence de que te engañan. Cierra con la frase
 //    textual del capítulo («No inventa el pañuelo. Inventa el crimen entero a partir del pañuelo.»).
 // 2. La mirada de otro (capítulo 2): El curioso impertinente de Cervantes y el deseo triangular de
 //    Girard. El cierre resume con otras palabras la imagen del reflector del capítulo; no lleva comillas.
@@ -27,7 +27,7 @@ const otelo = {
 const mirada = {
   ...common,
   ill: own("mirada") ? img("mirada", 1) : "aplus/src/ilustraciones/1_nunca_somos_dos.jpg",
-  cam: own("mirada") ? { close: [1.6, 0.5, 0.64], open: [1.0, 0.5, 0.5] } : { close: [1.5, 0.86, 0.6], open: [1.0, 0.6, 0.5] },
+  cam: own("mirada") ? { close: [1.6, 0.64, 0.64], open: [1.0, 0.5, 0.5] } : { close: [1.5, 0.86, 0.6], open: [1.0, 0.6, 0.5] },
 };
 
 export const specs = {
