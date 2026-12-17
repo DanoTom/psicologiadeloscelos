@@ -1,4 +1,4 @@
-# Texto para TikTok · «¿Por qué un detalle mínimo parece una prueba?» (narrado)
+# Texto para TikTok · «¿Por qué un detalle mínimo te convence de que te engañan?» (narrado)
 
 **Dónde y cuándo:** en «Psicología en libros», hoy jueves 17 de diciembre, 20 h (Argentina).
 
@@ -8,7 +8,7 @@
 
 **Texto de la publicación**
 
-¿Por qué un detalle mínimo parece una prueba cuando sientes celos? Shakespeare lo mostró en «Otelo», y Freud lo explicó: el celoso no inventa el pañuelo, inventa el crimen entero a partir del pañuelo. Lo cuenta el capítulo 1 de «Psicología de las personas celosas».
+¿Por qué un detalle mínimo te convence de que te engañan? Shakespeare lo mostró en «Otelo», y Freud lo explicó: el celoso no inventa el pañuelo, inventa el crimen entero a partir del pañuelo. Lo cuenta el capítulo 1 de «Psicología de las personas celosas».
 
 Está en Amazon, incluido en Kindle Unlimited.
 

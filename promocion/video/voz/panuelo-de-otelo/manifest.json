@@ -1,7 +1,7 @@
 {
  "hook": {
-  "text": "¿Por qué un detalle mínimo parece una prueba?",
-  "dur": 2.306,
+  "text": "¿Por qué un detalle mínimo te convence de que te engañan?",
+  "dur": 2.644,
   "voz": "b884156dbd1c",
   "semilla": 7
  },
@@ -12,14 +12,14 @@
   "semilla": 7
  },
  "s2": {
-  "text": "Shakespeare explicó por qué parece una prueba.",
-  "dur": 2.336,
+  "text": "Shakespeare lo explicó hace más de cuatro siglos.",
+  "dur": 2.577,
   "voz": "b884156dbd1c",
   "semilla": 7
  },
  "m0": {
-  "text": "Otelo exige verlo con sus propios ojos.",
-  "dur": 2.255,
+  "text": "Otelo exige ver la traición con sus propios ojos.",
+  "dur": 2.824,
   "voz": "b884156dbd1c",
   "semilla": 7
  },

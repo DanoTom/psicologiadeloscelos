@@ -6,7 +6,7 @@
 
 **Antes de mandarlas, revisá:** que no haya caras de frente, letras ni números inventados, pantallas con texto o manos raras.
 
-## El pañuelo de Otelo · «¿Por qué un detalle mínimo parece una prueba?»
+## El pañuelo de Otelo · «¿Por qué un detalle mínimo te convence de que te engañan?»
 
 `panuelo-de-otelo / othellos-handkerchief` · Carmesí profundo y dorado de vela.
 
@@ -18,7 +18,7 @@ A smartphone lying face up on a dark wooden table at night, its screen glowing s
 Cinematic documentary photograph, like a still from a high-end science explainer film: natural motivated light, 35mm lens, shallow depth of field, fine film grain, restrained colors, sharp detail on the subject. Vertical 2:3 (1024×1536), highest quality. No text, letters, numbers, logos or readable screens. No faces looking at the camera: people only from behind, in silhouette, out of focus, or just their hands. Keep the top third simple and darker (wall, sky, shadow) for on-screen text; main subject in the center or lower half.
 ```
 
-### `otelo_2` · La prueba imposible
+### `otelo_2` · La certeza imposible
 
 ```
 Close-up of an antique brass magnifying glass resting on dark crimson velvet, catching candlelight; under the lens there is nothing but empty fabric. Deep crimson and gold palette.

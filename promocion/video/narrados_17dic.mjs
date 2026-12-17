@@ -33,10 +33,10 @@ const mirada = {
 export const specs = {
   "panuelo-de-otelo": {
     ...otelo, id: "panuelo-de-otelo", lang: "es",
-    hook: "¿Por qué un detalle mínimo<br>parece <em>una prueba?</em>",
-    situation: ["Un mensaje que tarda.<br>Una sonrisa a un extraño.", "Shakespeare explicó<br>por qué <em>parece una prueba.</em>"],
+    hook: "¿Por qué un detalle<br>mínimo te convence<br><em>de que te engañan?</em>",
+    situation: ["Un mensaje que tarda.<br>Una sonrisa a un extraño.", "Shakespeare lo explicó<br><em>hace más de cuatro siglos.</em>"],
     steps: [
-      { label: "La prueba imposible", main: "Otelo exige verlo<br><em>con sus propios ojos.</em>", sub: "Pero la fidelidad de otra persona no se ve. Nadie puede mostrarla.", ...step("otelo", 2) },
+      { label: "La certeza imposible", main: "Otelo exige ver la traición<br><em>con sus propios ojos.</em>", sub: "Pero la fidelidad de otra persona no se ve. Nadie puede mostrarla.", ...step("otelo", 2) },
       { label: "El hueco", main: "Y cualquier resto<br><em>llena el hueco.</em>", sub: "En Otelo, un pañuelo caído al suelo.", ...step("otelo", 3) },
       { label: "El detalle real", main: "El detalle existe.<br><em>El crimen, no.</em>", sub: "Freud lo notó: el celoso ve gestos reales y los arranca de su contexto.", ...step("otelo", 4) },
     ],
@@ -55,22 +55,22 @@ export const specs = {
   },
   "la-mirada-de-otro": {
     ...mirada, id: "la-mirada-de-otro", lang: "es",
-    hook: "¿Por qué tu pareja<br>te atrae más<br><em>cuando alguien más la mira?</em>",
-    situation: ["En una fiesta,<br>alguien la mira con interés.", "Y de pronto,<br><em>brilla más.</em>"],
+    hook: "¿Por qué tu pareja<br>te atrae más<br><em>cuando alguien más<br>la mira?</em>",
+    situation: ["En una fiesta,<br>alguien la mira<br>con interés.", "Y de pronto,<br><em>brilla más.</em>"],
     steps: [
-      { label: "Un experimento de 1605", main: "Un marido le pide<br>a su mejor amigo<br><em>que intente seducir<br>a su esposa.</em>", sub: "Cervantes lo cuenta en el Quijote. Él quería probar su fidelidad.", ...step("mirada", 2) },
-      { label: "Lo que buscaba", main: "No buscaba una prueba.<br><em>Buscaba el deseo de otro.</em>", sub: "Necesitaba que otro la deseara para creer que ella valía la pena.", ...step("mirada", 3) },
+      { label: "Un experimento de 1605", main: "Un marido le pide<br>a su mejor amigo<br><em>que intente seducir<br>a su esposa.</em>", sub: "Cervantes lo cuenta en el Quijote. Él dice que es para comprobar si ella le es fiel.", ...step("mirada", 2) },
+      { label: "Lo que buscaba", main: "En el fondo,<br>no buscaba eso.<br><em>Buscaba el deseo de otro.</em>", sub: "Necesitaba que otro la deseara para creer que ella valía la pena.", ...step("mirada", 3) },
       { label: "El triángulo", main: "Casi nunca deseamos<br><em>en línea recta.</em>", sub: "René Girard lo mostró: deseamos a través de un tercero, cuya mirada confirma lo que vale.", ...step("mirada", 4) },
     ],
     closing: { kind: "idea", lines: ["La mirada de otro<br>es un reflector.", "Ilumina lo que la rutina<br><em>dejó en penumbra.</em>"], source: "Capítulo 2 · Nunca somos dos" },
   },
   "someone-elses-gaze": {
     ...mirada, id: "someone-elses-gaze", lang: "en",
-    hook: "Why does your partner<br>seem more attractive<br><em>when someone else is looking?</em>",
-    situation: ["At a party, someone<br>looks at them with interest.", "And suddenly,<br><em>they shine brighter.</em>"],
+    hook: "Why does your partner<br>seem more attractive<br><em>when someone else<br>is looking?</em>",
+    situation: ["At a party,<br>someone looks at them<br>with interest.", "And suddenly,<br><em>they shine brighter.</em>"],
     steps: [
-      { label: "An experiment from 1605", main: "A husband asks<br>his best friend<br><em>to seduce his wife.</em>", sub: "Cervantes tells it in Don Quixote. He wanted to test her fidelity.", ...step("mirada", 2) },
-      { label: "What he was after", main: "He didn’t want proof.<br><em>He wanted someone<br>else’s desire.</em>", sub: "He needed another man to want her before he could believe she was worth it.", ...step("mirada", 3) },
+      { label: "An experiment from 1605", main: "A husband asks<br>his best friend<br><em>to seduce his wife.</em>", sub: "Cervantes tells it in Don Quixote. He says it’s to find out if she’s faithful.", ...step("mirada", 2) },
+      { label: "What he was after", main: "Deep down,<br>that wasn’t it.<br><em>He wanted someone<br>else’s desire.</em>", sub: "He needed another man to want her before he could believe she was worth it.", ...step("mirada", 3) },
       { label: "The triangle", main: "We almost never desire<br><em>in a straight line.</em>", sub: "René Girard showed it: we desire through a third person, whose gaze confirms what something is worth.", ...step("mirada", 4) },
     ],
     closing: { kind: "idea", lines: ["Someone else’s gaze<br>is a spotlight.", "It lights up what routine<br><em>left in the shadows.</em>"], source: "Chapter 2 · Never Just Two" },

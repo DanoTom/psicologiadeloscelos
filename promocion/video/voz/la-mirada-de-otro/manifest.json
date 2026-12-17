@@ -24,14 +24,14 @@
   "semilla": 23
  },
  "u0": {
-  "text": "Cervantes lo cuenta en el Quijote. Él quería probar su fidelidad.",
-  "dur": 3.972,
+  "text": "Cervantes lo cuenta en el Quijote. Él dice que es para comprobar si ella le es fiel.",
+  "dur": 5.514,
   "voz": "b884156dbd1c",
-  "semilla": 7
+  "semilla": 23
  },
  "m1": {
-  "text": "No buscaba una prueba. Buscaba el deseo de otro.",
-  "dur": 3.345,
+  "text": "En el fondo, no buscaba eso. Buscaba el deseo de otro.",
+  "dur": 3.599,
   "voz": "b884156dbd1c",
   "semilla": 7
  },
