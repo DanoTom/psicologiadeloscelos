@@ -1,0 +1,68 @@
+{
+ "hook": {
+  "text": "¿Por qué tu pareja te atrae más cuando alguien más la mira?",
+  "dur": 3.003,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "s1": {
+  "text": "En una fiesta, alguien la mira con interés.",
+  "dur": 2.614,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "s2": {
+  "text": "Y de pronto, brilla más.",
+  "dur": 1.643,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "m0": {
+  "text": "Un marido le pide a su mejor amigo que intente seducir a su esposa.",
+  "dur": 3.817,
+  "voz": "b884156dbd1c",
+  "semilla": 23
+ },
+ "u0": {
+  "text": "Cervantes lo cuenta en el Quijote. Él quería probar su fidelidad.",
+  "dur": 3.972,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "m1": {
+  "text": "No buscaba una prueba. Buscaba el deseo de otro.",
+  "dur": 3.345,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "u1": {
+  "text": "Necesitaba que otro la deseara para creer que ella valía la pena.",
+  "dur": 3.417,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "m2": {
+  "text": "Casi nunca deseamos en línea recta.",
+  "dur": 2.223,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "u2": {
+  "text": "René Girard lo mostró: deseamos a través de un tercero, cuya mirada confirma lo que vale.",
+  "dur": 6.272,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "c": {
+  "text": "La mirada de otro es un reflector. Ilumina lo que la rutina dejó en penumbra.",
+  "dur": 4.541,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "fin": {
+  "text": "Psicología de las personas celosas. Está en Amazon.",
+  "dur": 3.775,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ }
+}

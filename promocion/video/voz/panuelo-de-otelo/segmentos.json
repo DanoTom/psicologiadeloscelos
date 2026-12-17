@@ -1,0 +1,49 @@
+{
+ "language": "Spanish",
+ "segments": [
+  {
+   "id": "hook",
+   "text": "¿Por qué un detalle mínimo parece una prueba?"
+  },
+  {
+   "id": "s1",
+   "text": "Un mensaje que tarda. Una sonrisa a un extraño."
+  },
+  {
+   "id": "s2",
+   "text": "Shakespeare explicó por qué parece una prueba."
+  },
+  {
+   "id": "m0",
+   "text": "Otelo exige verlo con sus propios ojos."
+  },
+  {
+   "id": "u0",
+   "text": "Pero la fidelidad de otra persona no se ve. Nadie puede mostrarla."
+  },
+  {
+   "id": "m1",
+   "text": "Y cualquier resto llena el hueco."
+  },
+  {
+   "id": "u1",
+   "text": "En Otelo, un pañuelo caído al suelo."
+  },
+  {
+   "id": "m2",
+   "text": "El detalle existe. El crimen, no."
+  },
+  {
+   "id": "u2",
+   "text": "Freud lo notó: el celoso ve gestos reales y los arranca de su contexto."
+  },
+  {
+   "id": "c",
+   "text": "No inventa el pañuelo. Inventa el crimen entero a partir del pañuelo."
+  },
+  {
+   "id": "fin",
+   "text": "Psicología de las personas celosas. Está en Amazon."
+  }
+ ]
+}

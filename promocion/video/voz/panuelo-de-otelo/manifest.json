@@ -1,0 +1,68 @@
+{
+ "hook": {
+  "text": "¿Por qué un detalle mínimo parece una prueba?",
+  "dur": 2.306,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "s1": {
+  "text": "Un mensaje que tarda. Una sonrisa a un extraño.",
+  "dur": 3.421,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "s2": {
+  "text": "Shakespeare explicó por qué parece una prueba.",
+  "dur": 2.336,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "m0": {
+  "text": "Otelo exige verlo con sus propios ojos.",
+  "dur": 2.255,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "u0": {
+  "text": "Pero la fidelidad de otra persona no se ve. Nadie puede mostrarla.",
+  "dur": 4.144,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "m1": {
+  "text": "Y cualquier resto llena el hueco.",
+  "dur": 1.735,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "u1": {
+  "text": "En Otelo, un pañuelo caído al suelo.",
+  "dur": 2.065,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "m2": {
+  "text": "El detalle existe. El crimen, no.",
+  "dur": 2.918,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "u2": {
+  "text": "Freud lo notó: el celoso ve gestos reales y los arranca de su contexto.",
+  "dur": 5.181,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "c": {
+  "text": "No inventa el pañuelo. Inventa el crimen entero a partir del pañuelo.",
+  "dur": 4.15,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "fin": {
+  "text": "Psicología de las personas celosas. Está en Amazon.",
+  "dur": 3.775,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ }
+}

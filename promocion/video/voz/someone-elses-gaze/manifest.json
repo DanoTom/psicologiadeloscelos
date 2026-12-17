@@ -1,0 +1,68 @@
+{
+ "hook": {
+  "text": "Why does your partner seem more attractive when someone else is looking?",
+  "dur": 3.625,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "s1": {
+  "text": "At a party, someone looks at them with interest.",
+  "dur": 2.696,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "s2": {
+  "text": "And suddenly, they shine brighter.",
+  "dur": 2.032,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "m0": {
+  "text": "A husband asks his best friend to seduce his wife.",
+  "dur": 2.897,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "u0": {
+  "text": "Cervantes tells it in Don Quixote. He wanted to test her fidelity.",
+  "dur": 4.398,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "m1": {
+  "text": "He didn’t want proof. He wanted someone else’s desire.",
+  "dur": 3.443,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "u1": {
+  "text": "He needed another man to want her before he could believe she was worth it.",
+  "dur": 3.7,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "m2": {
+  "text": "We almost never desire in a straight line.",
+  "dur": 2.504,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "u2": {
+  "text": "René Girard showed it: we desire through a third person, whose gaze confirms what something is worth.",
+  "dur": 5.847,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "c": {
+  "text": "Someone else’s gaze is a spotlight. It lights up what routine left in the shadows.",
+  "dur": 5.495,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "fin": {
+  "text": "Inside the Psychology of Jealous People. Available on Amazon.",
+  "dur": 4.018,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ }
+}

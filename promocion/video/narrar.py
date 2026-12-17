@@ -10,7 +10,9 @@
 #
 # La voz: promocion/video/voz/referencia.wav (unos 15 segundos) y referencia.txt (lo que dice). Salió
 # del modelo VoiceDesign de Qwen3-TTS («narrador cálido de documental, acento latinoamericano neutro») y
-# se bajó un semitono para darle más profundidad. Daniel la eligió el 9 de diciembre de 2026.
+# se bajó un semitono para darle más profundidad. Daniel la eligió el 9 de diciembre de 2026. La voz en
+# inglés (referencia_en.wav) se hizo el 17 de diciembre con la misma descripción en inglés («neutral
+# American English accent»), semilla 11; ya salió algo más grave (unos 100 Hz), así que no se bajó.
 #
 # Entorno, una vez por sesión (unos 5 minutos; corre en CPU, unas 5 veces la duración del audio):
 #   uv venv -p python3.11 ~/.voz
@@ -49,7 +51,9 @@ def main():
     redo = set(args[args.index("--rehacer") + 1].split(",")) if "--rehacer" in args else set()
     seed = int(args[args.index("--semilla") + 1]) if "--semilla" in args else 7
     spec = json.loads((d / "segmentos.json").read_text())
-    ref_wav, ref_txt = VOZ / "referencia.wav", (VOZ / "referencia.txt").read_text().strip()
+    # One reference voice per language: referencia.wav (Spanish, A1) and referencia_en.wav (English).
+    suf = "_en" if spec.get("language") == "English" else ""
+    ref_wav, ref_txt = VOZ / f"referencia{suf}.wav", (VOZ / f"referencia{suf}.txt").read_text().strip()
     ref_id = hashlib.sha1(ref_wav.read_bytes() + ref_txt.encode()).hexdigest()[:12]
     man_path = d / "manifest.json"
     man = json.loads(man_path.read_text()) if man_path.exists() else {}

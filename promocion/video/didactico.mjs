@@ -28,6 +28,11 @@
 //
 // Final: sin `endCard`, la tapa del libro de Daniel. Con `endCard` ({ title, author, year, note }),
 // una tarjeta tipográfica para recomendar un libro de otro autor, sin tapa ni disponibilidad.
+// Con `autor: false` (lo pidió Daniel el 17 de diciembre para los narrados), ni la voz ni el texto
+// del final dicen su nombre: solo el título del libro y que está en Amazon.
+//
+// Música de fondo desde un archivo: `fondo: { file, gain }` (ruta desde la raíz del repo). Entra y
+// sale con un fundido y baja sola cuando habla la voz.
 //
 // Uso, en un archivo de composición:
 //   import { didactico } from "./didactico.mjs";
@@ -83,7 +88,9 @@ export function didactico(spec) {
     const follow = spec.follow || (lang === "en" ? "Follow for more." : "Sígueme para más.");
     seg_("fin", spec.endCard
       ? `${speak(spec.endCard.title)}, ${lang === "en" ? "by" : "de"} ${spec.endCard.author}. ${follow}`
-      : lang === "en" ? `${B.title}, by Daniel Tommasi. It's on Amazon.` : `${B.title}, de Daniel Tommasi. Está en Amazon.`);
+      : spec.autor === false
+        ? (lang === "en" ? `${B.title}. Available on Amazon.` : `${B.title}. Está en Amazon.`)
+        : lang === "en" ? `${B.title}, by Daniel Tommasi. It's on Amazon.` : `${B.title}, de Daniel Tommasi. Está en Amazon.`);
   }
   const vdir = join(ROOT, "promocion/video/voz", spec.id);
   let man = {};
@@ -295,7 +302,7 @@ export function didactico(spec) {
     <div id="bk" class="abs persp" style="left:${520 - bkg.w / 2 + 16}px;top:220px;width:${bkg.w}px;height:${bkg.h}px">${bkg.html}</div>
     <div class="t" style="top:${220 + bkg.h + 64}px;text-align:center">
       <p id="e1" class="serif" style="font-style:italic;font-size:46px;line-height:1.25;color:${C.soft};opacity:0">${B.ledeBr}</p>
-      <p id="e2" class="kicker" style="margin-top:32px;font-size:23px;letter-spacing:.24em;color:${C.muted};opacity:0">Daniel Tommasi · ${B.role}</p>
+      <p id="e2" class="kicker" style="margin-top:32px;font-size:23px;letter-spacing:.24em;color:${C.muted};opacity:0">${spec.autor === false ? (lang === "en" ? "Available on Amazon" : "Disponible en Amazon") : `Daniel Tommasi · ${B.role}`}</p>
       <p id="e3" class="kicker" style="margin-top:14px;font-size:23px;letter-spacing:.24em;color:${C.muted};opacity:0">${spec.avail || (lang === "en" ? "Paperback · Kindle · Kindle Unlimited" : "Tapa blanda · Kindle · Kindle Unlimited")}</p>
       <p id="e4" class="serif" style="margin-top:56px;font-size:44px;line-height:1.2;color:${C.emOnDark};opacity:0">${spec.follow || (lang === "en" ? "Follow for more psychology of jealousy" : "Sígueme para más psicología de los celos")}</p>
     </div>`;
@@ -481,5 +488,6 @@ window.scene = function (t) {
     writeFileSync(join(vdir, "segmentos.json"), JSON.stringify({ language: lang === "en" ? "English" : "Spanish", segments: segs }, null, 1) + "\n");
     voice = { pending, dir: vdir, cues: segs.map((sg) => ({ id: sg.id, at: vstart[sg.id], file: join(vdir, sg.id + ".wav") })) };
   }
-  return { id: spec.id, lang, duration, keys, sounds, music, body, voice };
+  const bed = spec.fondo ? { file: join(ROOT, spec.fondo.file), gain: spec.fondo.gain ?? 0.22 } : null;
+  return { id: spec.id, lang, duration, keys, sounds, music, body, voice, bed };
 }

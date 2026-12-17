@@ -1,0 +1,68 @@
+{
+ "hook": {
+  "text": "Why does a tiny detail feel like proof?",
+  "dur": 2.558,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "s1": {
+  "text": "A text that takes too long. A smile at a stranger.",
+  "dur": 3.756,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "s2": {
+  "text": "Shakespeare explained why it feels like proof.",
+  "dur": 2.59,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "m0": {
+  "text": "Othello demands to see it with his own eyes.",
+  "dur": 2.563,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "u0": {
+  "text": "But another person’s fidelity can’t be seen. Nobody can show it.",
+  "dur": 4.099,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "m1": {
+  "text": "So any scrap fills the gap.",
+  "dur": 2.033,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "u1": {
+  "text": "In Othello, a handkerchief dropped on the floor.",
+  "dur": 2.542,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "m2": {
+  "text": "The detail is real. The crime is not.",
+  "dur": 2.589,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "u2": {
+  "text": "Freud noticed it: jealous people see real gestures and tear them out of context.",
+  "dur": 5.51,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "c": {
+  "text": "They don’t invent the handkerchief. They invent the entire crime out of the handkerchief.",
+  "dur": 4.713,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "fin": {
+  "text": "Inside the Psychology of Jealous People. Available on Amazon.",
+  "dur": 4.018,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "language": "English",
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Why does a tiny detail feel like proof?"
+  },
+  {
+   "id": "s1",
+   "text": "A text that takes too long. A smile at a stranger."
+  },
+  {
+   "id": "s2",
+   "text": "Shakespeare explained why it feels like proof."
+  },
+  {
+   "id": "m0",
+   "text": "Othello demands to see it with his own eyes."
+  },
+  {
+   "id": "u0",
+   "text": "But another person’s fidelity can’t be seen. Nobody can show it."
+  },
+  {
+   "id": "m1",
+   "text": "So any scrap fills the gap."
+  },
+  {
+   "id": "u1",
+   "text": "In Othello, a handkerchief dropped on the floor."
+  },
+  {
+   "id": "m2",
+   "text": "The detail is real. The crime is not."
+  },
+  {
+   "id": "u2",
+   "text": "Freud noticed it: jealous people see real gestures and tear them out of context."
+  },
+  {
+   "id": "c",
+   "text": "They don’t invent the handkerchief. They invent the entire crime out of the handkerchief."
+  },
+  {
+   "id": "fin",
+   "text": "Inside the Psychology of Jealous People. Available on Amazon."
+  }
+ ]
+}

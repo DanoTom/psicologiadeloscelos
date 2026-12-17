@@ -108,6 +108,19 @@ if (!preview) {
       execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", wav, ...cv.flatMap((c) => ["-i", c.file]), "-filter_complex", graph, mixed]);
       wav = mixed;
     }
+    if (comp.bed) {
+      // A music bed from a file: looped to the length, faded in and out, and ducked under the voice.
+      const bedded = join(tmp, `${comp.id}${suffix}_fondo.wav`);
+      const D = comp.duration;
+      const graph = [
+        `[1]aresample=44100,aformat=channel_layouts=stereo,atrim=0:${D},afade=t=in:d=1.2,afade=t=out:st=${Math.max(0, D - 2)}:d=2,volume=${comp.bed.gain}[bed]`,
+        `[0]aformat=channel_layouts=stereo,asplit[m][sc]`,
+        `[bed][sc]sidechaincompress=threshold=0.04:ratio=5:attack=30:release=500[bd]`,
+        `[m][bd]amix=inputs=2:normalize=0:duration=first`,
+      ].join(";");
+      execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", wav, "-stream_loop", "-1", "-i", comp.bed.file, "-filter_complex", graph, bedded]);
+      wav = bedded;
+    }
     const out = join(outDir, `${comp.id}${suffix}.mp4`);
     execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", silent, "-i", wav, "-c:v", "copy",
       "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "44100", "-c:a", "aac", "-b:a", "160k",

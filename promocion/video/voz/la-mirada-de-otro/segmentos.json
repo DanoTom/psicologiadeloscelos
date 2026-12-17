@@ -1,0 +1,49 @@
+{
+ "language": "Spanish",
+ "segments": [
+  {
+   "id": "hook",
+   "text": "¿Por qué tu pareja te atrae más cuando alguien más la mira?"
+  },
+  {
+   "id": "s1",
+   "text": "En una fiesta, alguien la mira con interés."
+  },
+  {
+   "id": "s2",
+   "text": "Y de pronto, brilla más."
+  },
+  {
+   "id": "m0",
+   "text": "Un marido le pide a su mejor amigo que intente seducir a su esposa."
+  },
+  {
+   "id": "u0",
+   "text": "Cervantes lo cuenta en el Quijote. Él quería probar su fidelidad."
+  },
+  {
+   "id": "m1",
+   "text": "No buscaba una prueba. Buscaba el deseo de otro."
+  },
+  {
+   "id": "u1",
+   "text": "Necesitaba que otro la deseara para creer que ella valía la pena."
+  },
+  {
+   "id": "m2",
+   "text": "Casi nunca deseamos en línea recta."
+  },
+  {
+   "id": "u2",
+   "text": "René Girard lo mostró: deseamos a través de un tercero, cuya mirada confirma lo que vale."
+  },
+  {
+   "id": "c",
+   "text": "La mirada de otro es un reflector. Ilumina lo que la rutina dejó en penumbra."
+  },
+  {
+   "id": "fin",
+   "text": "Psicología de las personas celosas. Está en Amazon."
+  }
+ ]
+}
