@@ -1,6 +1,12 @@
 # Pinterest v2: prueba de formatos (propuesta, 18 dic 2026)
 
-Estado: **propuesta, sin aprobar.** Nada de esto cambia el calendario, los tableros ni la tarea de los martes hasta que Daniel dé el OK.
+Estado: **aprobada por Daniel el 18 de diciembre.** Arranca el martes 22.
+
+- **Tableros:** los dos nuevos ya están creados.
+- **Publicación:** martes (9:37) y viernes (9:41).
+- **Pines de las semanas 1 y 2:** están en `v2/`, con datos en `v2/pines_v2.mjs` y fichas en `v2/fichas_v2_es.md` y `v2/fichas_v2_en.md`.
+- **Calendario:** en `publicados.md`.
+- **Semanas 3 y 4:** las arma la sesión del martes 29 de diciembre.
 
 Maquetas en `promocion/pinterest/prueba_v2/` (solo en español por ahora; no son piezas finales):
 
