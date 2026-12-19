@@ -1,0 +1,14 @@
+{
+  "lang": "es",
+  "pdf": "build/psicologia_de_las_personas_celosas_kdp_print.pdf",
+  "hook_img": "promocion/tiktok/es/imagenes/barthes_1.jpg",
+  "cover": "aplus/src/front_es.jpg",
+  "out_dir": "promocion/tiktok/es/carruseles/rival-en-el-pasado",
+  "slug": "rival-en-el-pasado",
+  "pages": [
+    {"page": 87, "opening": true, "highlight": ""},
+    {"page": 88, "highlight": "A esta forma particular de malestar los psicólogos la llaman celos retrospectivos."},
+    {"page": 91, "highlight": "Lo que lastima de verdad es la herida de descubrir que lo que compartimos hoy no inaugura el mundo"},
+    {"page": 92, "highlight": "Hoy ese pasado quedó indexado, fechado y disponible las veinticuatro horas a dos toques de distancia."}
+  ]
+}

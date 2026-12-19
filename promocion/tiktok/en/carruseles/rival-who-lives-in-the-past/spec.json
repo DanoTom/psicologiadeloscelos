@@ -1,0 +1,14 @@
+{
+  "lang": "en",
+  "pdf": "build/inside_the_psychology_of_jealous_people_kdp_print.pdf",
+  "hook_img": "promocion/tiktok/es/imagenes/barthes_1.jpg",
+  "cover": "aplus/src/front_en.jpg",
+  "out_dir": "promocion/tiktok/en/carruseles/rival-who-lives-in-the-past",
+  "slug": "rival-who-lives-in-the-past",
+  "pages": [
+    {"page": 87, "opening": true, "highlight": ""},
+    {"page": 88, "highlight": "Psychologists call this particular ache retroactive jealousy."},
+    {"page": 91, "highlight": "What really bruises is discovering that what the two of you share does not invent the world from scratch"},
+    {"page": 92, "highlight": "Today that past sits indexed, time-stamped, and waiting around the clock two taps away."}
+  ]
+}
