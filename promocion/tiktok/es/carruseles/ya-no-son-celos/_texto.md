@@ -1,18 +1,18 @@
 # Carrusel «Ya no son celos: es control» · sábado 26 de diciembre, 13 h
 
-Gancho de tipo «lista», capítulo 7. Los textos se escriben en TikTok con la letra básica (blanca; si no se lee, con fondo), así se ve nativo.
+Gancho de tipo «lista», capítulo 7. Los textos de la foto 1 y de la última ya vienen escritos en las fotos: no escribas nada encima en TikTok.
 
 ## Fotos, en este orden
 
-1. `ya-no-son-celos_1.jpg`: foto del gancho. Es una foto hecha con IA.
+1. `ya-no-son-celos_1.jpg`: foto del gancho, con el gancho escrito. Es una foto hecha con IA.
 2. `ya-no-son-celos_2.jpg`: «Conviene mirar de frente las señales que indican que unos celos ya cruzaron hacia un terreno peligroso.» / «El aislamiento progresivo respecto de familia y amistades, el control de dispositivos, dinero o…» / «Ningún pasado difícil, ningún trauma de apego y ninguna herida de infancia otorgan derecho a vigilar, aislar,…» (pág. 128)
-3. `ya-no-son-celos_3.jpg`: la tapa.
+3. `ya-no-son-celos_3.jpg`: la tapa, con el cierre escrito.
 
-## Texto en la foto 1 (el gancho)
+## Texto de la foto 1 (ya está en la foto)
 
 5 señales de que ya no son celos: es control
 
-## Texto en la foto 3
+## Texto de la foto 3 (ya está en la foto)
 
 Se llama «Psicología de las personas celosas» y está en Amazon
 

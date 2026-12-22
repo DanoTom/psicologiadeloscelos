@@ -1,11 +1,12 @@
 """Carruseles de fotos para TikTok con páginas reales del libro (receta «slideshow»).
 
 Lee promocion/tiktok/carruseles/plan.json y, para cada carrusel y cada idioma, arma a 1080×1920:
-  1. la foto del gancho, sin texto (el gancho se escribe en TikTok con la letra básica);
+  1. la foto del gancho, con el gancho ya escrito encima (letra sans blanca con sombra, como la de
+     TikTok; Daniel pidió el 22 de diciembre que los textos vinieran en las fotos);
   2. si se pide, la página de apertura del capítulo;
   3. las páginas del PDF impreso donde están las frases de «find», con esas frases resaltadas
      (las páginas se encuentran solas; una frase puede cruzar de página);
-  4. la tapa (el cierre también se escribe en TikTok).
+  4. la tapa, con el cierre escrito arriba.
 Escribe además el _texto.md de cada carrusel y el calendario con la tabla de resultados.
 
 Uso: python3 promocion/tiktok/carruseles.py [slug-es …]   (sin argumentos, todos)
@@ -14,7 +15,7 @@ import json, re, subprocess, sys, tempfile, unicodedata
 from datetime import date
 from html import unescape
 from pathlib import Path
-from PIL import Image, ImageChops, ImageDraw, ImageFilter
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parents[2]
 PLAN = ROOT / "promocion/tiktok/carruseles/plan.json"
@@ -31,6 +32,7 @@ PINNED = {"es": "El libro: «Psicología de las personas celosas». En Amazon, e
 CLOSE = {"es": "Está en Amazon, en tapa blanda y Kindle, incluido en Kindle Unlimited.",
          "en": "On Amazon, in paperback and Kindle, included in Kindle Unlimited."}
 TIME = {"es": "13 h", "en": "14 h"}
+FONT = "/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf"
 
 
 def norm(s):
@@ -120,19 +122,67 @@ def page_slide(book, n, marks, is_opening, tmp):
     return on_background(img, width, 110)
 
 
-def hook_slide(path):
+def wrap(d, text, font, maxw):
+    lines, cur = [], ""
+    for w in text.split():
+        t = (cur + " " + w).strip()
+        if not cur or d.textlength(t, font=font) <= maxw:
+            cur = t
+        else:
+            lines.append(cur)
+            cur = w
+    return lines + [cur]
+
+
+def balanced(d, text, font, maxw):
+    """The same number of lines as at full width, but as even as possible (no word left alone)."""
+    lines, w = wrap(d, text, font, maxw), maxw
+    while w > maxw * 0.55:
+        shorter = wrap(d, text, font, w - 10)
+        if len(shorter) > len(lines):
+            break
+        lines, w = shorter, w - 10
+    return lines
+
+
+def overlay(im, text, cy, size, maxw=860):
+    """Centered white text with a soft shadow, like TikTok's classic text: readable on light photos too.
+    It stays clear of TikTok's buttons (right edge) and of the caption (bottom fifth)."""
+    font = ImageFont.truetype(FONT, size)
+    im = im.convert("RGBA")
+    d = ImageDraw.Draw(im)
+    lines = balanced(d, text, font, maxw)
+    lh = round(size * 1.24)
+    y0 = cy - lh * len(lines) // 2
+    pos = [((W - d.textlength(l, font=font)) / 2, y0 + i * lh, l) for i, l in enumerate(lines)]
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    sd = ImageDraw.Draw(sh)
+    for x, y, l in pos:
+        sd.text((x, y + 4), l, font=font, fill=(0, 0, 0, 230), stroke_width=10, stroke_fill=(0, 0, 0, 150))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
+    d = ImageDraw.Draw(im)
+    for x, y, l in pos:
+        d.text((x, y), l, font=font, fill=(255, 255, 255), stroke_width=2, stroke_fill=(20, 20, 20))
+    return im.convert("RGB")
+
+
+def hook_slide(path, text):
     im = Image.open(ROOT / path).convert("RGB")
     r = max(W / im.width, H / im.height)
     im = im.resize((round(im.width * r), round(im.height * r)), Image.LANCZOS)
     x, y = (im.width - W) // 2, (im.height - H) // 2
-    return im.crop((x, y, x + W, y + H))
+    return overlay(im.crop((x, y, x + W, y + H)), text, 760, 70)
+
+
+def cover_slide(lang):
+    return overlay(on_background(Image.open(ROOT / COVER[lang]).convert("RGB"), 600, 560), CTA[lang], 390, 60)
 
 
 def build(c, lang, book, tmp):
     p = c[lang]
     out = ROOT / f"promocion/tiktok/{lang}/carruseles/{p['slug']}"
     out.mkdir(parents=True, exist_ok=True)
-    slides = [hook_slide(c["img"])]
+    slides = [hook_slide(c["img"], p["hook"])]
     pages = []  # [página, marcas, es_apertura, frases], en orden de lectura
     if c.get("opening"):
         pages.append([book.opening(c["chapter"]), [], True, []])
@@ -149,7 +199,7 @@ def build(c, lang, book, tmp):
                 item[3].append(sentence)
     for n, marks, op, _ in pages:
         slides.append(page_slide(book, n, marks, op, tmp))
-    slides.append(on_background(Image.open(ROOT / COVER[lang]).convert("RGB"), 700, 330))
+    slides.append(cover_slide(lang))
     for old in out.glob(f"{p['slug']}_*.jpg"):
         old.unlink()
     names = []
@@ -186,16 +236,16 @@ def write_texto(c, lang, names, pages, out):
     es = lang == "es"
     q = ("«", "»") if es else ("“", "”")
     L = [f"# {'Carrusel' if es else 'Carousel'} {q[0]}{p['title']}{q[1]} · {when(c, lang)}", "",
-         (f"Gancho de tipo «{c['type']}», capítulo {c['chapter']}. Los textos se escriben en TikTok con la letra básica "
-          "(blanca; si no se lee, con fondo), así se ve nativo." if es else
-          f"Hook type: {c['type_en']}, chapter {c['chapter']}. The texts are typed in TikTok with the basic font "
-          "(white; with a background if it's hard to read), so it looks native."), "",
+         (f"Gancho de tipo «{c['type']}», capítulo {c['chapter']}. Los textos de la foto 1 y de la última ya vienen "
+          "escritos en las fotos: no escribas nada encima en TikTok." if es else
+          f"Hook type: {c['type_en']}, chapter {c['chapter']}. The texts on the first and last photos are already "
+          "in the images: don't type anything over them in TikTok."), "",
          "## " + ("Fotos, en este orden" if es else "Photos, in this order"), ""]
     for i, n in enumerate(names, 1):
         if i == 1:
-            what = "foto del gancho. Es una foto hecha con IA." if es else "hook photo. It's an AI-made photo."
+            what = "foto del gancho, con el gancho escrito. Es una foto hecha con IA." if es else "hook photo, with the hook on it. It's an AI-made photo."
         elif i == len(names):
-            what = "la tapa." if es else "the cover."
+            what = "la tapa, con el cierre escrito." if es else "the cover, with the closing line on it."
         else:
             pg, _, op, sents = pages[i - 2]
             if op:
@@ -204,8 +254,8 @@ def write_texto(c, lang, names, pages, out):
                 what = " / ".join(f"{q[0]}{short(x)}{q[1]}" for x in sents) or ("sigue la frase anterior." if es else "continues the previous sentence.")
             what += f" (pág. {pg})" if es else f" (p. {pg})"
         L.append(f"{i}. `{n}`: {what}")
-    L += ["", "## " + ("Texto en la foto 1 (el gancho)" if es else "Text on photo 1 (the hook)"), "", p["hook"], "",
-          "## " + (f"Texto en la foto {len(names)}" if es else f"Text on photo {len(names)}"), "", CTA[lang], "",
+    L += ["", "## " + ("Texto de la foto 1 (ya está en la foto)" if es else "Text on photo 1 (already in the photo)"), "", p["hook"], "",
+          "## " + (f"Texto de la foto {len(names)} (ya está en la foto)" if es else f"Text on photo {len(names)} (already in the photo)"), "", CTA[lang], "",
           "## " + ("Descripción" if es else "Caption"), "", caption(p, lang), "",
           "## " + ("Comentario fijado" if es else "Pinned comment"), "", PINNED[lang], "",
           "## " + ("Al subir" if es else "When uploading"), ""]

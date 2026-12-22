@@ -1,21 +1,21 @@
 # Carrusel «Amar sin garantías» · jueves 24 de diciembre, 13 h
 
-Gancho de tipo «título», capítulo 8. Los textos se escriben en TikTok con la letra básica (blanca; si no se lee, con fondo), así se ve nativo.
+Gancho de tipo «título», capítulo 8. Los textos de la foto 1 y de la última ya vienen escritos en las fotos: no escribas nada encima en TikTok.
 
 ## Fotos, en este orden
 
-1. `amar-sin-garantias_1.jpg`: foto del gancho. Es una foto hecha con IA.
+1. `amar-sin-garantias_1.jpg`: foto del gancho, con el gancho escrito. Es una foto hecha con IA.
 2. `amar-sin-garantias_2.jpg`: comienzo del capítulo 8. (pág. 133)
 3. `amar-sin-garantias_3.jpg`: «Quien ama sabe que siempre existe la posibilidad real de salir lastimado, decepcionado o dejado atrás.» (pág. 146)
 4. `amar-sin-garantias_4.jpg`: «Esa persona, además, nunca te pertenece.» (pág. 150)
 5. `amar-sin-garantias_5.jpg`: «Le entregamos una parte de nuestra tranquilidad a alguien que conserva las llaves de su propia puerta.» (pág. 151)
-6. `amar-sin-garantias_6.jpg`: la tapa.
+6. `amar-sin-garantias_6.jpg`: la tapa, con el cierre escrito.
 
-## Texto en la foto 1 (el gancho)
+## Texto de la foto 1 (ya está en la foto)
 
 Este es un capítulo real de un libro de psicología: «Amar sin garantías»
 
-## Texto en la foto 6
+## Texto de la foto 6 (ya está en la foto)
 
 Se llama «Psicología de las personas celosas» y está en Amazon
 

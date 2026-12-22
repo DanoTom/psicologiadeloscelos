@@ -1,19 +1,19 @@
 # Carousel “Making Them Jealous” · Friday, December 25, 2 p.m. (Argentina)
 
-Hook type: “I didn't know…”, chapter 2. The texts are typed in TikTok with the basic font (white; with a background if it's hard to read), so it looks native.
+Hook type: “I didn't know…”, chapter 2. The texts on the first and last photos are already in the images: don't type anything over them in TikTok.
 
 ## Photos, in this order
 
-1. `making-them-jealous_1.jpg`: hook photo. It's an AI-made photo.
+1. `making-them-jealous_1.jpg`: hook photo, with the hook on it. It's an AI-made photo.
 2. `making-them-jealous_2.jpg`: “She isn’t lying, the text is real, yet she rations the details with careful timing.” / “The problem is that staged jealousy works like a loan with ruinous interest rates.” (p. 51)
 3. `making-them-jealous_3.jpg`: “Turned into a regular habit, it rots the ground beneath the couple.” (p. 52)
-4. `making-them-jealous_4.jpg`: the cover.
+4. `making-them-jealous_4.jpg`: the cover, with the closing line on it.
 
-## Text on photo 1 (the hook)
+## Text on photo 1 (already in the photo)
 
 I didn't know making them jealous so they'd value me would cost me this much
 
-## Text on photo 4
+## Text on photo 4 (already in the photo)
 
 It's called Inside the Psychology of Jealous People, and it's on Amazon
 

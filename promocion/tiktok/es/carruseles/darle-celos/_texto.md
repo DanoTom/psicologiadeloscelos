@@ -1,19 +1,19 @@
 # Carrusel «Darle celos» · viernes 25 de diciembre, 13 h
 
-Gancho de tipo «no sabía que…», capítulo 2. Los textos se escriben en TikTok con la letra básica (blanca; si no se lee, con fondo), así se ve nativo.
+Gancho de tipo «no sabía que…», capítulo 2. Los textos de la foto 1 y de la última ya vienen escritos en las fotos: no escribas nada encima en TikTok.
 
 ## Fotos, en este orden
 
-1. `darle-celos_1.jpg`: foto del gancho. Es una foto hecha con IA.
+1. `darle-celos_1.jpg`: foto del gancho, con el gancho escrito. Es una foto hecha con IA.
 2. `darle-celos_2.jpg`: «No inventa nada, el mensaje existió, pero dosifica la información con precisión quirúrgica.» / «El problema con esa estrategia es que funciona como un préstamo con intereses impagables.» (pág. 49)
 3. `darle-celos_3.jpg`: «Cuando se convierte en recurso habitual, pudre el suelo que pisa.» (pág. 50)
-4. `darle-celos_4.jpg`: la tapa.
+4. `darle-celos_4.jpg`: la tapa, con el cierre escrito.
 
-## Texto en la foto 1 (el gancho)
+## Texto de la foto 1 (ya está en la foto)
 
 No sabía que darle celos para que me valore me iba a salir tan caro
 
-## Texto en la foto 4
+## Texto de la foto 4 (ya está en la foto)
 
 Se llama «Psicología de las personas celosas» y está en Amazon
 

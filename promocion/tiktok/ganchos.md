@@ -5,7 +5,7 @@ Sale del video sobre promoción de libros que mandó Daniel el 19 de diciembre. 
 - **El gancho es lo único que hay que pensar.** Es la primera línea, en la primera foto.
 - **La primera foto acompaña al gancho, no es el libro.**
 - **Después, páginas reales y, al final, la tapa** con un cierre dicho como lo diría una persona: «Se llama … y está en Amazon».
-- **El texto se escribe en TikTok** con la letra básica.
+- **El texto va escrito en la foto**, en letra sans blanca con sombra, parecida a la de TikTok (Daniel lo pidió el 22 de diciembre, para no tener que tipearlo al subir).
 - **Lo que vende es que la persona piense «eso me pasa a mí» o «se lo tengo que mandar a alguien».**
 - **Se aprende probando muchos ganchos.** Un mismo carrusel se puede volver a subir con otro gancho para comparar.
 

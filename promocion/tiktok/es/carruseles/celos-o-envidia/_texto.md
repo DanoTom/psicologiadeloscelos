@@ -1,20 +1,20 @@
 # Carrusel «¿Celos o envidia?» · domingo 27 de diciembre, 13 h
 
-Gancho de tipo «lista», capítulo 3. Los textos se escriben en TikTok con la letra básica (blanca; si no se lee, con fondo), así se ve nativo.
+Gancho de tipo «lista», capítulo 3. Los textos de la foto 1 y de la última ya vienen escritos en las fotos: no escribas nada encima en TikTok.
 
 ## Fotos, en este orden
 
-1. `celos-o-envidia_1.jpg`: foto del gancho. Es una foto hecha con IA.
+1. `celos-o-envidia_1.jpg`: foto del gancho, con el gancho escrito. Es una foto hecha con IA.
 2. `celos-o-envidia_2.jpg`: «Los celos miran el vínculo amenazado.» / «La envidia mira la ventaja del otro y pregunta por qué él sí y yo no.» (pág. 59)
 3. `celos-o-envidia_3.jpg`: «La envidia no odia lo malo.» / «Odia lo bueno precisamente porque pertenece a otro.» (pág. 60)
 4. `celos-o-envidia_4.jpg`: «Otras veces, más frecuentes y menos habladas, la envidia apunta directamente hacia la propia pareja.» (pág. 61)
-5. `celos-o-envidia_5.jpg`: la tapa.
+5. `celos-o-envidia_5.jpg`: la tapa, con el cierre escrito.
 
-## Texto en la foto 1 (el gancho)
+## Texto de la foto 1 (ya está en la foto)
 
 3 señales de que no son celos sino envidia. La 3 me sorprendió
 
-## Texto en la foto 5
+## Texto de la foto 5 (ya está en la foto)
 
 Se llama «Psicología de las personas celosas» y está en Amazon
 

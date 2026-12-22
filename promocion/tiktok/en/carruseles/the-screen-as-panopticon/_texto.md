@@ -1,20 +1,20 @@
 # Carousel “The Screen as Panopticon” · Wednesday, December 30, 2 p.m. (Argentina)
 
-Hook type: chapter title, chapter 6. The texts are typed in TikTok with the basic font (white; with a background if it's hard to read), so it looks native.
+Hook type: chapter title, chapter 6. The texts on the first and last photos are already in the images: don't type anything over them in TikTok.
 
 ## Photos, in this order
 
-1. `the-screen-as-panopticon_1.jpg`: hook photo. It's an AI-made photo.
+1. `the-screen-as-panopticon_1.jpg`: hook photo, with the hook on it. It's an AI-made photo.
 2. `the-screen-as-panopticon_2.jpg`: opening of chapter 6. (p. 101)
 3. `the-screen-as-panopticon_3.jpg`: “Tokunaga gave this habit its formal name: interpersonal electronic surveillance.” / “Platforms built as social networking sites quietly morphed into social surveillance tools.” (p. 105)
 4. `the-screen-as-panopticon_4.jpg`: “The week after a couple swaps passwords or turns on GPS tracking, anxiety settles for a short stretch, then…” (p. 110)
-5. `the-screen-as-panopticon_5.jpg`: the cover.
+5. `the-screen-as-panopticon_5.jpg`: the cover, with the closing line on it.
 
-## Text on photo 1 (the hook)
+## Text on photo 1 (already in the photo)
 
 This is a real chapter title from a psychology book: “The Screen as Panopticon”
 
-## Text on photo 5
+## Text on photo 5 (already in the photo)
 
 It's called Inside the Psychology of Jealous People, and it's on Amazon
 

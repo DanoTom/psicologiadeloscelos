@@ -1,19 +1,19 @@
 # Carousel “It's Not Jealousy, It's Control” · Saturday, December 26, 2 p.m. (Argentina)
 
-Hook type: list, chapter 7. The texts are typed in TikTok with the basic font (white; with a background if it's hard to read), so it looks native.
+Hook type: list, chapter 7. The texts on the first and last photos are already in the images: don't type anything over them in TikTok.
 
 ## Photos, in this order
 
-1. `its-control_1.jpg`: hook photo. It's an AI-made photo.
+1. `its-control_1.jpg`: hook photo, with the hook on it. It's an AI-made photo.
 2. `its-control_2.jpg`: “The warning signs that jealousy has crossed into dangerous territory are clear and unmistakable.” / “Progressive isolation from family and friends, policing of devices, money, or movement, relentless…” (p. 125)
 3. `its-control_3.jpg`: “No painful upbringing, no attachment wound, and no past betrayal gives anyone the right to track, isolate,…” (p. 126)
-4. `its-control_4.jpg`: the cover.
+4. `its-control_4.jpg`: the cover, with the closing line on it.
 
-## Text on photo 1 (the hook)
+## Text on photo 1 (already in the photo)
 
 5 signs it isn't jealousy anymore: it's control
 
-## Text on photo 4
+## Text on photo 4 (already in the photo)
 
 It's called Inside the Psychology of Jealous People, and it's on Amazon
 

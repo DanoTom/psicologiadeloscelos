@@ -1,19 +1,19 @@
 # Carrusel «Confiar más en 2027» · jueves 31 de diciembre, 13 h
 
-Gancho de tipo «temporada», capítulo 8. Los textos se escriben en TikTok con la letra básica (blanca; si no se lee, con fondo), así se ve nativo.
+Gancho de tipo «temporada», capítulo 8. Los textos de la foto 1 y de la última ya vienen escritos en las fotos: no escribas nada encima en TikTok.
 
 ## Fotos, en este orden
 
-1. `confiar-en-2027_1.jpg`: foto del gancho. Es una foto hecha con IA.
+1. `confiar-en-2027_1.jpg`: foto del gancho, con el gancho escrito. Es una foto hecha con IA.
 2. `confiar-en-2027_2.jpg`: «Esa confianza tiene además una dirección precisa en el tiempo.» / «Se construye hacia adelante, nunca auditando hacia atrás.» (pág. 146)
 3. `confiar-en-2027_3.jpg`: «El miedo sigue visitándola alguna tarde, pero dejó de tener llave propia.» (pág. 147)
-4. `confiar-en-2027_4.jpg`: la tapa.
+4. `confiar-en-2027_4.jpg`: la tapa, con el cierre escrito.
 
-## Texto en la foto 1 (el gancho)
+## Texto de la foto 1 (ya está en la foto)
 
 Si tu propósito para 2027 es confiar más, empieza por este capítulo
 
-## Texto en la foto 4
+## Texto de la foto 4 (ya está en la foto)
 
 Se llama «Psicología de las personas celosas» y está en Amazon
 

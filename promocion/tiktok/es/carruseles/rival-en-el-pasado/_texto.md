@@ -1,25 +1,25 @@
 # Carrusel «El rival que vive en el pasado» · sábado 19 de diciembre, 20 h
 
-Receta del video de promoción de libros que mandó Daniel: una foto que acompaña al gancho, páginas reales del libro y la tapa con un cierre dicho como lo diría una persona. Los textos se escriben en TikTok con la letra básica (blanca; si no se lee, con fondo), así se ve nativo.
+Receta del video de promoción de libros que mandó Daniel: una foto que acompaña al gancho, páginas reales del libro y la tapa con un cierre dicho como lo diría una persona. Los textos de la foto 1 y de la última ya vienen escritos en las fotos: no escribas nada encima en TikTok.
 
 ## Fotos, en este orden
 
-1. `rival-en-el-pasado_1.jpg`: foto del gancho. Es una foto hecha con IA.
+1. `rival-en-el-pasado_1.jpg`: foto del gancho, con el gancho escrito. Es una foto hecha con IA.
 2. `rival-en-el-pasado_2.jpg`: comienzo del capítulo 5.
 3. `rival-en-el-pasado_3.jpg`: «A esta forma particular de malestar los psicólogos la llaman celos retrospectivos.»
 4. `rival-en-el-pasado_4.jpg`: «Lo que lastima de verdad es la herida de descubrir que lo que compartimos hoy no inaugura el mundo…»
 5. `rival-en-el-pasado_5.jpg`: «Hoy ese pasado quedó indexado, fechado y disponible las veinticuatro horas a dos toques de distancia.»
-6. `rival-en-el-pasado_6.jpg`: la tapa.
+6. `rival-en-el-pasado_6.jpg`: la tapa, con el cierre escrito.
 
-## Texto en la foto 1 (el gancho)
+## Texto de la foto 1 (ya está en la foto)
 
 Este es un capítulo real de un libro de psicología: «El rival que vive en el pasado»
 
-Gancho alternativo, para volver a subir el mismo carrusel dentro de unos días y comparar:
+Gancho alternativo, para volver a subir el mismo carrusel dentro de unos días y comparar (pedímelo y te armo la foto 1 con este texto):
 
 No sabía que preguntar por su pasado era lo que me tenía mal
 
-## Texto en la foto 6
+## Texto de la foto 6 (ya está en la foto)
 
 Se llama «Psicología de las personas celosas» y está en Amazon
 

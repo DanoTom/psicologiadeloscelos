@@ -1,19 +1,19 @@
 # Carrusel «El ex de tu pareja» · viernes 1 de enero, 13 h
 
-Gancho de tipo «mándaselo a…», capítulo 5. Los textos se escriben en TikTok con la letra básica (blanca; si no se lee, con fondo), así se ve nativo.
+Gancho de tipo «mándaselo a…», capítulo 5. Los textos de la foto 1 y de la última ya vienen escritos en las fotos: no escribas nada encima en TikTok.
 
 ## Fotos, en este orden
 
-1. `el-ex-de-tu-pareja_1.jpg`: foto del gancho. Es una foto hecha con IA.
+1. `el-ex-de-tu-pareja_1.jpg`: foto del gancho, con el gancho escrito. Es una foto hecha con IA.
 2. `el-ex-de-tu-pareja_2.jpg`: «Quien sufre por el pasado de su pareja no siente necesariamente que la relación corra peligro de terminar.» / «Alguien puede no vivir aterrado por el abandono y aun así sentir un temblor agudo al comprobar que no fue el…» (pág. 90)
 3. `el-ex-de-tu-pareja_3.jpg`: «está respondiendo a un miedo que Nicolás en realidad no tiene» (pág. 91)
-4. `el-ex-de-tu-pareja_4.jpg`: la tapa.
+4. `el-ex-de-tu-pareja_4.jpg`: la tapa, con el cierre escrito.
 
-## Texto en la foto 1 (el gancho)
+## Texto de la foto 1 (ya está en la foto)
 
 Mándaselo a quien no puede dejar de pensar en el ex de su pareja
 
-## Texto en la foto 4
+## Texto de la foto 4 (ya está en la foto)
 
 Se llama «Psicología de las personas celosas» y está en Amazon
 
