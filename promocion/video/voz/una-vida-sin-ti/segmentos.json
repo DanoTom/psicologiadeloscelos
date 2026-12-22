@@ -1,0 +1,49 @@
+{
+ "language": "Spanish",
+ "segments": [
+  {
+   "id": "hook",
+   "text": "¿Por qué te duele que tu pareja tenga una vida sin ti?"
+  },
+  {
+   "id": "s1",
+   "text": "Ves sus fotos con amigos. Una cena donde no estabas."
+  },
+  {
+   "id": "s2",
+   "text": "Y algo se cierra en el pecho."
+  },
+  {
+   "id": "m0",
+   "text": "Es un dolor muy antiguo."
+  },
+  {
+   "id": "u0",
+   "text": "Adam Phillips, retomando a Freud, ve en quedar afuera una pequeña tragedia que forma parte de crecer: la puerta cerrada, la conversación que baja el volumen cuando entramos."
+  },
+  {
+   "id": "m1",
+   "text": "La tentación es entrar en todas sus habitaciones o pedirle que las cierre."
+  },
+  {
+   "id": "u1",
+   "text": "Recortarle salidas, vigilar su teléfono, cobrarle cada rato en que disfruta sin ti."
+  },
+  {
+   "id": "m2",
+   "text": "Pero su mundo propio es lo que le da peso a que vuelva contigo."
+  },
+  {
+   "id": "u2",
+   "text": "Si se queda porque le recortaste el mundo, nunca vas a saber si te elige."
+  },
+  {
+   "id": "c",
+   "text": "Solo cuando soportas que el otro exista entero afuera, su elección de quedarse adentro se vuelve real."
+  },
+  {
+   "id": "fin",
+   "text": "Psicología de las personas celosas. Está en Amazon."
+  }
+ ]
+}

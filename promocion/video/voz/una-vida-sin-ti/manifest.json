@@ -1,0 +1,68 @@
+{
+ "hook": {
+  "text": "¿Por qué te duele que tu pareja tenga una vida sin ti?",
+  "dur": 2.808,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "s1": {
+  "text": "Ves sus fotos con amigos. Una cena donde no estabas.",
+  "dur": 3.587,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "s2": {
+  "text": "Y algo se cierra en el pecho.",
+  "dur": 1.586,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "m0": {
+  "text": "Es un dolor muy antiguo.",
+  "dur": 1.481,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "u0": {
+  "text": "Adam Phillips, retomando a Freud, ve en quedar afuera una pequeña tragedia que forma parte de crecer: la puerta cerrada, la conversación que baja el volumen cuando entramos.",
+  "dur": 10.616,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "m1": {
+  "text": "La tentación es entrar en todas sus habitaciones o pedirle que las cierre.",
+  "dur": 3.981,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "u1": {
+  "text": "Recortarle salidas, vigilar su teléfono, cobrarle cada rato en que disfruta sin ti.",
+  "dur": 5.796,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "m2": {
+  "text": "Pero su mundo propio es lo que le da peso a que vuelva contigo.",
+  "dur": 3.141,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "u2": {
+  "text": "Si se queda porque le recortaste el mundo, nunca vas a saber si te elige.",
+  "dur": 4.236,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "c": {
+  "text": "Solo cuando soportas que el otro exista entero afuera, su elección de quedarse adentro se vuelve real.",
+  "dur": 5.947,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "fin": {
+  "text": "Psicología de las personas celosas. Está en Amazon.",
+  "dur": 3.775,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ }
+}

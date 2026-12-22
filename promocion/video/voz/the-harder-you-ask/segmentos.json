@@ -1,0 +1,49 @@
+{
+ "language": "English",
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Why does the more you ask, the more they shut down?"
+  },
+  {
+   "id": "s1",
+   "text": "Your partner comes home quiet after a rough week."
+  },
+  {
+   "id": "s2",
+   "text": "You ask what’s wrong. Nothing, just tired."
+  },
+  {
+   "id": "m0",
+   "text": "You read the silence as fading interest."
+  },
+  {
+   "id": "u0",
+   "text": "You move closer, ask, press. On the other side, that pressing feels like an interrogation."
+  },
+  {
+   "id": "m1",
+   "text": "So they step back another foot."
+  },
+  {
+   "id": "u1",
+   "text": "Headphones on, off to the garage. And you read that retreat as proof that something shifted."
+  },
+  {
+   "id": "m2",
+   "text": "Underneath, both are afraid."
+  },
+  {
+   "id": "u2",
+   "text": "One fears abandonment and forces closeness. The other fears being swallowed up and pulls away. Every protective move from one sets off the other’s alarm."
+  },
+  {
+   "id": "c",
+   "text": "The harder she pursues, the tighter he closes. The tighter he closes, the surer she becomes that he is hiding something."
+  },
+  {
+   "id": "fin",
+   "text": "Inside the Psychology of Jealous People. Available on Amazon."
+  }
+ ]
+}

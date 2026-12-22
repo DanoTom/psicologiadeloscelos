@@ -245,6 +245,15 @@ El lunes 14 me mandás capturas de las estadísticas de los tres (visualizacione
 
 Los tres salieron con una ilustración del libro de respaldo. Las 13 imágenes propias están pedidas en `tiktok/es/imagenes/prompts_semana_21dic.md`: cuando lleguen, se rehacen con el mismo comando.
 
+**Semana del 28 de diciembre** (hechos el martes 22): dos narrados, con la voz A1, música suave y sin el nombre del autor, el formato que aprobó Daniel el 17. Cada uno con su versión en inglés para @cozypagefinds a las 21 h. Esa semana también salen los carruseles diarios de las 13 h (14 h en inglés): los temas de los videos no repiten los pasajes de los carruseles.
+
+| Día | Video |
+|---|---|
+| Martes 29, 20 h | ¿Por qué cuanto más le preguntas, más se cierra? (`cuanto-mas-preguntas`, en inglés `the-harder-you-ask`): el baile entre el apego ansioso y el evitativo (cap. 4). No usa a Sebastián ni la persiana, que ya salen en el carrusel del 23 |
+| Sábado 2 de enero, 20 h | ¿Por qué te duele que tu pareja tenga una vida sin ti? (`una-vida-sin-ti`, en inglés `a-life-without-you`): Adam Phillips y la exclusión, y por qué el mundo propio del otro le da peso a que te elija (cap. 8) |
+
+Guiones en `video/narrados_29dic.mjs`, con imágenes propias ya hechas (reusadas con otro sentido).
+
 **Lote 1, en español (listo):**
 
 | Publicación | Formato | Qué cuenta |
@@ -268,7 +277,7 @@ Los tres salieron con una ilustración del libro de respaldo. Las 13 imágenes p
 | ¿Son celos o es intuición? | Video didáctico, listo | Los cuatro criterios para orientarse (señal o patrón, la historia propia, las respuestas, qué te haría cambiar de opinión) y la aclaración de que no son un diagnóstico (cap. 7) |
 | ¿Por qué los celos te hacen sentir que no alcanzas? | Video didáctico sobre otro libro, listo | El argumento de Eva Illouz en *Por qué duele el amor*, tal como lo cuenta el capítulo 3: antes el valor venía de afuera, hoy depende de que te elijan, y por eso cada mirada a otro cae como una sentencia |
 
-**Próximos temas** (salen del libro, tres por semana): sufrir cuatro veces; el bucle del teléfono; el mito de «yo no soy celoso» (cap. 4); el juicio del martes (cap. 7); el pañuelo de Otelo; lo que no se dice cambia de lugar (cap. 1); el baile que multiplica la sospecha (cap. 4); amar sin garantías (cap. 8).
+**Próximos temas** (salen del libro, tres por semana): sufrir cuatro veces; el bucle del teléfono; el mito de «yo no soy celoso» (cap. 4); el juicio del martes (cap. 7); el pañuelo de Otelo; lo que no se dice cambia de lugar (cap. 1); amar sin garantías (cap. 8). El baile que multiplica la sospecha y la exclusión (cap. 8) ya salieron como narrados de la semana del 28.
 
 ### Pagar poco y solo detrás de lo que ya funciona
 

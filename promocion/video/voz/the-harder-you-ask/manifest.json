@@ -1,0 +1,68 @@
+{
+ "hook": {
+  "text": "Why does the more you ask, the more they shut down?",
+  "dur": 2.798,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "s1": {
+  "text": "Your partner comes home quiet after a rough week.",
+  "dur": 2.554,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "s2": {
+  "text": "You ask what’s wrong. Nothing, just tired.",
+  "dur": 3.107,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "m0": {
+  "text": "You read the silence as fading interest.",
+  "dur": 2.483,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "u0": {
+  "text": "You move closer, ask, press. On the other side, that pressing feels like an interrogation.",
+  "dur": 5.515,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "m1": {
+  "text": "So they step back another foot.",
+  "dur": 1.793,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "u1": {
+  "text": "Headphones on, off to the garage. And you read that retreat as proof that something shifted.",
+  "dur": 5.186,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "m2": {
+  "text": "Underneath, both are afraid.",
+  "dur": 2.308,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "u2": {
+  "text": "One fears abandonment and forces closeness. The other fears being swallowed up and pulls away. Every protective move from one sets off the other’s alarm.",
+  "dur": 9.695,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "c": {
+  "text": "The harder she pursues, the tighter he closes. The tighter he closes, the surer she becomes that he is hiding something.",
+  "dur": 7.221,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ },
+ "fin": {
+  "text": "Inside the Psychology of Jealous People. Available on Amazon.",
+  "dur": 4.018,
+  "voz": "8f4932b9ee2a",
+  "semilla": 7
+ }
+}

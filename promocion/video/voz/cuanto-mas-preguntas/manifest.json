@@ -1,0 +1,68 @@
+{
+ "hook": {
+  "text": "¿Por qué cuanto más le preguntas, más se cierra?",
+  "dur": 3.001,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "s1": {
+  "text": "Tu pareja llega callada. Tuvo una semana pesada.",
+  "dur": 3.286,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "s2": {
+  "text": "Le preguntas qué le pasa. Que nada, que es cansancio.",
+  "dur": 4.279,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "m0": {
+  "text": "Lees ese silencio como desinterés.",
+  "dur": 2.142,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "u0": {
+  "text": "Te acercas, preguntas, insistes. Del otro lado, esa insistencia se siente como un examen.",
+  "dur": 6.447,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "m1": {
+  "text": "Y retrocede un paso más.",
+  "dur": 1.423,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "u1": {
+  "text": "Se pone los auriculares, sale a ordenar algo. Y tú lees ese retiro como prueba de que algo cambió.",
+  "dur": 6.482,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "m2": {
+  "text": "En el fondo, los dos tienen miedo.",
+  "dur": 2.492,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "u2": {
+  "text": "Uno teme ser abandonado y se acerca a la fuerza. El otro teme ser absorbido y toma distancia. Cada gesto de uno dispara la alarma del otro.",
+  "dur": 9.818,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "c": {
+  "text": "Cuanto más pregunta ella, más se cierra él. Cuanto más se cierra él, más convencida queda ella de que le oculta algo.",
+  "dur": 8.389,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ },
+ "fin": {
+  "text": "Psicología de las personas celosas. Está en Amazon.",
+  "dur": 3.775,
+  "voz": "b884156dbd1c",
+  "semilla": 7
+ }
+}
