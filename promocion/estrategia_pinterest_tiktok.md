@@ -330,7 +330,7 @@ Guiones en `video/narrados_29dic.mjs`, con imágenes propias ya hechas (reusadas
   - **Lo orgánico en español ya llega a México**, no se queda en Argentina. Es un buen público para el libro, que está en Amazon México y en Kindle Unlimited.
   - **Un video hizo casi dos tercios de las visualizaciones.** Es el formato «¿Por qué…?» del modelo.
   - **El punto débil es el paso al perfil:** 37 visitas en 17,8 mil visualizaciones. La gente mira, da me gusta y comparte, pero casi no entra a la cuenta.
-- **Primer impulso, decidido por Daniel el 22 de diciembre:** el video de 11,6 mil, no un carrusel. Son 5 dólares en 2 días, con el objetivo «Visitas al perfil» y audiencia personalizada: México, España y Estados Unidos, de 25 a 54 años, todos los géneros. Al terminar, Daniel pasa costo, visualizaciones pagadas, visitas al perfil y seguidores nuevos, y se comparan con las 37 visitas y los 60 seguidores de partida.
+- **Primer impulso, decidido por Daniel el 22 de diciembre:** el video de 11,6 mil, no un carrusel. Son 5 dólares en 2 días, con el objetivo «Más seguidores» y audiencia personalizada: México, España y Estados Unidos, de 25 a 54 años, todos los géneros. Al terminar, Daniel pasa costo, visualizaciones pagadas, visitas al perfil y seguidores nuevos, y se comparan con las 37 visitas y los 60 seguidores de partida. Se eligió «Más seguidores» y no «Visualizaciones de perfil» porque el perfil todavía no tiene link: una visita sirve solo si termina en seguimiento, y cada seguidor ve los videos siguientes y acerca los 1.000 que habilitan el link.
 
 ---
 
