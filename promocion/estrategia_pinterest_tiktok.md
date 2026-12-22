@@ -107,7 +107,7 @@ Una vez por mes, en la sesión del martes: impresiones, guardados y clics salien
 
 - **Sin perfil personal: cuentas de libros, una por idioma.** Daniel no quiere un perfil con su nombre.
   - **@cozypagefinds** (nombre visible «bigsisterbookclub») es la cuenta de libros en inglés, donde ya está el libro de Emily J. Winters. Sigue así, en inglés.
-  - **Para los libros en español, «Psicología en libros»**, una cuenta nueva, también de libros y sin su nombre. Creada el 6 de diciembre. TikTok le asignó @psicologia.en.libr; la idea es cambiarlo por @psicologiaenlibros si está libre.
+  - **Para los libros en español, «Psicología en libros»**, una cuenta nueva, también de libros y sin su nombre. Creada el 6 de diciembre. Su usuario es @psicologiaenlibros.
   - **Los videos no cambian.** El cierre muestra el libro y su autor, como cualquier cuenta que presenta libros. Los textos dicen «el libro… del psicólogo Daniel Tommasi lo explica» en vez de «un psicólogo lo explica».
 - **Por qué no los dos idiomas en una cuenta:** TikTok prueba cada video nuevo primero con los seguidores y con gente cercana a la cuenta, por región e idioma. Desde Argentina, un video en inglés se prueba con hispanohablantes y se apaga rápido, como pasó con la prueba de los 2 dólares. Además, quien sigue la cuenta por un idioma se encuentra con videos en el otro. Una cuenta, un idioma.
 - **Uno de cada tres videos, sobre otro libro** (acordado con Daniel el 8 de diciembre; arranca el miércoles 9 con Barthes). Una cuenta llamada «Psicología en libros» que solo muestra un libro se lee como un aviso, se sigue menos y llega a menos gente. Salen de la bibliografía comentada y de lo que el manuscrito ya trabaja de cada autor: Barthes (*Fragmentos de un discurso amoroso*), Byung-Chul Han (*La agonía del Eros*), Eva Illouz (*Por qué duele el amor*), Adam Phillips (*Monogamia*) y Alexandra Kohan (*Y sin embargo, el amor*). El formato es el mismo: una pregunta, la idea del libro explicada en pasos y el libro al final, con una tarjeta tipográfica (título, autor y año) en vez de la tapa. Son recomendaciones de verdad: no mencionan el libro de Daniel ni llevan «Tu marca». Las frases entre comillas, solo si son textuales y están verificadas en el manuscrito.
@@ -320,6 +320,17 @@ Guiones en `video/narrados_29dic.mjs`, con imágenes propias ya hechas (reusadas
 - **De cada impulso:** costo, visualizaciones, visitas al perfil y clics.
 - **En Amazon:** clics y compras por etiqueta de Attribution, y ventas y páginas leídas de Kindle Unlimited por tienda en el panel de KDP (España, Estados Unidos y México).
 - **Decisión a las seis semanas** (mediados de febrero): si los impulsos traen clics a Amazon y seguidores a un costo que baja, seguimos y subimos de a poco. Si después de unos 60 dólares no aparece ninguna venta atribuida y los seguidores no crecen, dejamos de pagar y seguimos solo con lo orgánico.
+
+**Números de «Psicología en libros» al 22 de diciembre** (capturas de Daniel; el resumen es de los últimos 28 días, del 23 de noviembre al 20 de diciembre):
+
+- **Cuenta:** 17,8 mil visualizaciones, 637 me gusta, 58 compartidos, 4 comentarios, 37 visitas al perfil y 60 seguidores. 16 mil espectadores, casi todos nuevos.
+- **Por publicación** (total en el perfil el 22): «¿Por qué sientes celos aunque tu pareja no haya hecho nada?», 11,6 mil; «¿Por qué un detalle mínimo te convence de que te engañan?», 2.913; «¿Por qué preguntar por el pasado de tu pareja no te calma?», 1.483; «¿Por qué los celos duelen tanto?» (Barthes), 556; «¿Por qué te molesta que tu pareja admire a otra persona?» (subido el 21), 148; el carrusel «Nunca somos dos», 9 a las dos horas y media. En el perfil no aparecen los carruseles del 19 al 21.
+- **Quién mira:** México 68,4 %, España 9,6 %, Argentina 8,5 %, Ecuador 6,3 %. Mujeres 58 %, hombres 42 %.
+- **Qué dicen:**
+  - **Lo orgánico en español ya llega a México**, no se queda en Argentina. Es un buen público para el libro, que está en Amazon México y en Kindle Unlimited.
+  - **Un video hizo casi dos tercios de las visualizaciones.** Es el formato «¿Por qué…?» del modelo.
+  - **El punto débil es el paso al perfil:** 37 visitas en 17,8 mil visualizaciones. La gente mira, da me gusta y comparte, pero casi no entra a la cuenta.
+- **Primer impulso propuesto:** el video de 11,6 mil, no un carrusel. Entre 3 y 5 dólares, «Visitas al perfil», audiencia personalizada en México, España y Estados Unidos, de 25 a 54 años y todos los géneros.
 
 ---
 
