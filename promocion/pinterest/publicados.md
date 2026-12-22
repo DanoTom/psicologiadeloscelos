@@ -116,4 +116,19 @@ Todavía no alcanza para elegir formato: Pinterest reparte un pin nuevo de a poc
 
 Los datos salen de `PINTEREST_GET_TOP_PINS` o de `PINTEREST_LIST_PINS` con métricas.
 
+**Martes 22 de diciembre** (datos del 15 al 21 de diciembre; Pinterest los da hasta el día anterior):
+
+Los pines v2 y el primer control salieron hoy, así que la primera lectura por formato llega el martes 29. Esta semana solo hay números del formato anterior, que sirven de base.
+
+| Formato | Idioma | Impresiones | Guardados | Tasa de guardado | Clics al pin | Clics a Amazon |
+|---|---|---|---|---|---|---|
+| A · foto + pregunta | ES / EN | publicado hoy | | | | |
+| B · frase en negro | ES / EN | publicado hoy | | | | |
+| C · test, D · lista, E · temporada | ES / EN | salen el viernes 25 y el 1 de enero | | | | |
+| Control (`sufrir-cuatro-veces`) | ES / EN | publicado hoy | | | | |
+| Formato anterior (6 pines del 8 y del 15 de diciembre) | ES | 40 | 0 | 0 % | 1 | 0 |
+| Formato anterior (6 pines del 8 y del 15 de diciembre) | EN | 41 | 0 | 0 % | 0 | 0 |
+
+Lectura: los 12 pines viejos quedaron en unas 7 impresiones por semana cada uno, sin guardados ni clics a Amazon (el único clic fue a la infografía de celos retrospectivos en español). Es la base contra la que se mide la prueba. En la misma semana, el pin de agendas que más rindió tuvo 84 impresiones.
+
 **Decisión el martes 19 de enero:** quedan los dos formatos con mejor tasa de guardado y más clics a Amazon. La lectura final se hace a mediados de febrero.
