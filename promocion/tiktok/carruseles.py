@@ -5,13 +5,16 @@ Lee promocion/tiktok/carruseles/plan.json y, para cada carrusel y cada idioma, a
      TikTok; Daniel pidió el 22 de diciembre que los textos vinieran en las fotos);
   2. si se pide, la página de apertura del capítulo;
   3. las páginas del PDF impreso donde están las frases de «find», con esas frases resaltadas
-     (las páginas se encuentran solas; una frase puede cruzar de página);
+     (las páginas se encuentran solas; una frase puede cruzar de página). Si la página de antes o la
+     de después no está en el carrusel, se recorta en un párrafo completo (o, si eso dejaría afuera
+     una frase resaltada, en una oración completa, tapando el resto del renglón): así ninguna foto
+     empieza ni termina a mitad de una palabra o de una idea (lo notó Daniel el 22 de diciembre);
   4. la tapa, con el cierre escrito arriba.
 Escribe además el _texto.md de cada carrusel y el calendario con la tabla de resultados.
 
 Uso: python3 promocion/tiktok/carruseles.py [slug-es …]   (sin argumentos, todos)
 """
-import json, re, subprocess, sys, tempfile, unicodedata
+import json, re, statistics, subprocess, sys, tempfile, unicodedata
 from datetime import date
 from html import unescape
 from pathlib import Path
@@ -98,11 +101,86 @@ def on_background(img, width, top):
     return bg
 
 
-def page_slide(book, n, marks, is_opening, tmp):
+SENT_END = re.compile(r"[.?!…][»”\"’)]*$")
+
+
+def layout(words):
+    """The page's lines, top to bottom, each marked as the start or the end of a paragraph."""
+    L = []
+    for w in sorted(words, key=lambda w: (w[2], w[1])):
+        if L and abs(w[2] - L[-1][0][2]) < 2:
+            L[-1].append(w)
+        else:
+            L.append([w])
+    L = [sorted(l, key=lambda w: w[1]) for l in L]
+    left, right = min(l[0][1] for l in L), max(l[-1][3] for l in L)
+    h = statistics.median(l[0][4] - l[0][2] for l in L)
+    lead = statistics.median(L[i + 1][0][2] - L[i][0][2] for i in range(len(L) - 1)) if len(L) > 1 else h
+    info = []
+    for i, l in enumerate(L):
+        txt = " ".join(w[5] for w in l)
+        info.append(dict(words=l, txt=txt,
+                         heading=abs((l[0][4] - l[0][2]) - h) > 0.15 * h or not any(ch.isalnum() for ch in txt),
+                         indent=l[0][1] > left + 6, short=l[-1][3] < right - 12,
+                         gap_before=i > 0 and l[0][2] - L[i - 1][0][2] > 1.5 * lead,
+                         gap_after=i < len(L) - 1 and L[i + 1][0][2] - l[0][2] > 1.5 * lead))
+    for k, d in enumerate(info):
+        d["start"] = d["indent"] or d["gap_before"] or d["heading"] or (k > 0 and info[k - 1]["heading"])
+    for k, d in enumerate(info):
+        nxt = info[k + 1] if k + 1 < len(info) else None
+        d["end"] = ((nxt is not None and nxt["start"]) or d["gap_after"] or d["heading"]
+                    or (nxt is None and d["short"] and not d["txt"].endswith("-")))
+    return info
+
+
+def page_cut(info, marks, cut_top, cut_bottom, prev_ends_sentence=False):
+    """Which lines to keep, and the words to cover on the first and last kept line. A page that already
+    starts (or ends) on a whole sentence is left as is. If not, it is cut at whole paragraphs; when that
+    would leave a highlight out, at the first sentence that starts on the page (or, if the highlight
+    begins before any, at the highlight itself), and the same way at the bottom."""
+    first, last, hide = 0, len(info) - 1, []
+    marked = set(marks)
+    flat = [(k, j) for k, d in enumerate(info) for j in range(len(d["words"]))]
+    word = lambda a: info[flat[a][0]]["words"][flat[a][1]]
+    hl = [a for a in range(len(flat)) if word(a) in marked]
+    hl_lines = sorted({flat[a][0] for a in hl})
+    if cut_top and not info[0]["start"] and not prev_ends_sentence:
+        starts = [k for k, d in enumerate(info) if d["start"]]
+        if starts and (not hl or starts[0] <= hl_lines[0]):
+            first = starts[0]
+        else:
+            s0 = next((a + 1 for a in range(len(flat) - 1) if SENT_END.search(word(a)[5])), None)
+            if s0 is None or (hl and s0 > hl[0]):
+                s0 = hl[0] if hl else 0
+            first = flat[s0][0]
+            hide += [word(a) for a in range(len(flat)) if flat[a][0] == first and a < s0]
+    if cut_bottom and not info[-1]["end"] and not SENT_END.search(info[-1]["words"][-1][5]):
+        ends = [k for k, d in enumerate(info) if d["end"] and not d["heading"] and k >= first]
+        if ends and (not hl or ends[-1] >= hl_lines[-1]):
+            last = ends[-1]
+        else:
+            e0 = next((a for a in reversed(range(len(flat))) if flat[a][0] >= first and SENT_END.search(word(a)[5])), None)
+            if e0 is None or (hl and e0 < hl[-1]):
+                e0 = hl[-1] if hl else len(flat) - 1
+            last = flat[e0][0]
+            hide += [word(a) for a in range(len(flat)) if flat[a][0] == last and a > e0]
+    while last > first and info[last]["heading"]:  # no heading left hanging at the bottom
+        last -= 1
+    return first, last, hide
+
+
+def page_slide(book, n, marks, is_opening, tmp, cut_top=False, cut_bottom=False):
     stem = Path(tmp) / f"{book.lang}{n}"
     subprocess.run(["pdftoppm", "-r", str(DPI), "-f", str(n), "-l", str(n), "-png", "-singlefile", str(book.pdf), str(stem)], check=True)
     img = Image.open(f"{stem}.png").convert("RGB")
     s = DPI / 72
+    info = layout(book.pages[n])
+    prev = sorted(book.pages.get(n - 1) or [], key=lambda w: (round(w[2]), w[1]))
+    prev_ends = bool(prev) and bool(SENT_END.search(prev[-1][5]))
+    first, last, hide = page_cut(info, marks, cut_top, cut_bottom, prev_ends)
+    paper = ImageDraw.Draw(img)
+    for w in hide:  # words of a sentence that is not in this fragment
+        paper.rectangle([w[1] * s - 4, w[2] * s - 6, w[3] * s + 4, w[4] * s + 6], fill=(255, 255, 255))
     mark = Image.new("RGB", img.size, (255, 255, 255))
     md = ImageDraw.Draw(mark)
     lines = {}
@@ -114,12 +192,23 @@ def page_slide(book, n, marks, is_opening, tmp):
     img = ImageChops.multiply(img, mark)
     img = ImageChops.multiply(img, Image.new("RGB", img.size, (251, 246, 236)))  # papel apenas cálido
     body = book.pages[n]
-    top = min(w[2] for w in body) - (40 if is_opening else 18)
+    kept = [w for d in info[first:last + 1] for w in d["words"]]
+    y0, y1 = min(w[2] for w in kept), max(w[4] for w in kept)
+    pad_top, pad_bottom = (40 if is_opening and first == 0 else 18), 22
+    top, bottom = y0 - pad_top, y1 + pad_bottom
+    if first > 0:  # not a pixel of the line above
+        top = max(top, max(w[4] for w in info[first - 1]["words"]) + 1)
+    if last < len(info) - 1:  # nor of the line below
+        bottom = min(bottom, min(w[2] for w in info[last + 1]["words"]) - 1)
     left, right = min(w[1] for w in body) - 16, max(w[3] for w in body) + 16
-    bottom = max(w[4] for w in body) + 22
     img = img.crop((round(left * s), round(top * s), round(right * s), round(bottom * s)))
+    if top > y0 - pad_top or bottom < y1 + pad_bottom:  # the same margins as a whole page, in paper colour
+        full = Image.new("RGB", (img.width, round((y1 - y0 + pad_top + pad_bottom) * s)), (251, 246, 236))
+        full.paste(img, (0, round((pad_top - (y0 - top)) * s)))
+        img = full
     width = min(1000, round(1700 * img.width / img.height))
-    return on_background(img, width, 110)
+    h = round(img.height * width / img.width)
+    return on_background(img, width, max(110, (H - h) // 2 - 60))
 
 
 def wrap(d, text, font, maxw):
@@ -197,8 +286,11 @@ def build(c, lang, book, tmp):
                 pages.append(item)
             if j == 0:
                 item[3].append(sentence)
-    for n, marks, op, _ in pages:
-        slides.append(page_slide(book, n, marks, op, tmp))
+    ns = [item[0] for item in pages]
+    for j, (n, marks, op, _) in enumerate(pages):
+        cut_top = not op and not (j > 0 and ns[j - 1] == n - 1)
+        cut_bottom = not (j + 1 < len(ns) and ns[j + 1] == n + 1)
+        slides.append(page_slide(book, n, marks, op, tmp, cut_top, cut_bottom))
     slides.append(cover_slide(lang))
     for old in out.glob(f"{p['slug']}_*.jpg"):
         old.unlink()
