@@ -38,9 +38,9 @@ La imagen se manda como `image_url` con el link crudo de GitHub al commit (el re
 | 22 dic 2026 · mar | `celosa-o-inseguridad` · v2 A, foto (IA) | Celos en la pareja | publicado | [1127940669228415453](https://www.pinterest.com/pin/1127940669228415453/) |
 | 22 dic 2026 · mar | `frase-acorralar` · v2 B, frase en negro | Frases sabias sobre el amor y la vida | publicado | [1127940669228415452](https://www.pinterest.com/pin/1127940669228415452/) |
 | 22 dic 2026 · mar | `sufrir-cuatro-veces` · control, infografía | Celos en la pareja | publicado | [1127940669228415454](https://www.pinterest.com/pin/1127940669228415454/) |
-| 25 dic 2026 · vie | `test-celos-envidia` · v2 C, test | Celos en la pareja | pendiente | |
-| 25 dic 2026 · vie | `frase-llaves` · v2 B, frase en negro | Frases sabias sobre el amor y la vida | pendiente | |
-| 25 dic 2026 · vie | `vision-board-2027` · v2 E, temporada | Frases sabias sobre el amor y la vida | pendiente | |
+| 25 dic 2026 · vie | `test-celos-envidia` · v2 C, test | Celos en la pareja | publicado | [1127940669228653443](https://www.pinterest.com/pin/1127940669228653443/) |
+| 25 dic 2026 · vie | `frase-llaves` · v2 B, frase en negro | Frases sabias sobre el amor y la vida | publicado | [1127940669228653442](https://www.pinterest.com/pin/1127940669228653442/) |
+| 25 dic 2026 · vie | `vision-board-2027` · v2 E, temporada | Frases sabias sobre el amor y la vida | publicado | [1127940669228653444](https://www.pinterest.com/pin/1127940669228653444/) |
 | 29 dic 2026 · mar | `revisar-redes` · v2 A, foto (IA) | Celos en la pareja | pendiente | |
 | 29 dic 2026 · mar | `frase-miedo-a-perder` · v2 B, frase en negro | Frases sabias sobre el amor y la vida | pendiente | |
 | 29 dic 2026 · mar | `panuelo` · control, frase | Frases sobre el amor y los celos | pendiente | |
@@ -76,9 +76,9 @@ Arranca el primer martes después de que Daniel confirme que la ficha se ve en A
 | 22 dic 2026 · mar | `celosa-o-inseguridad` · v2 A, foto (IA) | Jealousy in Relationships | publicado | [1127940669228415455](https://www.pinterest.com/pin/1127940669228415455/) |
 | 22 dic 2026 · mar | `frase-acorralar` · v2 B, frase en negro | Deep Quotes About Love and Overthinking | publicado | [1127940669228415458](https://www.pinterest.com/pin/1127940669228415458/) |
 | 22 dic 2026 · mar | `sufrir-cuatro-veces` · control, infografía | Jealousy in Relationships | publicado | [1127940669228415456](https://www.pinterest.com/pin/1127940669228415456/) |
-| 25 dic 2026 · vie | `test-celos-envidia` · v2 C, test | Jealousy in Relationships | pendiente | |
-| 25 dic 2026 · vie | `frase-llaves` · v2 B, frase en negro | Deep Quotes About Love and Overthinking | pendiente | |
-| 25 dic 2026 · vie | `vision-board-2027` · v2 E, temporada | Deep Quotes About Love and Overthinking | pendiente | |
+| 25 dic 2026 · vie | `test-celos-envidia` · v2 C, test | Jealousy in Relationships | publicado | [1127940669228653446](https://www.pinterest.com/pin/1127940669228653446/) |
+| 25 dic 2026 · vie | `frase-llaves` · v2 B, frase en negro | Deep Quotes About Love and Overthinking | publicado | [1127940669228653449](https://www.pinterest.com/pin/1127940669228653449/) |
+| 25 dic 2026 · vie | `vision-board-2027` · v2 E, temporada | Deep Quotes About Love and Overthinking | publicado | [1127940669228653448](https://www.pinterest.com/pin/1127940669228653448/) |
 | 29 dic 2026 · mar | `revisar-redes` · v2 A, foto (IA) | Jealousy in Relationships | pendiente | |
 | 29 dic 2026 · mar | `frase-miedo-a-perder` · v2 B, frase en negro | Deep Quotes About Love and Overthinking | pendiente | |
 | 29 dic 2026 · mar | `panuelo` · control, frase | Quotes on Love and Jealousy | pendiente | |
